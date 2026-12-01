@@ -363,6 +363,13 @@
       "platforms": [
         "web"
       ]
+    },
+    "vc6discovery": {
+      "category": "web",
+      "name": "VC6 Discovery",
+      "platforms": [
+        "web"
+      ]
     }
   }
 }

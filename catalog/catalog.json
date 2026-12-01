@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-27T09:01:27.965Z",
+ "generatedAt": "2026-12-01T11:44:11.421Z",
  "owner": {
   "login": "carellice",
   "name": "Dueffe",
@@ -36,6 +36,85 @@
  ],
  "projects": [
   {
+   "id": "hommaterial",
+   "name": "Hommaterial",
+   "description": "Comanda la tua smart home, sul tuo server e senza cedere i tuoi dati.",
+   "about": "Android · Server di casa (CasaOS) · Gratuita · Open source\n\nPer pubblicare una nuova versione da questo PC usa release.bat: guida al rilascio.",
+   "features": [
+    "Uso a proprio rischio",
+    "Versione web, sul server di casa",
+    "Limiti noti",
+    "Dati e privacy",
+    "Compilazione"
+   ],
+   "category": "android",
+   "platforms": [
+    "android",
+    "web",
+    "windows"
+   ],
+   "language": "Kotlin",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-10-06T16:46:46Z",
+   "updatedAt": "2026-12-01T10:54:28Z",
+   "repoUrl": "https://github.com/carellice/hommaterial",
+   "webUrl": "https://carellice.github.io/hommaterial/",
+   "links": [
+    {
+     "type": "web",
+     "label": "Apri online",
+     "url": "https://carellice.github.io/hommaterial/"
+    },
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/hommaterial"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.93",
+     "url": "https://github.com/carellice/hommaterial/releases/tag/v1.93"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/hommaterial/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/hommaterial/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/icon.png?v=a785ba32",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/video/anteprima.gif"
+   ],
+   "video": "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/video/hommaterial-promo.mp4",
+   "release": {
+    "tag": "v1.93",
+    "name": "Hommaterial 1.93",
+    "date": "2026-12-01T10:54:28Z",
+    "url": "https://github.com/carellice/hommaterial/releases/tag/v1.93",
+    "notes": "**Full Changelog**: https://github.com/carellice/hommaterial/compare/v1.92...v1.93",
+    "assets": [
+     {
+      "name": "Hommaterial-v1.93.apk",
+      "url": "https://github.com/carellice/hommaterial/releases/download/v1.93/Hommaterial-v1.93.apk",
+      "size": 5644369,
+      "downloads": 1
+     }
+    ]
+   },
+   "featured": true,
+   "hidden": false,
+   "androidPackage": "app.hommaterial",
+   "dueffe": false
+  },
+  {
    "id": "money",
    "name": "Money",
    "description": "Money: app Android per gestire spese ed entrate, con report mensile, abbonamenti e assistente AI",
@@ -61,7 +140,7 @@
    "forks": 0,
    "license": null,
    "createdAt": "2026-10-28T11:41:54Z",
-   "updatedAt": "2026-11-26T22:13:35Z",
+   "updatedAt": "2026-11-28T12:29:31Z",
    "repoUrl": "https://github.com/carellice/money",
    "webUrl": null,
    "links": [
@@ -72,8 +151,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.27.0",
-     "url": "https://github.com/carellice/money/releases/tag/v1.27.0"
+     "label": "Release v1.29.0",
+     "url": "https://github.com/carellice/money/releases/tag/v1.29.0"
     },
     {
      "type": "releases",
@@ -90,17 +169,17 @@
    "screenshots": [],
    "video": null,
    "release": {
-    "tag": "v1.27.0",
-    "name": "Money 1.27.0",
-    "date": "2026-11-26T22:13:24Z",
-    "url": "https://github.com/carellice/money/releases/tag/v1.27.0",
-    "notes": "## Novita'\n- Mese in Movimenti e Report: si cambia anche scorrendo col dito, e il nome del mese non finisce più sotto le frecce, su app e PWA\n- Server PWA 1.19.0: agita per nascondere gli importi e note completate dai movimenti passati",
+    "tag": "v1.29.0",
+    "name": "Money 1.29.0",
+    "date": "2026-11-28T09:29:12Z",
+    "url": "https://github.com/carellice/money/releases/tag/v1.29.0",
+    "notes": "## Novita'\n- Conti con proprietario: Para i conti chiede da quale conto a quale spostare i soldi e registra il trasferimento, su app e PWA\n- Server PWA 1.21.0: mese da scegliere da un elenco toccandone il nome",
     "assets": [
      {
-      "name": "Money-1.27.0.apk",
-      "url": "https://github.com/carellice/money/releases/download/v1.27.0/Money-1.27.0.apk",
-      "size": 7218901,
-      "downloads": 2
+      "name": "Money-1.29.0.apk",
+      "url": "https://github.com/carellice/money/releases/download/v1.29.0/Money-1.29.0.apk",
+      "size": 7235285,
+      "downloads": 4
      }
     ]
    },
@@ -183,7 +262,7 @@
       "name": "Chiarella-1.25.apk",
       "url": "https://github.com/carellice/chiarella/releases/download/v1.25/Chiarella-1.25.apk",
       "size": 44381992,
-      "downloads": 4
+      "downloads": 19
      },
      {
       "name": "Chiarella-Web-1.25.zip",
@@ -202,86 +281,6 @@
    "featured": true,
    "hidden": false,
    "androidPackage": "it.chiarella.app",
-   "dueffe": false
-  },
-  {
-   "id": "hommaterial",
-   "name": "Hommaterial",
-   "description": "Comanda la tua smart home Alexa, senza fronzoli.",
-   "about": "Android · Server di casa (CasaOS) · Gratuita · Open source\n\nPer pubblicare una nuova versione da questo PC usa release.bat: guida al rilascio.",
-   "features": [
-    "Mostra i dispositivi raggruppati per stanza, come configurati in Alexa.",
-    "Un tocco accende o spegne.",
-    "Nell'angolo di ogni riquadro un simbolo dice come risponde: se un tocco accende e spegne, esegue delle azioni o apre il pannello, e se tenendolo premuto si apre il resto. La legenda è in fondo alla lista e nelle Impostazioni.",
-    "Dal menu, \"Riordina\" apre l'elenco dei riquadri di ogni sezione, da mettere in ordine con le frecce.",
-    "Nelle Impostazioni, in Aspetto, i dispositivi si mostrano a griglia o a elenco.",
-    "La lente in alto cerca i dispositivi mentre si scrive: il primo trovato è evidenziato, e Invio lo accende o spegne, esegue un dispositivo personalizzato o apre il pannello di un sensore o di un telecomando."
-   ],
-   "category": "android",
-   "platforms": [
-    "android",
-    "web",
-    "windows"
-   ],
-   "language": "Kotlin",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": "MIT",
-   "createdAt": "2026-10-06T16:46:46Z",
-   "updatedAt": "2026-11-17T12:18:05Z",
-   "repoUrl": "https://github.com/carellice/hommaterial",
-   "webUrl": "https://carellice.github.io/hommaterial/",
-   "links": [
-    {
-     "type": "web",
-     "label": "Apri online",
-     "url": "https://carellice.github.io/hommaterial/"
-    },
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/hommaterial"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.90",
-     "url": "https://github.com/carellice/hommaterial/releases/tag/v1.90"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/hommaterial/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/hommaterial/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/icon.png?v=a785ba32",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/video/anteprima.gif"
-   ],
-   "video": "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/video/hommaterial-promo.mp4",
-   "release": {
-    "tag": "v1.90",
-    "name": "Hommaterial 1.90",
-    "date": "2026-11-17T12:17:56Z",
-    "url": "https://github.com/carellice/hommaterial/releases/tag/v1.90",
-    "notes": "**Full Changelog**: https://github.com/carellice/hommaterial/compare/v1.89...v1.90",
-    "assets": [
-     {
-      "name": "Hommaterial-v1.90.apk",
-      "url": "https://github.com/carellice/hommaterial/releases/download/v1.90/Hommaterial-v1.90.apk",
-      "size": 5736118,
-      "downloads": 4
-     }
-    ]
-   },
-   "featured": true,
-   "hidden": false,
-   "androidPackage": "app.hommaterial",
    "dueffe": false
   },
   {
@@ -459,7 +458,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-11-15T15:01:57Z",
-   "updatedAt": "2026-11-26T22:16:05Z",
+   "updatedAt": "2026-11-30T11:06:36Z",
    "repoUrl": "https://github.com/carellice/kanso",
    "webUrl": null,
    "links": [
@@ -470,8 +469,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.25.0",
-     "url": "https://github.com/carellice/kanso/releases/tag/v1.25.0"
+     "label": "Release v1.25.3",
+     "url": "https://github.com/carellice/kanso/releases/tag/v1.25.3"
     },
     {
      "type": "releases",
@@ -494,17 +493,17 @@
    ],
    "video": null,
    "release": {
-    "tag": "v1.25.0",
-    "name": "Kanso 1.25.0",
-    "date": "2026-11-26T22:16:10Z",
-    "url": "https://github.com/carellice/kanso/releases/tag/v1.25.0",
-    "notes": "## Kanso 1.25.0\n\n### Novita\n- Pulsante Gemini in Home, da accendere nelle impostazioni se Gemini è installata\n\nScarica **Kanso-v1.25.0.apk** e installalo.\n\nAndroid 9 o successivo.",
+    "tag": "v1.25.3",
+    "name": "Kanso 1.25.3",
+    "date": "2026-11-30T11:06:40Z",
+    "url": "https://github.com/carellice/kanso/releases/tag/v1.25.3",
+    "notes": "## Kanso 1.25.3\n\n### Novita\n- Pulsante Claude in Home, accanto a Gemini\n\nScarica **Kanso-v1.25.3.apk** e installalo.\n\nAndroid 9 o successivo.",
     "assets": [
      {
-      "name": "Kanso-v1.25.0.apk",
-      "url": "https://github.com/carellice/kanso/releases/download/v1.25.0/Kanso-v1.25.0.apk",
-      "size": 4744706,
-      "downloads": 2
+      "name": "Kanso-v1.25.3.apk",
+      "url": "https://github.com/carellice/kanso/releases/download/v1.25.3/Kanso-v1.25.3.apk",
+      "size": 4728326,
+      "downloads": 3
      }
     ]
    },
@@ -587,7 +586,7 @@
       "name": "Declutty-v1.8.0.apk",
       "url": "https://github.com/carellice/declutty/releases/download/v1.8.0/Declutty-v1.8.0.apk",
       "size": 2578621,
-      "downloads": 3
+      "downloads": 4
      }
     ]
    },
@@ -1042,7 +1041,7 @@
       "name": "Dueffoto-1.1.1.apk",
       "url": "https://github.com/carellice/dueffoto/releases/download/v1.1.1/Dueffoto-1.1.1.apk",
       "size": 3397788,
-      "downloads": 4
+      "downloads": 5
      }
     ]
    },
@@ -1196,7 +1195,7 @@
       "name": "MemShot-v1.0.4.apk",
       "url": "https://github.com/carellice/MemShot/releases/download/v1.0.4/MemShot-v1.0.4.apk",
       "size": 30862314,
-      "downloads": 3
+      "downloads": 4
      }
     ]
    },
@@ -1403,7 +1402,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-10-16T10:13:54Z",
-   "updatedAt": "2026-11-16T22:13:42Z",
+   "updatedAt": "2026-11-27T14:14:10Z",
    "repoUrl": "https://github.com/carellice/arcade-classici",
    "webUrl": null,
    "links": [
@@ -1414,8 +1413,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.9.0",
-     "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.9.0"
+     "label": "Release v1.9.1",
+     "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.9.1"
     },
     {
      "type": "releases",
@@ -1434,16 +1433,16 @@
    ],
    "video": "https://raw.githubusercontent.com/carellice/arcade-classici/main/docs/trailer.mp4",
    "release": {
-    "tag": "v1.9.0",
-    "name": "Arcadio 1.9.0",
-    "date": "2026-11-16T22:13:40Z",
-    "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.9.0",
-    "notes": "Rimosso il gioco Rigori\n\n---\nScarica **Arcadio.apk** qui sotto e installalo, oppure aggiorna direttamente dall'app: **Impostazioni → Aggiornamenti**.",
+    "tag": "v1.9.1",
+    "name": "Arcadio 1.9.1",
+    "date": "2026-11-27T14:14:07Z",
+    "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.9.1",
+    "notes": "Blocchi: il tasto CADUTA sta in alto, sotto il riquadro PROSSIMO, così non si preme per errore\n\n---\nScarica **Arcadio.apk** qui sotto e installalo, oppure aggiorna direttamente dall'app: **Impostazioni → Aggiornamenti**.",
     "assets": [
      {
       "name": "Arcadio.apk",
-      "url": "https://github.com/carellice/arcade-classici/releases/download/v1.9.0/Arcadio.apk",
-      "size": 1091712,
+      "url": "https://github.com/carellice/arcade-classici/releases/download/v1.9.1/Arcadio.apk",
+      "size": 1091716,
       "downloads": 4
      }
     ]
@@ -1927,7 +1926,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-10-28T15:30:03Z",
-   "updatedAt": "2026-11-25T11:49:15Z",
+   "updatedAt": "2026-11-30T09:47:52Z",
    "repoUrl": "https://github.com/carellice/IPTVISION",
    "webUrl": null,
    "links": [
@@ -1938,8 +1937,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.35.1",
-     "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.35.1"
+     "label": "Release v1.39.2",
+     "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.39.2"
     },
     {
      "type": "releases",
@@ -1960,34 +1959,34 @@
    ],
    "video": null,
    "release": {
-    "tag": "v1.35.1",
-    "name": "IPTVISION 1.35.1",
-    "date": "2026-11-25T11:49:05Z",
-    "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.35.1",
-    "notes": "- Android: arrivando su TV in diretta da un'altra pagina l'elenco parte dal primo canale invece che da quello in onda\n- Server PWA 2.23.0: allineato alla release 1.35.0\n\n---\n**Windows:** scarica `IPTVISION-Setup-1.35.1.exe` e avvialo (non servono permessi di amministratore).\n**Android e Android TV:** scarica `IPTVISION-1.35.1.apk` sul dispositivo e aprilo (consenti l'installazione da origini sconosciute).\n**TV LG (webOS):** installa `IPTVISION-1.35.1.ipk` dal PC con la modalità sviluppatore attiva (guida nel README).\n**TV Samsung (Tizen):** avvia `tizen\\installa-tv.bat`: scarica `IPTVISION-1.35.1.wgt`, lo firma e lo installa (guida nel README).\nChi ha già IPTVISION riceve l'aggiornamento direttamente dall'app (Impostazioni → Aggiornamenti).",
+    "tag": "v1.39.2",
+    "name": "IPTVISION 1.39.2",
+    "date": "2026-11-30T09:41:01Z",
+    "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.39.2",
+    "notes": "- Ricerca su Windows: Invio non chiude più la pagina e non apre il primo risultato; film, serie e canali scelti dai risultati aperti da \"Film e serie\" chiudono quella pagina, prima l'episodio si sentiva ma il video restava coperto\n- Server PWA 2.27.1: allineato alla release 1.39.1\n\n---\n**Windows:** scarica `IPTVISION-Setup-1.39.2.exe` e avvialo (non servono permessi di amministratore).\n**Android e Android TV:** scarica `IPTVISION-1.39.2.apk` sul dispositivo e aprilo (consenti l'installazione da origini sconosciute).\n**TV LG (webOS):** installa `IPTVISION-1.39.2.ipk` dal PC con la modalità sviluppatore attiva (guida nel README).\n**TV Samsung (Tizen):** avvia `tizen\\installa-tv.bat`: scarica `IPTVISION-1.39.2.wgt`, lo firma e lo installa (guida nel README).\nChi ha già IPTVISION riceve l'aggiornamento direttamente dall'app (Impostazioni → Aggiornamenti).",
     "assets": [
      {
-      "name": "IPTVISION-1.35.1.apk",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.35.1/IPTVISION-1.35.1.apk",
-      "size": 9731482,
-      "downloads": 14
+      "name": "IPTVISION-1.39.2.apk",
+      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.39.2/IPTVISION-1.39.2.apk",
+      "size": 9731574,
+      "downloads": 8
      },
      {
-      "name": "IPTVISION-1.35.1.ipk",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.35.1/IPTVISION-1.35.1.ipk",
-      "size": 811982,
+      "name": "IPTVISION-1.39.2.ipk",
+      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.39.2/IPTVISION-1.39.2.ipk",
+      "size": 812468,
       "downloads": 1
      },
      {
-      "name": "IPTVISION-1.35.1.wgt",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.35.1/IPTVISION-1.35.1.wgt",
-      "size": 835872,
+      "name": "IPTVISION-1.39.2.wgt",
+      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.39.2/IPTVISION-1.39.2.wgt",
+      "size": 836498,
       "downloads": 1
      },
      {
-      "name": "IPTVISION-Setup-1.35.1.exe",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.35.1/IPTVISION-Setup-1.35.1.exe",
-      "size": 72185900,
+      "name": "IPTVISION-Setup-1.39.2.exe",
+      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.39.2/IPTVISION-Setup-1.39.2.exe",
+      "size": 72195105,
       "downloads": 5
      }
     ]
@@ -2363,13 +2362,13 @@
       "name": "MonitorSwitch-portable-win-x64.zip",
       "url": "https://github.com/carellice/MonitorSwitch/releases/download/v3.0.1/MonitorSwitch-portable-win-x64.zip",
       "size": 154470,
-      "downloads": 4
+      "downloads": 7
      },
      {
       "name": "MonitorSwitch.exe",
       "url": "https://github.com/carellice/MonitorSwitch/releases/download/v3.0.1/MonitorSwitch.exe",
       "size": 249344,
-      "downloads": 8
+      "downloads": 9
      }
     ]
    },
@@ -2561,6 +2560,73 @@
    "dueffe": false
   },
   {
+   "id": "vc6discovery",
+   "name": "VC6 Discovery",
+   "description": "Interactive fan map of GTA VI's Leonida: rare cars, money, glitches and secrets (IT/EN)",
+   "about": "🇮🇹 La mappa interattiva dei segreti di GTA VI · 🇬🇧 The interactive map of GTA VI secrets carellice.github.io/vc6discovery\n\nVC6 Discovery è un fan site su Grand Theft Auto VI. Mostra sulla mappa ufficiale di Leonida i punti che vale la pena raggiungere:",
+   "features": [
+    "Mappa del gioco dettagliata fino alle singole strade ed edifici (tasselli di GTAVIMap, con MapLibre)",
+    "Zoom con i tasti +/−, pinch su touch e trackpad, oppure Ctrl + rotella (la rotella da sola scorre la pagina)",
+    "Clic su un punto: la mappa vola lì, lo evidenzia e sbiadisce gli altri",
+    "Filtri per categoria, ricerca, settore della griglia (es. G8) per ogni punto",
+    "Stato dei glitch: Funziona, Incerto, Patchato",
+    "Italiano e inglese: lingua scelta in automatico dal browser, cambiabile in alto a destra"
+   ],
+   "category": "web",
+   "platforms": [
+    "web"
+   ],
+   "language": "HTML",
+   "topics": [
+    "github-pages",
+    "gta-vi",
+    "gta6",
+    "interactive-map",
+    "leonida"
+   ],
+   "stars": 0,
+   "forks": 0,
+   "license": null,
+   "createdAt": "2026-12-01T11:05:29Z",
+   "updatedAt": "2026-12-01T11:35:32Z",
+   "repoUrl": "https://github.com/carellice/vc6discovery",
+   "webUrl": "https://carellice.github.io/vc6discovery/",
+   "links": [
+    {
+     "type": "web",
+     "label": "Apri online",
+     "url": "https://carellice.github.io/vc6discovery/"
+    },
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/vc6discovery"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/vc6discovery/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/vc6discovery/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/vc6discovery/main/assets/icon-512.png?v=e0a1f5f5",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/vc6discovery/main/docs/hero.jpg",
+    "https://raw.githubusercontent.com/carellice/vc6discovery/main/docs/map.jpg",
+    "https://raw.githubusercontent.com/carellice/vc6discovery/main/docs/categories.jpg"
+   ],
+   "video": null,
+   "release": null,
+   "featured": false,
+   "hidden": false,
+   "androidPackage": null,
+   "dueffe": false
+  },
+  {
    "id": "extract-audio-from-video",
    "name": "Estrai Audio",
    "description": "PWA che estrae le tracce audio da un video, anche grande, direttamente nel browser",
@@ -2582,7 +2648,7 @@
    "forks": 0,
    "license": null,
    "createdAt": "2026-11-27T09:01:10Z",
-   "updatedAt": "2026-11-27T09:01:20Z",
+   "updatedAt": "2026-11-27T09:02:30Z",
    "repoUrl": "https://github.com/carellice/extract-audio-from-video",
    "webUrl": "https://carellice.github.io/extract-audio-from-video/",
    "links": [
@@ -3124,7 +3190,7 @@
     "mcp-server",
     "model-context-protocol"
    ],
-   "stars": 1,
+   "stars": 2,
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-10-27T15:41:22Z",
