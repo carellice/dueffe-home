@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-01T11:44:34.406Z",
+ "generatedAt": "2026-12-13T18:07:54.027Z",
  "owner": {
   "login": "carellice",
   "name": "Dueffe",
@@ -59,7 +59,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-10-06T16:46:46Z",
-   "updatedAt": "2026-12-01T10:54:28Z",
+   "updatedAt": "2026-12-11T17:12:52Z",
    "repoUrl": "https://github.com/carellice/hommaterial",
    "webUrl": "https://carellice.github.io/hommaterial/",
    "links": [
@@ -75,8 +75,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.93",
-     "url": "https://github.com/carellice/hommaterial/releases/tag/v1.93"
+     "label": "Release v1.115",
+     "url": "https://github.com/carellice/hommaterial/releases/tag/v1.115"
     },
     {
      "type": "releases",
@@ -95,17 +95,17 @@
    ],
    "video": "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/video/hommaterial-promo.mp4",
    "release": {
-    "tag": "v1.93",
-    "name": "Hommaterial 1.93",
-    "date": "2026-12-01T10:54:28Z",
-    "url": "https://github.com/carellice/hommaterial/releases/tag/v1.93",
-    "notes": "**Full Changelog**: https://github.com/carellice/hommaterial/compare/v1.92...v1.93",
+    "tag": "v1.115",
+    "name": "Hommaterial 1.115",
+    "date": "2026-12-11T17:12:44Z",
+    "url": "https://github.com/carellice/hommaterial/releases/tag/v1.115",
+    "notes": "**Full Changelog**: https://github.com/carellice/hommaterial/compare/v1.114...v1.115",
     "assets": [
      {
-      "name": "Hommaterial-v1.93.apk",
-      "url": "https://github.com/carellice/hommaterial/releases/download/v1.93/Hommaterial-v1.93.apk",
-      "size": 5644369,
-      "downloads": 1
+      "name": "Hommaterial-v1.115.apk",
+      "url": "https://github.com/carellice/hommaterial/releases/download/v1.115/Hommaterial-v1.115.apk",
+      "size": 5723846,
+      "downloads": 4
      }
     ]
    },
@@ -140,7 +140,7 @@
    "forks": 0,
    "license": null,
    "createdAt": "2026-10-28T11:41:54Z",
-   "updatedAt": "2026-11-28T12:29:31Z",
+   "updatedAt": "2026-12-10T10:29:21Z",
    "repoUrl": "https://github.com/carellice/money",
    "webUrl": null,
    "links": [
@@ -151,8 +151,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.29.0",
-     "url": "https://github.com/carellice/money/releases/tag/v1.29.0"
+     "label": "Release v1.29.1",
+     "url": "https://github.com/carellice/money/releases/tag/v1.29.1"
     },
     {
      "type": "releases",
@@ -169,15 +169,15 @@
    "screenshots": [],
    "video": null,
    "release": {
-    "tag": "v1.29.0",
-    "name": "Money 1.29.0",
-    "date": "2026-11-28T09:29:12Z",
-    "url": "https://github.com/carellice/money/releases/tag/v1.29.0",
-    "notes": "## Novita'\n- Conti con proprietario: Para i conti chiede da quale conto a quale spostare i soldi e registra il trasferimento, su app e PWA\n- Server PWA 1.21.0: mese da scegliere da un elenco toccandone il nome",
+    "tag": "v1.29.1",
+    "name": "Money 1.29.1",
+    "date": "2026-12-10T10:29:12Z",
+    "url": "https://github.com/carellice/money/releases/tag/v1.29.1",
+    "notes": "## Novita'\n- Stile Dueffe fedele al design system: su tutte le pagine l'Aurora di Dueffe Home e Kanso con nebulose e pulviscolo che sale, titoli con la sottolineatura d'oro disegnata e pressione a molla del design system, su app e PWA\n- Server PWA 1.22.0: conti con proprietario, Para i conti sposta i soldi da un conto all'altro",
     "assets": [
      {
-      "name": "Money-1.29.0.apk",
-      "url": "https://github.com/carellice/money/releases/download/v1.29.0/Money-1.29.0.apk",
+      "name": "Money-1.29.1.apk",
+      "url": "https://github.com/carellice/money/releases/download/v1.29.1/Money-1.29.1.apk",
       "size": 7235285,
       "downloads": 4
      }
@@ -262,7 +262,7 @@
       "name": "Chiarella-1.25.apk",
       "url": "https://github.com/carellice/chiarella/releases/download/v1.25/Chiarella-1.25.apk",
       "size": 44381992,
-      "downloads": 19
+      "downloads": 20
      },
      {
       "name": "Chiarella-Web-1.25.zip",
@@ -434,6 +434,84 @@
    "dueffe": false
   },
   {
+   "id": "Vuppienne",
+   "name": "Vuppienne",
+   "description": "Tailscale e Surfshark accesi insieme, in un'unica app per Android, Android TV e Windows",
+   "about": "Vuppienne mette Tailscale e Surfshark nella stessa VPN: la tailnet passa da Tailscale, tutto il resto esce da Surfshark, e la rete di casa resta raggiungibile. Un pulsante accende e spegne tutto, una notifica mostra lo stato.\n\n1. Scarica Vuppienne.apk (telefono e Android TV) o Vuppienne-Windows.zip dall'ultima release. 2. Accedi a Tailscale dall'app, con il browser o con il codice QR. 3. Per Surfshark incolla la chiave privata e scegli il server, oppure importa il file .conf.",
+   "features": [
+    "🔀 Tailscale e Surfshark accesi insieme dentro un'unica VPN",
+    "🏠 La rete di casa resta raggiungibile: TV, Chromecast e server locali",
+    "🔑 Surfshark con la sola chiave privata e il server scelto dall'elenco, oppure con il file .conf",
+    "📺 Android TV: si usa col telecomando, chiave e configurazione arrivano dal telefono con un codice QR",
+    "🔔 Notifica di stato con il tasto Spegni",
+    "🪟 Windows: Tailscale e WireGuard comandati da un solo pulsante, icona nell'area di notifica"
+   ],
+   "category": "android",
+   "platforms": [
+    "android",
+    "windows"
+   ],
+   "language": "Kotlin",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": null,
+   "createdAt": "2026-12-13T17:04:23Z",
+   "updatedAt": "2026-12-13T18:07:19Z",
+   "repoUrl": "https://github.com/carellice/Vuppienne",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/Vuppienne"
+    },
+    {
+     "type": "release",
+     "label": "Release v0.3.0",
+     "url": "https://github.com/carellice/Vuppienne/releases/tag/v0.3.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/Vuppienne/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/Vuppienne/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/Vuppienne/main/art/icon.png?v=3a095960",
+   "screenshots": [],
+   "video": null,
+   "release": {
+    "tag": "v0.3.0",
+    "name": "v0.3.0",
+    "date": "2026-12-13T18:07:28Z",
+    "url": "https://github.com/carellice/Vuppienne/releases/tag/v0.3.0",
+    "notes": "- Surfshark con la sola chiave privata: incollala e scegli il server dall'elenco ufficiale di Surfshark, con ricerca per paese o città (Android, Android TV e Windows)\n- Sulla TV: dal codice QR il telefono può inserire chiave e server, oltre a inviare il file .conf\n- Cambiare paese è un tocco: la chiave resta, scegli solo un altro server\n- Android: il dialogo non finisce più sotto la tastiera\n\n**Android / Android TV:** scarica **Vuppienne.apk**, aggiorna la 0.2.0.\n**Windows:** scarica **Vuppienne-Windows.zip**, estrai e avvia Vuppienne.exe.",
+    "assets": [
+     {
+      "name": "Vuppienne-Windows.zip",
+      "url": "https://github.com/carellice/Vuppienne/releases/download/v0.3.0/Vuppienne-Windows.zip",
+      "size": 63848851,
+      "downloads": 0
+     },
+     {
+      "name": "Vuppienne.apk",
+      "url": "https://github.com/carellice/Vuppienne/releases/download/v0.3.0/Vuppienne.apk",
+      "size": 39398181,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": false,
+   "hidden": false,
+   "androidPackage": "dev.vuppienne",
+   "dueffe": false
+  },
+  {
    "id": "kanso",
    "name": "Kanso Launcher",
    "description": "Launcher minimalista per il benessere digitale: tre schermate, ricerca universale e un respiro prima delle app che distraggono",
@@ -458,7 +536,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-11-15T15:01:57Z",
-   "updatedAt": "2026-11-30T11:06:36Z",
+   "updatedAt": "2026-12-12T23:47:57Z",
    "repoUrl": "https://github.com/carellice/kanso",
    "webUrl": null,
    "links": [
@@ -469,8 +547,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.25.3",
-     "url": "https://github.com/carellice/kanso/releases/tag/v1.25.3"
+     "label": "Release v1.54.0",
+     "url": "https://github.com/carellice/kanso/releases/tag/v1.54.0"
     },
     {
      "type": "releases",
@@ -487,22 +565,20 @@
    "screenshots": [
     "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/orologio.jpg",
     "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/agenda.jpg",
-    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/libreria.jpg",
-    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/attrito.jpg",
     "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/ricerca.jpg"
    ],
    "video": null,
    "release": {
-    "tag": "v1.25.3",
-    "name": "Kanso 1.25.3",
-    "date": "2026-11-30T11:06:40Z",
-    "url": "https://github.com/carellice/kanso/releases/tag/v1.25.3",
-    "notes": "## Kanso 1.25.3\n\n### Novita\n- Pulsante Claude in Home, accanto a Gemini\n\nScarica **Kanso-v1.25.3.apk** e installalo.\n\nAndroid 9 o successivo.",
+    "tag": "v1.54.0",
+    "name": "Kanso 1.54.0",
+    "date": "2026-12-12T23:47:51Z",
+    "url": "https://github.com/carellice/kanso/releases/tag/v1.54.0",
+    "notes": "## Kanso 1.54.0\n\n### Novita\n- Impostazioni come in hommaterial: sezioni a fisarmonica chiuse all'arrivo e una barra di ricerca che mostra solo le sezioni trovate, già aperte\n- Tablet e orizzontale: le pagine Widget e Agenda restano a una larghezza comoda da leggere, centrate, invece di stirarsi da un bordo all'altro\n- Server 1.3.0\n\nScarica **Kanso-v1.54.0.apk** e installalo.\n\nAndroid 9 o successivo.",
     "assets": [
      {
-      "name": "Kanso-v1.25.3.apk",
-      "url": "https://github.com/carellice/kanso/releases/download/v1.25.3/Kanso-v1.25.3.apk",
-      "size": 4728326,
+      "name": "Kanso-v1.54.0.apk",
+      "url": "https://github.com/carellice/kanso/releases/download/v1.54.0/Kanso-v1.54.0.apk",
+      "size": 5075958,
       "downloads": 3
      }
     ]
@@ -510,6 +586,93 @@
    "featured": false,
    "hidden": false,
    "androidPackage": "app.kanso",
+   "dueffe": false
+  },
+  {
+   "id": "CasaDeck",
+   "name": "CasaDeck",
+   "description": "App Android nativa per gestire il tuo home server CasaOS",
+   "about": "CasaDeck è l'app Android nativa per il tuo home server CasaOS: monitora le risorse, gestisci i file, apri le app e usa la shell, tutto dal telefono.\n\n1. Scarica CasaDeck.apk dall'ultima release. 2. Aprilo sul telefono e consenti l'installazione da origini sconosciute. 3. Inserisci l'indirizzo di CasaOS (es. http://192.168.1.10) e le tue credenziali.",
+   "features": [
+    "📊 Dashboard in tempo reale: CPU, RAM, disco, temperatura, rete e grafico del carico degli ultimi 90 secondi",
+    "📱 App: vedi e apri le app installate su CasaOS, con il loro stato",
+    "📁 File manager: sfoglia il server e carica file e intere cartelle, anche in background",
+    "💻 Terminale SSH: la password resta in memoria solo mentre l'app è aperta",
+    "🧩 Widget per la home: risorse, stato del server e griglia delle app CasaOS",
+    "⚡ Riquadro Impostazioni rapide per raggiungere le tue app dalla tendina"
+   ],
+   "category": "android",
+   "platforms": [
+    "android",
+    "windows"
+   ],
+   "language": "Kotlin",
+   "topics": [],
+   "stars": 1,
+   "forks": 0,
+   "license": null,
+   "createdAt": "2026-11-06T11:35:56Z",
+   "updatedAt": "2026-12-09T15:01:03Z",
+   "repoUrl": "https://github.com/carellice/CasaDeck",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/CasaDeck"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.4",
+     "url": "https://github.com/carellice/CasaDeck/releases/tag/v1.4"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/CasaDeck/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/CasaDeck/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/CasaDeck/main/art/icon.png?v=695a599d",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/CasaDeck/main/art/screenshots/home-light.png",
+    "https://raw.githubusercontent.com/carellice/CasaDeck/main/art/screenshots/home-dark.png",
+    "https://raw.githubusercontent.com/carellice/CasaDeck/main/art/screenshots/files.png",
+    "https://raw.githubusercontent.com/carellice/CasaDeck/main/art/screenshots/terminal.png",
+    "https://raw.githubusercontent.com/carellice/CasaDeck/main/art/screenshots/settings.png",
+    "https://raw.githubusercontent.com/carellice/CasaDeck/main/art/screenshots/widget.png",
+    "https://raw.githubusercontent.com/carellice/CasaDeck/main/art/screenshots/windows-home.png",
+    "https://raw.githubusercontent.com/carellice/CasaDeck/main/art/screenshots/windows-files.png"
+   ],
+   "video": null,
+   "release": {
+    "tag": "v1.4",
+    "name": "v1.4",
+    "date": "2026-12-09T15:01:21Z",
+    "url": "https://github.com/carellice/CasaDeck/releases/tag/v1.4",
+    "notes": "- New: file manager multi-select. Copy or cut several files and folders and paste them in another folder, or download them all at once (Android: long press to select; Windows: Ctrl/Shift + click, Ctrl+C / Ctrl+X / Ctrl+V).\n\n**Windows:** download **CasaDeck-Windows.zip**, unzip it anywhere and run CasaDeck.exe, or update from Settings.\n**Android:** download **CasaDeck.apk**; it updates 1.3 in place.",
+    "assets": [
+     {
+      "name": "CasaDeck-Windows.zip",
+      "url": "https://github.com/carellice/CasaDeck/releases/download/v1.4/CasaDeck-Windows.zip",
+      "size": 64216100,
+      "downloads": 1
+     },
+     {
+      "name": "CasaDeck.apk",
+      "url": "https://github.com/carellice/CasaDeck/releases/download/v1.4/CasaDeck.apk",
+      "size": 2713203,
+      "downloads": 2
+     }
+    ]
+   },
+   "featured": false,
+   "hidden": false,
+   "androidPackage": "dev.casadeck",
    "dueffe": false
   },
   {
@@ -593,78 +756,6 @@
    "featured": false,
    "hidden": false,
    "androidPackage": "app.declutty",
-   "dueffe": false
-  },
-  {
-   "id": "sonora",
-   "name": "Sonora",
-   "description": "Sonora: YouTube Music in streaming dal tuo server di casa (CasaOS) - web app e app Android",
-   "about": "La tua musica da YouTube Music, in streaming dal tuo server di casa (CasaOS, Raspberry Pi o qualsiasi Linux con Docker) verso telefono e browser.\n\nLo script ti guida: controlla Docker e CasaOS, chiede cartella dati, porta (predefinita 8110) e fuso orario, controlla Tailscale e, se manca, si offre di installarlo e collegarlo; poi costruisce Sonora, la aggiunge alla dashboard di CasaOS, la pubblica su Tailscale e ti chiede se vuoi gli aggiornamenti automatici ogni notte.",
-   "features": [
-    "Web app (PWA) con lo stesso stile dell'app Android, adattata anche a PC e tablet: si apre dall'icona di CasaOS e si installa come app dal browser.",
-    "App Android nativa, scaricabile direttamente dal tuo server.",
-    "Profili separati: ognuno ha la sua libreria (brani, album, artisti) e le sue playlist.",
-    "Ricerca di brani, album, artisti e playlist; radio automatica dopo un brano; coda, ripetizione, riproduzione casuale; controlli dalla schermata di blocco.",
-    "Accesso da fuori casa con Tailscale (HTTPS vero, solo i tuoi dispositivi)."
-   ],
-   "category": "android",
-   "platforms": [
-    "android",
-    "windows",
-    "web"
-   ],
-   "language": "Kotlin",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": null,
-   "createdAt": "2026-11-12T16:58:43Z",
-   "updatedAt": "2026-11-20T11:15:49Z",
-   "repoUrl": "https://github.com/carellice/sonora",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/sonora"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.7.1",
-     "url": "https://github.com/carellice/sonora/releases/tag/v1.7.1"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/sonora/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/sonora/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/sonora/main/web/public/icon-512.png?v=a73fada7",
-   "screenshots": [],
-   "video": null,
-   "release": {
-    "tag": "v1.7.1",
-    "name": "Sonora 1.7.1",
-    "date": "2026-11-20T11:15:49Z",
-    "url": "https://github.com/carellice/sonora/releases/tag/v1.7.1",
-    "notes": "App Android di Sonora 1.7.1.\n\nInstallala dal tuo server (Impostazioni → Scarica l'app Android) oppure scarica Sonora.apk qui sotto.\nI server con sonora-aggiorna si aggiornano a questa versione (ogni notte o con sudo sonora-aggiorna).",
-    "assets": [
-     {
-      "name": "Sonora.apk",
-      "url": "https://github.com/carellice/sonora/releases/download/v1.7.1/Sonora.apk",
-      "size": 3545546,
-      "downloads": 5
-     }
-    ]
-   },
-   "featured": false,
-   "hidden": false,
-   "androidPackage": "it.casa.sonora",
    "dueffe": false
   },
   {
@@ -956,7 +1047,7 @@
       "name": "MyExperience-v1.8.0.apk",
       "url": "https://github.com/carellice/MyExperience/releases/download/v1.8.0/MyExperience-v1.8.0.apk",
       "size": 14563062,
-      "downloads": 3
+      "downloads": 4
      }
     ]
    },
@@ -1205,93 +1296,6 @@
    "dueffe": false
   },
   {
-   "id": "CasaDeck",
-   "name": "CasaDeck",
-   "description": "App Android nativa per gestire il tuo home server CasaOS",
-   "about": "CasaDeck è l'app Android nativa per il tuo home server CasaOS: monitora le risorse, gestisci i file, apri le app e usa la shell, tutto dal telefono.\n\n1. Scarica CasaDeck.apk dall'ultima release. 2. Aprilo sul telefono e consenti l'installazione da origini sconosciute. 3. Inserisci l'indirizzo di CasaOS (es. http://192.168.1.10) e le tue credenziali.",
-   "features": [
-    "📊 Dashboard in tempo reale: CPU, RAM, disco, temperatura, rete e grafico del carico degli ultimi 90 secondi",
-    "📱 App: vedi e apri le app installate su CasaOS, con il loro stato",
-    "📁 File manager: sfoglia il server e carica file e intere cartelle, anche in background",
-    "💻 Terminale SSH: la password resta in memoria solo mentre l'app è aperta",
-    "🧩 Widget per la home: risorse, stato del server e griglia delle app CasaOS",
-    "⚡ Riquadro Impostazioni rapide per raggiungere le tue app dalla tendina"
-   ],
-   "category": "android",
-   "platforms": [
-    "android",
-    "windows"
-   ],
-   "language": "Kotlin",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": null,
-   "createdAt": "2026-11-06T11:35:56Z",
-   "updatedAt": "2026-11-06T20:53:59Z",
-   "repoUrl": "https://github.com/carellice/CasaDeck",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/CasaDeck"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.3",
-     "url": "https://github.com/carellice/CasaDeck/releases/tag/v1.3"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/CasaDeck/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/CasaDeck/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/CasaDeck/main/art/icon.png?v=695a599d",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/CasaDeck/main/art/screenshots/home-light.png",
-    "https://raw.githubusercontent.com/carellice/CasaDeck/main/art/screenshots/home-dark.png",
-    "https://raw.githubusercontent.com/carellice/CasaDeck/main/art/screenshots/files.png",
-    "https://raw.githubusercontent.com/carellice/CasaDeck/main/art/screenshots/terminal.png",
-    "https://raw.githubusercontent.com/carellice/CasaDeck/main/art/screenshots/settings.png",
-    "https://raw.githubusercontent.com/carellice/CasaDeck/main/art/screenshots/widget.png",
-    "https://raw.githubusercontent.com/carellice/CasaDeck/main/art/screenshots/windows-home.png",
-    "https://raw.githubusercontent.com/carellice/CasaDeck/main/art/screenshots/windows-files.png"
-   ],
-   "video": null,
-   "release": {
-    "tag": "v1.3",
-    "name": "v1.3",
-    "date": "2026-11-06T20:54:07Z",
-    "url": "https://github.com/carellice/CasaDeck/releases/tag/v1.3",
-    "notes": "- New: native Windows app (WinUI 3) with dashboard, apps, file manager with drag & drop uploads, SSH terminal and settings. It updates itself from GitHub releases.\n- Android: no changes, the version number follows the Windows release.\n\n**Windows:** download **CasaDeck-Windows.zip**, unzip it anywhere and run CasaDeck.exe (nothing else to install).\n**Android:** download **CasaDeck.apk**; it updates 1.2 in place.",
-    "assets": [
-     {
-      "name": "CasaDeck-Windows.zip",
-      "url": "https://github.com/carellice/CasaDeck/releases/download/v1.3/CasaDeck-Windows.zip",
-      "size": 64162365,
-      "downloads": 1
-     },
-     {
-      "name": "CasaDeck.apk",
-      "url": "https://github.com/carellice/CasaDeck/releases/download/v1.3/CasaDeck.apk",
-      "size": 2713203,
-      "downloads": 1
-     }
-    ]
-   },
-   "featured": false,
-   "hidden": false,
-   "androidPackage": "dev.casadeck",
-   "dueffe": false
-  },
-  {
    "id": "ND2.0",
    "name": "ND2.0",
    "description": "Non disturbare, ma con intelligenza: una modalità Non disturbare per Android che lascia passare solo i contatti e le app che contano.",
@@ -1373,7 +1377,7 @@
    "id": "arcade-classici",
    "name": "Arcadio",
    "description": "Snake, Campo Minato, Breakout e Invasori rivisitati in chiave neon/3D per Android (Kotlin + Jetpack Compose)",
-   "about": "Otto giochi classici rivisitati in chiave neon/synthwave e 3D, per Android.\n\n▶ Guarda il video di presentazione (53 s, musica originale)",
+   "about": "Nove giochi classici rivisitati in chiave neon/synthwave e 3D, per Android.\n\n▶ Guarda il video di presentazione (53 s, musica originale)",
    "features": [
     "Snake – movimento fluido, bordi attraversabili, stella bonus",
     "Campo Minato – tre difficoltà, prima mossa sicura, apertura rapida sui numeri",
@@ -1402,7 +1406,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-10-16T10:13:54Z",
-   "updatedAt": "2026-11-27T14:14:10Z",
+   "updatedAt": "2026-12-13T11:02:59Z",
    "repoUrl": "https://github.com/carellice/arcade-classici",
    "webUrl": null,
    "links": [
@@ -1413,8 +1417,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.9.1",
-     "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.9.1"
+     "label": "Release v1.13.0",
+     "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.13.0"
     },
     {
      "type": "releases",
@@ -1433,17 +1437,17 @@
    ],
    "video": "https://raw.githubusercontent.com/carellice/arcade-classici/main/docs/trailer.mp4",
    "release": {
-    "tag": "v1.9.1",
-    "name": "Arcadio 1.9.1",
-    "date": "2026-11-27T14:14:07Z",
-    "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.9.1",
-    "notes": "Blocchi: il tasto CADUTA sta in alto, sotto il riquadro PROSSIMO, così non si preme per errore\n\n---\nScarica **Arcadio.apk** qui sotto e installalo, oppure aggiorna direttamente dall'app: **Impostazioni → Aggiornamenti**.",
+    "tag": "v1.13.0",
+    "name": "Arcadio 1.13.0",
+    "date": "2026-12-13T11:02:57Z",
+    "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.13.0",
+    "notes": "- Nuovo stile grafico Dueffe da scegliere nelle Opzioni accanto al retro: superfici calde, avorio e oro, font Bricolage e Inter, home con i giochi in card, scheda gioco, opzioni, pause e tutorial ridisegnati, transizioni a scorrimento e grafica morbida dentro tutti i giochi\n\n---\nScarica **Arcadio.apk** qui sotto e installalo, oppure aggiorna direttamente dall'app: **Impostazioni → Aggiornamenti**.",
     "assets": [
      {
       "name": "Arcadio.apk",
-      "url": "https://github.com/carellice/arcade-classici/releases/download/v1.9.1/Arcadio.apk",
-      "size": 1091716,
-      "downloads": 4
+      "url": "https://github.com/carellice/arcade-classici/releases/download/v1.13.0/Arcadio.apk",
+      "size": 1946064,
+      "downloads": 3
      }
     ]
    },
@@ -1747,7 +1751,7 @@
       "name": "FunCouple-v1.0.5.apk",
       "url": "https://github.com/carellice/funcouple/releases/download/v1.0.5/FunCouple-v1.0.5.apk",
       "size": 19126041,
-      "downloads": 1
+      "downloads": 3
      }
     ]
    },
@@ -1926,7 +1930,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-10-28T15:30:03Z",
-   "updatedAt": "2026-11-30T09:47:52Z",
+   "updatedAt": "2026-12-13T13:09:19Z",
    "repoUrl": "https://github.com/carellice/IPTVISION",
    "webUrl": null,
    "links": [
@@ -1937,8 +1941,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.39.2",
-     "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.39.2"
+     "label": "Release v1.44.1",
+     "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.44.1"
     },
     {
      "type": "releases",
@@ -1959,35 +1963,35 @@
    ],
    "video": null,
    "release": {
-    "tag": "v1.39.2",
-    "name": "IPTVISION 1.39.2",
-    "date": "2026-11-30T09:41:01Z",
-    "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.39.2",
-    "notes": "- Ricerca su Windows: Invio non chiude più la pagina e non apre il primo risultato; film, serie e canali scelti dai risultati aperti da \"Film e serie\" chiudono quella pagina, prima l'episodio si sentiva ma il video restava coperto\n- Server PWA 2.27.1: allineato alla release 1.39.1\n\n---\n**Windows:** scarica `IPTVISION-Setup-1.39.2.exe` e avvialo (non servono permessi di amministratore).\n**Android e Android TV:** scarica `IPTVISION-1.39.2.apk` sul dispositivo e aprilo (consenti l'installazione da origini sconosciute).\n**TV LG (webOS):** installa `IPTVISION-1.39.2.ipk` dal PC con la modalità sviluppatore attiva (guida nel README).\n**TV Samsung (Tizen):** avvia `tizen\\installa-tv.bat`: scarica `IPTVISION-1.39.2.wgt`, lo firma e lo installa (guida nel README).\nChi ha già IPTVISION riceve l'aggiornamento direttamente dall'app (Impostazioni → Aggiornamenti).",
+    "tag": "v1.44.1",
+    "name": "IPTVISION 1.44.1",
+    "date": "2026-12-13T13:09:54Z",
+    "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.44.1",
+    "notes": "- Flusso diretto: con un server di casa ancora senza la funzione, al posto di \"Non trovato\" le app dicono di aggiornarlo alla 2.32.0 (sudo iptvision-aggiorna) e l'interruttore torna spento (Android, Windows, iPhone, TV LG e Samsung)\n- Server PWA 2.32.0: allineato alla release 1.44.0, con il flusso diretto per le app\n\n---\n**Windows:** scarica `IPTVISION-Setup-1.44.1.exe` e avvialo (non servono permessi di amministratore).\n**Android e Android TV:** scarica `IPTVISION-1.44.1.apk` sul dispositivo e aprilo (consenti l'installazione da origini sconosciute).\n**TV LG (webOS):** installa `IPTVISION-1.44.1.ipk` dal PC con la modalità sviluppatore attiva (guida nel README).\n**TV Samsung (Tizen):** avvia `tizen\\installa-tv.bat`: scarica `IPTVISION-1.44.1.wgt`, lo firma e lo installa (guida nel README).\nChi ha già IPTVISION riceve l'aggiornamento direttamente dall'app (Impostazioni → Aggiornamenti).",
     "assets": [
      {
-      "name": "IPTVISION-1.39.2.apk",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.39.2/IPTVISION-1.39.2.apk",
-      "size": 9731574,
-      "downloads": 8
+      "name": "IPTVISION-1.44.1.apk",
+      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.44.1/IPTVISION-1.44.1.apk",
+      "size": 9747958,
+      "downloads": 7
      },
      {
-      "name": "IPTVISION-1.39.2.ipk",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.39.2/IPTVISION-1.39.2.ipk",
-      "size": 812468,
+      "name": "IPTVISION-1.44.1.ipk",
+      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.44.1/IPTVISION-1.44.1.ipk",
+      "size": 814476,
       "downloads": 1
      },
      {
-      "name": "IPTVISION-1.39.2.wgt",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.39.2/IPTVISION-1.39.2.wgt",
-      "size": 836498,
+      "name": "IPTVISION-1.44.1.wgt",
+      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.44.1/IPTVISION-1.44.1.wgt",
+      "size": 839710,
       "downloads": 1
      },
      {
-      "name": "IPTVISION-Setup-1.39.2.exe",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.39.2/IPTVISION-Setup-1.39.2.exe",
-      "size": 72195105,
-      "downloads": 5
+      "name": "IPTVISION-Setup-1.44.1.exe",
+      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.44.1/IPTVISION-Setup-1.44.1.exe",
+      "size": 72210270,
+      "downloads": 2
      }
     ]
    },
@@ -2362,13 +2366,13 @@
       "name": "MonitorSwitch-portable-win-x64.zip",
       "url": "https://github.com/carellice/MonitorSwitch/releases/download/v3.0.1/MonitorSwitch-portable-win-x64.zip",
       "size": 154470,
-      "downloads": 7
+      "downloads": 13
      },
      {
       "name": "MonitorSwitch.exe",
       "url": "https://github.com/carellice/MonitorSwitch/releases/download/v3.0.1/MonitorSwitch.exe",
       "size": 249344,
-      "downloads": 9
+      "downloads": 12
      }
     ]
    },
@@ -2566,17 +2570,17 @@
    "about": "🇮🇹 La mappa interattiva dei segreti di GTA VI · 🇬🇧 The interactive map of GTA VI secrets carellice.github.io/vc6discovery\n\nVC6 Discovery è un fan site su Grand Theft Auto VI. Mostra sulla mappa ufficiale di Leonida i punti che vale la pena raggiungere:",
    "features": [
     "Mappa del gioco dettagliata fino alle singole strade ed edifici (tasselli di GTAVIMap, con MapLibre)",
-    "Zoom con i tasti +/−, pinch su touch e trackpad, oppure Ctrl + rotella (la rotella da sola scorre la pagina)",
+    "Mappa su una pagina a parte a tutto schermo (map.html): zoom con rotella, pinch o tasti +/−",
+    "Le schede categoria della home aprono la mappa già filtrata (es. map.html?c=secret)",
     "Clic su un punto: la mappa vola lì, lo evidenzia e sbiadisce gli altri",
     "Filtri per categoria, ricerca, settore della griglia (es. G8) per ogni punto",
-    "Stato dei glitch: Funziona, Incerto, Patchato",
-    "Italiano e inglese: lingua scelta in automatico dal browser, cambiabile in alto a destra"
+    "Stato dei glitch: Funziona, Incerto, Patchato"
    ],
    "category": "web",
    "platforms": [
     "web"
    ],
-   "language": "HTML",
+   "language": "JavaScript",
    "topics": [
     "github-pages",
     "gta-vi",
@@ -2584,11 +2588,11 @@
     "interactive-map",
     "leonida"
    ],
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "license": null,
    "createdAt": "2026-12-01T11:05:29Z",
-   "updatedAt": "2026-12-01T11:35:32Z",
+   "updatedAt": "2026-12-02T12:39:57Z",
    "repoUrl": "https://github.com/carellice/vc6discovery",
    "webUrl": "https://carellice.github.io/vc6discovery/",
    "links": [

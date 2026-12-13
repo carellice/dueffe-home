@@ -370,6 +370,24 @@
       "platforms": [
         "web"
       ]
+    },
+    "Vuppienne": {
+      "name": "Vuppienne",
+      "category": "android",
+      "platforms": [
+        "android",
+        "windows"
+      ],
+      "description": "Tailscale e Surfshark accesi insieme, in un'unica app per Android, Android TV e Windows",
+      "about": "Vuppienne mette Tailscale e Surfshark nella stessa VPN: la tailnet passa da Tailscale, tutto il resto esce da Surfshark, e la rete di casa resta raggiungibile. Un pulsante accende e spegne tutto, una notifica mostra lo stato.\n\n1. Scarica Vuppienne.apk (telefono e Android TV) o Vuppienne-Windows.zip dall'ultima release. 2. Accedi a Tailscale dall'app, con il browser o con il codice QR. 3. Per Surfshark incolla la chiave privata e scegli il server, oppure importa il file .conf.",
+      "features": [
+        "🔀 Tailscale e Surfshark accesi insieme dentro un'unica VPN",
+        "🏠 La rete di casa resta raggiungibile: TV, Chromecast e server locali",
+        "🔑 Surfshark con la sola chiave privata e il server scelto dall'elenco, oppure con il file .conf",
+        "📺 Android TV: si usa col telecomando, chiave e configurazione arrivano dal telefono con un codice QR",
+        "🔔 Notifica di stato con il tasto Spegni",
+        "🪟 Windows: Tailscale e WireGuard comandati da un solo pulsante, icona nell'area di notifica"
+      ]
     }
   }
 }
