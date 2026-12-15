@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T18:08:10.903Z",
+ "generatedAt": "2026-12-15T09:35:37.368Z",
  "owner": {
   "login": "carellice",
   "name": "Dueffe",
@@ -434,84 +434,6 @@
    "dueffe": false
   },
   {
-   "id": "Vuppienne",
-   "name": "Vuppienne",
-   "description": "Tailscale e Surfshark accesi insieme, in un'unica app per Android, Android TV e Windows",
-   "about": "Vuppienne mette Tailscale e Surfshark nella stessa VPN: la tailnet passa da Tailscale, tutto il resto esce da Surfshark, e la rete di casa resta raggiungibile. Un pulsante accende e spegne tutto, una notifica mostra lo stato.\n\n1. Scarica Vuppienne.apk (telefono e Android TV) o Vuppienne-Windows.zip dall'ultima release. 2. Accedi a Tailscale dall'app, con il browser o con il codice QR. 3. Per Surfshark incolla la chiave privata e scegli il server, oppure importa il file .conf.",
-   "features": [
-    "🔀 Tailscale e Surfshark accesi insieme dentro un'unica VPN",
-    "🏠 La rete di casa resta raggiungibile: TV, Chromecast e server locali",
-    "🔑 Surfshark con la sola chiave privata e il server scelto dall'elenco, oppure con il file .conf",
-    "📺 Android TV: si usa col telecomando, chiave e configurazione arrivano dal telefono con un codice QR",
-    "🔔 Notifica di stato con il tasto Spegni",
-    "🪟 Windows: Tailscale e WireGuard comandati da un solo pulsante, icona nell'area di notifica"
-   ],
-   "category": "android",
-   "platforms": [
-    "android",
-    "windows"
-   ],
-   "language": "Kotlin",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": null,
-   "createdAt": "2026-12-13T17:04:23Z",
-   "updatedAt": "2026-12-13T18:07:19Z",
-   "repoUrl": "https://github.com/carellice/Vuppienne",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/Vuppienne"
-    },
-    {
-     "type": "release",
-     "label": "Release v0.3.0",
-     "url": "https://github.com/carellice/Vuppienne/releases/tag/v0.3.0"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/Vuppienne/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/Vuppienne/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/Vuppienne/main/art/icon.png?v=3a095960",
-   "screenshots": [],
-   "video": null,
-   "release": {
-    "tag": "v0.3.0",
-    "name": "v0.3.0",
-    "date": "2026-12-13T18:07:28Z",
-    "url": "https://github.com/carellice/Vuppienne/releases/tag/v0.3.0",
-    "notes": "- Surfshark con la sola chiave privata: incollala e scegli il server dall'elenco ufficiale di Surfshark, con ricerca per paese o città (Android, Android TV e Windows)\n- Sulla TV: dal codice QR il telefono può inserire chiave e server, oltre a inviare il file .conf\n- Cambiare paese è un tocco: la chiave resta, scegli solo un altro server\n- Android: il dialogo non finisce più sotto la tastiera\n\n**Android / Android TV:** scarica **Vuppienne.apk**, aggiorna la 0.2.0.\n**Windows:** scarica **Vuppienne-Windows.zip**, estrai e avvia Vuppienne.exe.",
-    "assets": [
-     {
-      "name": "Vuppienne-Windows.zip",
-      "url": "https://github.com/carellice/Vuppienne/releases/download/v0.3.0/Vuppienne-Windows.zip",
-      "size": 63848851,
-      "downloads": 0
-     },
-     {
-      "name": "Vuppienne.apk",
-      "url": "https://github.com/carellice/Vuppienne/releases/download/v0.3.0/Vuppienne.apk",
-      "size": 39398181,
-      "downloads": 0
-     }
-    ]
-   },
-   "featured": false,
-   "hidden": false,
-   "androidPackage": "dev.vuppienne",
-   "dueffe": false
-  },
-  {
    "id": "kanso",
    "name": "Kanso Launcher",
    "description": "Launcher minimalista per il benessere digitale: tre schermate, ricerca universale e un respiro prima delle app che distraggono",
@@ -536,7 +458,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-11-15T15:01:57Z",
-   "updatedAt": "2026-12-12T23:47:57Z",
+   "updatedAt": "2026-12-13T23:22:25Z",
    "repoUrl": "https://github.com/carellice/kanso",
    "webUrl": null,
    "links": [
@@ -547,8 +469,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.54.0",
-     "url": "https://github.com/carellice/kanso/releases/tag/v1.54.0"
+     "label": "Release v1.57.0",
+     "url": "https://github.com/carellice/kanso/releases/tag/v1.57.0"
     },
     {
      "type": "releases",
@@ -569,23 +491,101 @@
    ],
    "video": null,
    "release": {
-    "tag": "v1.54.0",
-    "name": "Kanso 1.54.0",
-    "date": "2026-12-12T23:47:51Z",
-    "url": "https://github.com/carellice/kanso/releases/tag/v1.54.0",
-    "notes": "## Kanso 1.54.0\n\n### Novita\n- Impostazioni come in hommaterial: sezioni a fisarmonica chiuse all'arrivo e una barra di ricerca che mostra solo le sezioni trovate, già aperte\n- Tablet e orizzontale: le pagine Widget e Agenda restano a una larghezza comoda da leggere, centrate, invece di stirarsi da un bordo all'altro\n- Server 1.3.0\n\nScarica **Kanso-v1.54.0.apk** e installalo.\n\nAndroid 9 o successivo.",
+    "tag": "v1.57.0",
+    "name": "Kanso 1.57.0",
+    "date": "2026-12-13T23:22:16Z",
+    "url": "https://github.com/carellice/kanso/releases/tag/v1.57.0",
+    "notes": "## Kanso 1.57.0\n\n### Novita\n- Ricerca: tenendo premuta un'app compare «Disinstalla», che apre la richiesta di Android\n- Squadra del cuore: il suo stemma a colori sempre primo tra i pulsanti rapidi, che apre la scheda a tutto schermo, e la squadra tra i risultati della ricerca col suo nome o con «squadra del cuore»; le partite tornano in agenda e restano sul telefono anche se Kanso si riavvia o TheSportsDB risponde «troppe richieste», con meno richieste e senza rifarle riaprendo la scheda\n- Agenda: nella vista a elenco non compaiono più i giorni liberi, solo quelli con impegni o partite\n- Server 1.6.0\n\nScarica **Kanso-v1.57.0.apk** e installalo.\n\nAndroid 9 o successivo.",
     "assets": [
      {
-      "name": "Kanso-v1.54.0.apk",
-      "url": "https://github.com/carellice/kanso/releases/download/v1.54.0/Kanso-v1.54.0.apk",
-      "size": 5075958,
-      "downloads": 3
+      "name": "Kanso-v1.57.0.apk",
+      "url": "https://github.com/carellice/kanso/releases/download/v1.57.0/Kanso-v1.57.0.apk",
+      "size": 5110778,
+      "downloads": 4
      }
     ]
    },
    "featured": false,
    "hidden": false,
    "androidPackage": "app.kanso",
+   "dueffe": false
+  },
+  {
+   "id": "Vuppienne",
+   "name": "Vuppienne",
+   "description": "Tailscale e Surfshark accesi insieme, in un'unica app per Android, Android TV e Windows",
+   "about": "Vuppienne mette Tailscale e Surfshark nella stessa VPN: la tailnet passa da Tailscale, tutto il resto esce da Surfshark, e la rete di casa resta raggiungibile. Un pulsante accende e spegne tutto, una notifica mostra lo stato.\n\n1. Scarica Vuppienne.apk (telefono e Android TV) o Vuppienne-Windows.zip dall'ultima release. 2. Accedi a Tailscale dall'app, con il browser o con il codice QR. 3. Per Surfshark incolla la chiave privata e scegli il server, oppure importa il file .conf.",
+   "features": [
+    "🔀 Tailscale e Surfshark accesi insieme dentro un'unica VPN",
+    "🏠 La rete di casa resta raggiungibile: TV, Chromecast e server locali",
+    "🔑 Surfshark con la sola chiave privata e il server scelto dall'elenco, oppure con il file .conf",
+    "📺 Android TV: si usa col telecomando, chiave e configurazione arrivano dal telefono con un codice QR",
+    "🔔 Notifica di stato con il tasto Spegni",
+    "🪟 Windows: Tailscale e WireGuard comandati da un solo pulsante, icona nell'area di notifica"
+   ],
+   "category": "android",
+   "platforms": [
+    "android",
+    "windows"
+   ],
+   "language": "Go",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": null,
+   "createdAt": "2026-12-13T17:04:23Z",
+   "updatedAt": "2026-12-13T22:14:39Z",
+   "repoUrl": "https://github.com/carellice/Vuppienne",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/Vuppienne"
+    },
+    {
+     "type": "release",
+     "label": "Release v0.8.0",
+     "url": "https://github.com/carellice/Vuppienne/releases/tag/v0.8.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/Vuppienne/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/Vuppienne/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/Vuppienne/main/art/icon.png?v=3a095960",
+   "screenshots": [],
+   "video": null,
+   "release": {
+    "tag": "v0.8.0",
+    "name": "v0.8.0",
+    "date": "2026-12-13T22:14:47Z",
+    "url": "https://github.com/carellice/Vuppienne/releases/tag/v0.8.0",
+    "notes": "- Surfshark: con Surfshark acceso l'app, la notifica e Vuppienne per Windows mostrano da quale paese sei connesso.\n\n**Android / Android TV:** aggiornamento dall'app (**Aggiorna alla versione …**) oppure **Vuppienne.apk**.\n**Windows:** scarica il nuovo **Vuppienne-Windows.zip**.",
+    "assets": [
+     {
+      "name": "Vuppienne-Windows.zip",
+      "url": "https://github.com/carellice/Vuppienne/releases/download/v0.8.0/Vuppienne-Windows.zip",
+      "size": 63849030,
+      "downloads": 2
+     },
+     {
+      "name": "Vuppienne.apk",
+      "url": "https://github.com/carellice/Vuppienne/releases/download/v0.8.0/Vuppienne.apk",
+      "size": 39420505,
+      "downloads": 4
+     }
+    ]
+   },
+   "featured": false,
+   "hidden": false,
+   "androidPackage": "dev.vuppienne",
    "dueffe": false
   },
   {
@@ -608,7 +608,7 @@
    ],
    "language": "Kotlin",
    "topics": [],
-   "stars": 1,
+   "stars": 0,
    "forks": 0,
    "license": null,
    "createdAt": "2026-11-06T11:35:56Z",
@@ -1406,7 +1406,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-10-16T10:13:54Z",
-   "updatedAt": "2026-12-13T11:02:59Z",
+   "updatedAt": "2026-12-13T23:08:44Z",
    "repoUrl": "https://github.com/carellice/arcade-classici",
    "webUrl": null,
    "links": [
@@ -1417,8 +1417,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.13.0",
-     "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.13.0"
+     "label": "Release v1.13.1",
+     "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.13.1"
     },
     {
      "type": "releases",
@@ -1437,17 +1437,17 @@
    ],
    "video": "https://raw.githubusercontent.com/carellice/arcade-classici/main/docs/trailer.mp4",
    "release": {
-    "tag": "v1.13.0",
-    "name": "Arcadio 1.13.0",
-    "date": "2026-12-13T11:02:57Z",
-    "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.13.0",
-    "notes": "- Nuovo stile grafico Dueffe da scegliere nelle Opzioni accanto al retro: superfici calde, avorio e oro, font Bricolage e Inter, home con i giochi in card, scheda gioco, opzioni, pause e tutorial ridisegnati, transizioni a scorrimento e grafica morbida dentro tutti i giochi\n\n---\nScarica **Arcadio.apk** qui sotto e installalo, oppure aggiorna direttamente dall'app: **Impostazioni → Aggiornamenti**.",
+    "tag": "v1.13.1",
+    "name": "Arcadio 1.13.1",
+    "date": "2026-12-13T23:08:42Z",
+    "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.13.1",
+    "notes": "- Menu: niente più crash all'avvio sugli schermi piccoli o molto densi, quando l'anteprima di Snake nel cabinato restava senza spazio\n\n---\nScarica **Arcadio.apk** qui sotto e installalo, oppure aggiorna direttamente dall'app: **Impostazioni → Aggiornamenti**.",
     "assets": [
      {
       "name": "Arcadio.apk",
-      "url": "https://github.com/carellice/arcade-classici/releases/download/v1.13.0/Arcadio.apk",
+      "url": "https://github.com/carellice/arcade-classici/releases/download/v1.13.1/Arcadio.apk",
       "size": 1946064,
-      "downloads": 3
+      "downloads": 5
      }
     ]
    },
@@ -1751,7 +1751,7 @@
       "name": "FunCouple-v1.0.5.apk",
       "url": "https://github.com/carellice/funcouple/releases/download/v1.0.5/FunCouple-v1.0.5.apk",
       "size": 19126041,
-      "downloads": 3
+      "downloads": 4
      }
     ]
    },
@@ -1930,7 +1930,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-10-28T15:30:03Z",
-   "updatedAt": "2026-12-13T13:09:19Z",
+   "updatedAt": "2026-12-13T21:20:25Z",
    "repoUrl": "https://github.com/carellice/IPTVISION",
    "webUrl": null,
    "links": [
@@ -1941,8 +1941,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.44.1",
-     "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.44.1"
+     "label": "Release v1.47.0",
+     "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.47.0"
     },
     {
      "type": "releases",
@@ -1963,35 +1963,35 @@
    ],
    "video": null,
    "release": {
-    "tag": "v1.44.1",
-    "name": "IPTVISION 1.44.1",
-    "date": "2026-12-13T13:09:54Z",
-    "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.44.1",
-    "notes": "- Flusso diretto: con un server di casa ancora senza la funzione, al posto di \"Non trovato\" le app dicono di aggiornarlo alla 2.32.0 (sudo iptvision-aggiorna) e l'interruttore torna spento (Android, Windows, iPhone, TV LG e Samsung)\n- Server PWA 2.32.0: allineato alla release 1.44.0, con il flusso diretto per le app\n\n---\n**Windows:** scarica `IPTVISION-Setup-1.44.1.exe` e avvialo (non servono permessi di amministratore).\n**Android e Android TV:** scarica `IPTVISION-1.44.1.apk` sul dispositivo e aprilo (consenti l'installazione da origini sconosciute).\n**TV LG (webOS):** installa `IPTVISION-1.44.1.ipk` dal PC con la modalità sviluppatore attiva (guida nel README).\n**TV Samsung (Tizen):** avvia `tizen\\installa-tv.bat`: scarica `IPTVISION-1.44.1.wgt`, lo firma e lo installa (guida nel README).\nChi ha già IPTVISION riceve l'aggiornamento direttamente dall'app (Impostazioni → Aggiornamenti).",
+    "tag": "v1.47.0",
+    "name": "IPTVISION 1.47.0",
+    "date": "2026-12-13T21:20:20Z",
+    "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.47.0",
+    "notes": "- Solo con la VPN su tutte le app: senza VPN l'app non si collega n├® alla lista n├® al server, ferma video e download e apre solo le Impostazioni (Android, Windows, iPhone, TV LG e Samsung, PWA)\n- Server PWA 2.34.0: allineato alla release 1.46.0\n\n---\n**Windows:** scarica `IPTVISION-Setup-1.47.0.exe` e avvialo (non servono permessi di amministratore).\n**Android e Android TV:** scarica `IPTVISION-1.47.0.apk` sul dispositivo e aprilo (consenti l'installazione da origini sconosciute).\n**TV LG (webOS):** installa `IPTVISION-1.47.0.ipk` dal PC con la modalità sviluppatore attiva (guida nel README).\n**TV Samsung (Tizen):** avvia `tizen\\installa-tv.bat`: scarica `IPTVISION-1.47.0.wgt`, lo firma e lo installa (guida nel README).\nChi ha già IPTVISION riceve l'aggiornamento direttamente dall'app (Impostazioni → Aggiornamenti).",
     "assets": [
      {
-      "name": "IPTVISION-1.44.1.apk",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.44.1/IPTVISION-1.44.1.apk",
+      "name": "IPTVISION-1.47.0.apk",
+      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.47.0/IPTVISION-1.47.0.apk",
       "size": 9747958,
-      "downloads": 7
+      "downloads": 14
      },
      {
-      "name": "IPTVISION-1.44.1.ipk",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.44.1/IPTVISION-1.44.1.ipk",
-      "size": 814476,
+      "name": "IPTVISION-1.47.0.ipk",
+      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.47.0/IPTVISION-1.47.0.ipk",
+      "size": 815404,
       "downloads": 1
      },
      {
-      "name": "IPTVISION-1.44.1.wgt",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.44.1/IPTVISION-1.44.1.wgt",
-      "size": 839710,
+      "name": "IPTVISION-1.47.0.wgt",
+      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.47.0/IPTVISION-1.47.0.wgt",
+      "size": 841542,
       "downloads": 1
      },
      {
-      "name": "IPTVISION-Setup-1.44.1.exe",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.44.1/IPTVISION-Setup-1.44.1.exe",
-      "size": 72210270,
-      "downloads": 2
+      "name": "IPTVISION-Setup-1.47.0.exe",
+      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.47.0/IPTVISION-Setup-1.47.0.exe",
+      "size": 72223166,
+      "downloads": 5
      }
     ]
    },
@@ -2366,7 +2366,7 @@
       "name": "MonitorSwitch-portable-win-x64.zip",
       "url": "https://github.com/carellice/MonitorSwitch/releases/download/v3.0.1/MonitorSwitch-portable-win-x64.zip",
       "size": 154470,
-      "downloads": 13
+      "downloads": 14
      },
      {
       "name": "MonitorSwitch.exe",
@@ -2905,6 +2905,62 @@
     }
    ],
    "icon": "https://raw.githubusercontent.com/carellice/devdex/main/public/pwa-512x512.png?v=7493f053",
+   "screenshots": [],
+   "video": null,
+   "release": null,
+   "featured": false,
+   "hidden": false,
+   "androidPackage": null,
+   "dueffe": false
+  },
+  {
+   "id": "ricerca-casa",
+   "name": "Ricerca casa",
+   "description": "Skill per Claude Code: cerca casa su casa.it, immobiliare.it e idealista ogni mattina e ti manda su Telegram solo gli annunci nuovi",
+   "about": "Una skill per Claude Code: ogni mattina cerca casa su casa.it, immobiliare.it e idealista nelle tue zone e ti manda su Telegram solo gli annunci nuovi che rispettano i tuoi criteri.\n\nScrivi a Claude dove e cosa cerchi: installa tutto lui, su Windows, macOS o Linux, con mappa delle zone, criteri e ricerca automatica.",
+   "features": [
+    "🗺️ Mappa delle zone con budget, locali, metri quadri e caratteristiche obbligatorie",
+    "🔎 Cerca su casa.it, immobiliare.it e idealista e scarta aste, nude proprietà e case da ristrutturare",
+    "📲 Su Telegram ogni casa nuova con data dell'annuncio e bottoni Escludi e Preferita",
+    "🚫 Le case escluse spariscono e non tornano più, nemmeno da un altro portale",
+    "⏰ Ricerca automatica ogni mattina all'ora che scegli",
+    "🔒 Token e dati restano sul tuo computer"
+   ],
+   "category": "sviluppo",
+   "platforms": [],
+   "language": "Python",
+   "topics": [
+    "claude-code",
+    "claude-skill",
+    "italia",
+    "real-estate",
+    "telegram-bot"
+   ],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-12-15T09:35:12Z",
+   "updatedAt": "2026-12-15T09:35:18Z",
+   "repoUrl": "https://github.com/carellice/ricerca-casa",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/ricerca-casa"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/ricerca-casa/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/ricerca-casa/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/ricerca-casa/main/assets/icon.png?v=da9044de",
    "screenshots": [],
    "video": null,
    "release": null,

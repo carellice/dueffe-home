@@ -388,6 +388,20 @@
         "🔔 Notifica di stato con il tasto Spegni",
         "🪟 Windows: Tailscale e WireGuard comandati da un solo pulsante, icona nell'area di notifica"
       ]
+    },
+    "ricerca-casa": {
+      "name": "Ricerca casa",
+      "category": "sviluppo",
+      "platforms": [],
+      "about": "Una skill per Claude Code: ogni mattina cerca casa su casa.it, immobiliare.it e idealista nelle tue zone e ti manda su Telegram solo gli annunci nuovi che rispettano i tuoi criteri.\n\nScrivi a Claude dove e cosa cerchi: installa tutto lui, su Windows, macOS o Linux, con mappa delle zone, criteri e ricerca automatica.",
+      "features": [
+        "🗺️ Mappa delle zone con budget, locali, metri quadri e caratteristiche obbligatorie",
+        "🔎 Cerca su casa.it, immobiliare.it e idealista e scarta aste, nude proprietà e case da ristrutturare",
+        "📲 Su Telegram ogni casa nuova con data dell'annuncio e bottoni Escludi e Preferita",
+        "🚫 Le case escluse spariscono e non tornano più, nemmeno da un altro portale",
+        "⏰ Ricerca automatica ogni mattina all'ora che scegli",
+        "🔒 Token e dati restano sul tuo computer"
+      ]
     }
   }
 }
