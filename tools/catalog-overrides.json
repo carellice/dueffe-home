@@ -402,6 +402,20 @@
         "⏰ Ricerca automatica ogni mattina all'ora che scegli",
         "🔒 Token e dati restano sul tuo computer"
       ]
+    },
+    "ugreen-nas-setup": {
+      "name": "NAS UGREEN con Claude",
+      "category": "sviluppo",
+      "platforms": [],
+      "about": "Una skill per Claude Code: entra nel tuo NAS UGREEN via SSH e lo configura passo passo, con Docker, Tailscale con link HTTPS e un pannello web per gestire il NAS. Se li vuoi aggiunge anche una VPN sempre accesa per le app che scegli e un messaggio Telegram a ogni riavvio.\n\nScrivi a Claude «configura il mio NAS UGREEN»: ti spiega come attivare SSH, installa tutto e alla fine controlla che dopo un riavvio riparta tutto da solo.",
+      "features": [
+        "🐳 Docker anche sui modelli che non lo hanno nell'App Center",
+        "🔒 Tailscale: le app del NAS raggiungibili da fuori casa con link HTTPS",
+        "🏠 Pannello web con link alle app, disco, RAM, container e pulsanti di manutenzione",
+        "🛡️ VPN facoltativa per le app che scegli, insieme a Tailscale",
+        "📨 Messaggio Telegram a ogni riavvio con IP e link delle app",
+        "🔁 Resiste ai riavvii e agli aggiornamenti di UGOS"
+      ]
     }
   }
 }

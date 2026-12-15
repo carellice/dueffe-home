@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T09:35:57.805Z",
+ "generatedAt": "2026-12-15T09:44:37.069Z",
  "owner": {
   "login": "carellice",
   "name": "Dueffe",
@@ -458,7 +458,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-11-15T15:01:57Z",
-   "updatedAt": "2026-12-15T09:35:51Z",
+   "updatedAt": "2026-12-15T09:38:18Z",
    "repoUrl": "https://github.com/carellice/kanso",
    "webUrl": null,
    "links": [
@@ -469,8 +469,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.57.0",
-     "url": "https://github.com/carellice/kanso/releases/tag/v1.57.0"
+     "label": "Release v1.58.0",
+     "url": "https://github.com/carellice/kanso/releases/tag/v1.58.0"
     },
     {
      "type": "releases",
@@ -491,17 +491,17 @@
    ],
    "video": null,
    "release": {
-    "tag": "v1.57.0",
-    "name": "Kanso 1.57.0",
-    "date": "2026-12-13T23:22:16Z",
-    "url": "https://github.com/carellice/kanso/releases/tag/v1.57.0",
-    "notes": "## Kanso 1.57.0\n\n### Novita\n- Ricerca: tenendo premuta un'app compare «Disinstalla», che apre la richiesta di Android\n- Squadra del cuore: il suo stemma a colori sempre primo tra i pulsanti rapidi, che apre la scheda a tutto schermo, e la squadra tra i risultati della ricerca col suo nome o con «squadra del cuore»; le partite tornano in agenda e restano sul telefono anche se Kanso si riavvia o TheSportsDB risponde «troppe richieste», con meno richieste e senza rifarle riaprendo la scheda\n- Agenda: nella vista a elenco non compaiono più i giorni liberi, solo quelli con impegni o partite\n- Server 1.6.0\n\nScarica **Kanso-v1.57.0.apk** e installalo.\n\nAndroid 9 o successivo.",
+    "tag": "v1.58.0",
+    "name": "Kanso 1.58.0",
+    "date": "2026-12-15T09:38:21Z",
+    "url": "https://github.com/carellice/kanso/releases/tag/v1.58.0",
+    "notes": "## Kanso 1.58.0\n\n### Novita\n- Lavoro: a inizio turno la Home resta su Personale, su Lavoro si passa solo col controllo\n- Squadra del cuore: con «Nel giorno della partita» le partite dei giorni non mostrati in agenda non compaiono più in cima\n- Pulsanti rapidi: aggiungendo un link Kanso prende l'icona del sito (manifest, apple-touch-icon o favicon) e fa scegliere se usarla o l'iniziale\n- Server 1.7.0\n\nScarica **Kanso-v1.58.0.apk** e installalo.\n\nAndroid 9 o successivo.",
     "assets": [
      {
-      "name": "Kanso-v1.57.0.apk",
-      "url": "https://github.com/carellice/kanso/releases/download/v1.57.0/Kanso-v1.57.0.apk",
+      "name": "Kanso-v1.58.0.apk",
+      "url": "https://github.com/carellice/kanso/releases/download/v1.58.0/Kanso-v1.58.0.apk",
       "size": 5110778,
-      "downloads": 4
+      "downloads": 0
      }
     ]
    },
@@ -2940,7 +2940,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-12-15T09:35:12Z",
-   "updatedAt": "2026-12-15T09:35:18Z",
+   "updatedAt": "2026-12-15T09:44:22Z",
    "repoUrl": "https://github.com/carellice/ricerca-casa",
    "webUrl": null,
    "links": [
@@ -2961,6 +2961,64 @@
     }
    ],
    "icon": "https://raw.githubusercontent.com/carellice/ricerca-casa/main/assets/icon.png?v=da9044de",
+   "screenshots": [],
+   "video": null,
+   "release": null,
+   "featured": false,
+   "hidden": false,
+   "androidPackage": null,
+   "dueffe": false
+  },
+  {
+   "id": "ugreen-nas-setup",
+   "name": "NAS UGREEN con Claude",
+   "description": "Skill per Claude Code: configura passo passo un NAS UGREEN con Docker, Tailscale HTTPS, pannello web, VPN facoltativa e messaggio Telegram all'avvio",
+   "about": "Una skill per Claude Code: entra nel tuo NAS UGREEN via SSH e lo configura passo passo, con Docker, Tailscale con link HTTPS e un pannello web per gestire il NAS. Se li vuoi aggiunge anche una VPN sempre accesa per le app che scegli e un messaggio Telegram a ogni riavvio.\n\nScrivi a Claude «configura il mio NAS UGREEN»: ti spiega come attivare SSH, installa tutto e alla fine controlla che dopo un riavvio riparta tutto da solo.",
+   "features": [
+    "🐳 Docker anche sui modelli che non lo hanno nell'App Center",
+    "🔒 Tailscale: le app del NAS raggiungibili da fuori casa con link HTTPS",
+    "🏠 Pannello web con link alle app, disco, RAM, container e pulsanti di manutenzione",
+    "🛡️ VPN facoltativa per le app che scegli, insieme a Tailscale",
+    "📨 Messaggio Telegram a ogni riavvio con IP e link delle app",
+    "🔁 Resiste ai riavvii e agli aggiornamenti di UGOS"
+   ],
+   "category": "sviluppo",
+   "platforms": [],
+   "language": "Python",
+   "topics": [
+    "claude-code",
+    "claude-skill",
+    "docker",
+    "italia",
+    "nas",
+    "tailscale",
+    "ugreen"
+   ],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-12-15T09:44:10Z",
+   "updatedAt": "2026-12-15T09:44:16Z",
+   "repoUrl": "https://github.com/carellice/ugreen-nas-setup",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/ugreen-nas-setup"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/ugreen-nas-setup/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/ugreen-nas-setup/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/ugreen-nas-setup/main/assets/icon.png?v=db57a8a4",
    "screenshots": [],
    "video": null,
    "release": null,
