@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T09:45:04.481Z",
+ "generatedAt": "2026-12-15T10:05:36.863Z",
  "owner": {
   "login": "carellice",
   "name": "Dueffe",
@@ -59,7 +59,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-10-06T16:46:46Z",
-   "updatedAt": "2026-12-11T17:12:52Z",
+   "updatedAt": "2026-12-15T10:02:59Z",
    "repoUrl": "https://github.com/carellice/hommaterial",
    "webUrl": "https://carellice.github.io/hommaterial/",
    "links": [
@@ -75,8 +75,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.115",
-     "url": "https://github.com/carellice/hommaterial/releases/tag/v1.115"
+     "label": "Release v1.116",
+     "url": "https://github.com/carellice/hommaterial/releases/tag/v1.116"
     },
     {
      "type": "releases",
@@ -95,17 +95,17 @@
    ],
    "video": "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/video/hommaterial-promo.mp4",
    "release": {
-    "tag": "v1.115",
-    "name": "Hommaterial 1.115",
-    "date": "2026-12-11T17:12:44Z",
-    "url": "https://github.com/carellice/hommaterial/releases/tag/v1.115",
-    "notes": "**Full Changelog**: https://github.com/carellice/hommaterial/compare/v1.114...v1.115",
+    "tag": "v1.116",
+    "name": "Hommaterial 1.116",
+    "date": "2026-12-15T10:03:00Z",
+    "url": "https://github.com/carellice/hommaterial/releases/tag/v1.116",
+    "notes": "**Full Changelog**: https://github.com/carellice/hommaterial/compare/v1.115...v1.116",
     "assets": [
      {
-      "name": "Hommaterial-v1.115.apk",
-      "url": "https://github.com/carellice/hommaterial/releases/download/v1.115/Hommaterial-v1.115.apk",
-      "size": 5723846,
-      "downloads": 4
+      "name": "Hommaterial-v1.116.apk",
+      "url": "https://github.com/carellice/hommaterial/releases/download/v1.116/Hommaterial-v1.116.apk",
+      "size": 5724750,
+      "downloads": 0
      }
     ]
    },
@@ -458,7 +458,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-11-15T15:01:57Z",
-   "updatedAt": "2026-12-15T09:38:18Z",
+   "updatedAt": "2026-12-15T10:00:09Z",
    "repoUrl": "https://github.com/carellice/kanso",
    "webUrl": null,
    "links": [
@@ -501,7 +501,7 @@
       "name": "Kanso-v1.58.0.apk",
       "url": "https://github.com/carellice/kanso/releases/download/v1.58.0/Kanso-v1.58.0.apk",
       "size": 5110778,
-      "downloads": 0
+      "downloads": 1
      }
     ]
    },
@@ -1406,7 +1406,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-10-16T10:13:54Z",
-   "updatedAt": "2026-12-13T23:08:44Z",
+   "updatedAt": "2026-12-15T09:51:30Z",
    "repoUrl": "https://github.com/carellice/arcade-classici",
    "webUrl": null,
    "links": [
@@ -1417,8 +1417,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.13.1",
-     "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.13.1"
+     "label": "Release v1.13.2",
+     "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.13.2"
     },
     {
      "type": "releases",
@@ -1437,17 +1437,17 @@
    ],
    "video": "https://raw.githubusercontent.com/carellice/arcade-classici/main/docs/trailer.mp4",
    "release": {
-    "tag": "v1.13.1",
-    "name": "Arcadio 1.13.1",
-    "date": "2026-12-13T23:08:42Z",
-    "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.13.1",
-    "notes": "- Menu: niente più crash all'avvio sugli schermi piccoli o molto densi, quando l'anteprima di Snake nel cabinato restava senza spazio\n\n---\nScarica **Arcadio.apk** qui sotto e installalo, oppure aggiorna direttamente dall'app: **Impostazioni → Aggiornamenti**.",
+    "tag": "v1.13.2",
+    "name": "Arcadio 1.13.2",
+    "date": "2026-12-15T09:51:28Z",
+    "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.13.2",
+    "notes": "Flipper: niente più pallina incastrata vicino al paletto, niente passaggi attraverso scivoli e bersagli\n\n---\nScarica **Arcadio.apk** qui sotto e installalo, oppure aggiorna direttamente dall'app: **Impostazioni → Aggiornamenti**.",
     "assets": [
      {
       "name": "Arcadio.apk",
-      "url": "https://github.com/carellice/arcade-classici/releases/download/v1.13.1/Arcadio.apk",
+      "url": "https://github.com/carellice/arcade-classici/releases/download/v1.13.2/Arcadio.apk",
       "size": 1946064,
-      "downloads": 5
+      "downloads": 0
      }
     ]
    },
@@ -2940,7 +2940,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-12-15T09:35:12Z",
-   "updatedAt": "2026-12-15T09:44:22Z",
+   "updatedAt": "2026-12-15T09:47:43Z",
    "repoUrl": "https://github.com/carellice/ricerca-casa",
    "webUrl": null,
    "links": [
