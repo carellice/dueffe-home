@@ -4,6 +4,10 @@ import androidx.compose.animation.core.CubicBezierEasing
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.ExperimentalTextApi
@@ -16,25 +20,32 @@ import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 import it.dueffe.home.R
 
-/** Token del design system Dueffe (fondo quasi nero, superfici calde, avorio e oro). */
+/**
+ * Token del design system Dueffe (fondo quasi nero, superfici calde, avorio e oro). Nel tema chiaro: fondo
+ * avorio, inchiostro scuro e un oro più profondo, perché quello tenue sull'avorio sparisce (come in Kanso).
+ */
 object DF {
-    val Bg = Color(0xFF050505)
-    val BgElevated = Color(0xFF0B0A08)
-    val Surface = Color(0xFF11100D)
-    val SurfaceHigh = Color(0xFF1A1711)
-    val SurfaceHigher = Color(0xFF242016)
-    val SurfaceContainer = Color(0xF012100C)
-    val Text = Color(0xFFFFFAF0)
-    val Muted = Color(0xFFB8AA8D)
-    val Line = Color(0x29FFDC80)
-    val LineStrong = Color(0x57FFD84D)
-    val Primary = Color(0xFFFFD84D)
-    val PrimaryStrong = Color(0xFFFFB800)
-    val Secondary = Color(0xFFFFF0AD)
+    /** Tema chiaro: lo decide [DueffeTheme] dalla scelta nella pagina Info o dal telefono. */
+    var light by mutableStateOf(false)
+    private fun pick(dark: Long, light: Long) = Color(if (this.light) light else dark)
+
+    val Bg get() = pick(0xFF050505, 0xFFFFFAF0)
+    val BgElevated get() = pick(0xFF0B0A08, 0xFFFBF3E3)
+    val Surface get() = pick(0xFF11100D, 0xFFF7EEDB)
+    val SurfaceHigh get() = pick(0xFF1A1711, 0xFFF0E4CA)
+    val SurfaceHigher get() = pick(0xFF242016, 0xFFE6D6B4)
+    val SurfaceContainer get() = pick(0xF012100C, 0xF0FBF3E3)
+    val Text get() = pick(0xFFFFFAF0, 0xFF1A1508)
+    val Muted get() = pick(0xFFB8AA8D, 0xFF6E6248)
+    val Line get() = pick(0x29FFDC80, 0x29A07800)
+    val LineStrong get() = pick(0x57FFD84D, 0x57B98500)
+    val Primary get() = pick(0xFFFFD84D, 0xFFB98500)
+    val PrimaryStrong get() = pick(0xFFFFB800, 0xFF9A6E00)
+    val Secondary get() = pick(0xFFFFF0AD, 0xFF6B4E00)
     val OnPrimary = Color(0xFF161006)
-    val Success = Color(0xFFA8F0B0)
-    val Error = Color(0xFFFF9B85)
-    val Nav = Color(0xF5080705)
+    val Success get() = pick(0xFFA8F0B0, 0xFF3E9A4E)
+    val Error get() = pick(0xFFFF9B85, 0xFFC0392B)
+    val Nav get() = pick(0xF5080705, 0xF5F7EEDB)
 }
 
 /** Curve del design system. */
@@ -80,7 +91,7 @@ private val typography = Typography(
     labelSmall = TextStyle(fontFamily = BodyFont, fontWeight = FontWeight.Medium, fontSize = 11.sp, lineHeight = 14.sp, letterSpacing = 0.04.em),
 )
 
-private val colors = darkColorScheme(
+private fun colors() = (if (DF.light) lightColorScheme() else darkColorScheme()).copy(
     primary = DF.Primary,
     onPrimary = DF.OnPrimary,
     primaryContainer = DF.SurfaceHigher,
@@ -101,7 +112,9 @@ private val colors = darkColorScheme(
     error = DF.Error,
 )
 
+/** [dark]: il tema scuro, scelto nella pagina Info o, in automatico, dal telefono. */
 @Composable
-fun DueffeTheme(content: @Composable () -> Unit) {
-    MaterialTheme(colorScheme = colors, typography = typography, content = content)
+fun DueffeTheme(dark: Boolean, content: @Composable () -> Unit) {
+    DF.light = !dark
+    MaterialTheme(colorScheme = colors(), typography = typography, content = content)
 }

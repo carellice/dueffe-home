@@ -187,8 +187,21 @@ private fun Monogram(project: Project, size: Dp) {
 
 @Composable
 fun FfMark(modifier: Modifier = Modifier) {
-    Image(painterResource(R.drawable.ff_mark), contentDescription = null, modifier = modifier)
+    Image(painterResource(R.drawable.ff_mark), contentDescription = null, modifier = modifier, colorFilter = if (DF.light) LightMark else null)
 }
+
+/**
+ * Il logo è avorio con l'ombra d'oro: sul fondo avorio del tema chiaro non si vede. Il blu distingue le due tinte
+ * (avorio ~238, oro ~70), quindi lo si usa per riportare l'avorio all'inchiostro (#1A1508) e l'oro all'oro scuro (#B98500).
+ */
+private val LightMark = androidx.compose.ui.graphics.ColorFilter.colorMatrix(
+    androidx.compose.ui.graphics.ColorMatrix(floatArrayOf(
+        0f, 0f, -0.9464f, 0f, 251.25f,
+        0f, 0f, -0.6667f, 0f, 179.67f,
+        0f, 0f, 0.0476f, 0f, -3.33f,
+        0f, 0f, 0f, 1f, 0f,
+    )),
+)
 
 @Composable
 fun DfChip(

@@ -68,6 +68,15 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         private set
     private val installQueue = ArrayDeque<String>()
 
+    /** Tema: 0 automatico (come il telefono), 1 chiaro, 2 scuro. */
+    var theme by mutableStateOf(prefs.getInt("theme", 0))
+        private set
+
+    fun chooseTheme(value: Int) {
+        theme = value
+        prefs.edit().putInt("theme", value).apply()
+    }
+
     var appsGrid by mutableStateOf(prefs.getBoolean("apps_grid", false))
         private set
     var appsSort by mutableStateOf(runCatching { AppSort.valueOf(prefs.getString("apps_sort", null).orEmpty()) }.getOrDefault(AppSort.Name))

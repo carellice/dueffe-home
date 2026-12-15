@@ -23,6 +23,7 @@ const P = {
   copy: 'M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z',
   file: 'M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z',
   check: 'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z',
+  palette: 'M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9c.83 0 1.5-.67 1.5-1.5 0-.39-.15-.74-.39-1.01-.23-.26-.38-.61-.38-.99 0-.83.67-1.5 1.5-1.5H16c2.76 0 5-2.24 5-5 0-4.42-4.03-8-9-8zm-5.5 9c-.83 0-1.5-.67-1.5-1.5S5.67 9 6.5 9 8 9.67 8 10.5 7.33 12 6.5 12zm3-4C8.67 8 8 7.33 8 6.5S8.67 5 9.5 5s1.5.67 1.5 1.5S10.33 8 9.5 8zm5 0c-.83 0-1.5-.67-1.5-1.5S13.67 5 14.5 5s1.5.67 1.5 1.5S15.33 8 14.5 8zm3 4c-.83 0-1.5-.67-1.5-1.5S16.67 9 17.5 9s1.5.67 1.5 1.5-.67 1.5-1.5 1.5z',
   refresh: 'M17.65 6.35C16.2 4.9 14.21 4 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08c-.82 2.33-3.04 4-5.65 4-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z',
   phoneDl: 'M17 1.01L7 1c-1.1 0-1.99.9-1.99 2v18c0 1.1.89 2 1.99 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14zm-1-6h-3V8h-2v5H8l4 4 4-4z',
   person: 'M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z',
@@ -54,6 +55,18 @@ function store(key, value) {
   return value;
 }
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Tema: automatico (come il sistema), chiaro o scuro. Su <html> va sempre quello effettivo, per il CSS.
+const darkQuery = matchMedia('(prefers-color-scheme: dark)');
+function applyTheme() {
+  const choice = store('theme') || 'auto';
+  const light = choice === 'light' || (choice === 'auto' && !darkQuery.matches);
+  document.documentElement.dataset.theme = light ? 'light' : 'dark';
+  $('meta[name="theme-color"]')?.setAttribute('content', light ? '#fffaf0' : '#050505');
+  dispatchEvent(new Event('themechange'));
+}
+darkQuery.addEventListener('change', applyTheme);
+applyTheme();
 
 const PLATFORM = { android: ['Android', 'android'], windows: ['Windows', 'windows'], macos: ['macOS', 'macos'], web: ['Web', 'web'] };
 const CAT_ICON = { android: 'phone', giochi: 'game', desktop: 'windows', web: 'web', sviluppo: 'terminal' };
@@ -366,7 +379,7 @@ function home() {
     <span style="width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--surface-higher);border:1px solid var(--line-strong);color:var(--primary)">${svg('code', 'i')}</span>
     <span style="flex:1"><span class="title-m" style="display:block">Gist e script</span><span class="body-s muted">${c.gists.length} piccoli strumenti pronti da usare</span></span><span class="gold">${svg('arrow', 'i')}</span></a>` : ''}
   <footer class="footer"><img src="assets/ff-mark.png" alt=""><p class="body-s muted">Fatto con cura da ${esc(c.owner.name)}</p>
-    <p class="label-s" style="color:#b8aa8d99">Catalogo aggiornato ${relativeDate(c.generatedAt)}</p></footer>`;
+    <p class="label-s" style="color:color-mix(in srgb, var(--muted) 60%, transparent)">Catalogo aggiornato ${relativeDate(c.generatedAt)}</p></footer>`;
 }
 
 function feat(p) {
@@ -375,7 +388,7 @@ function feat(p) {
   return `<a class="feat" href="#/p/${encodeURIComponent(p.id)}" data-accent="${esc(p.icon || '')}">${bg}<div class="scrim"></div><div class="halo"></div>
     <span class="pill top" style="--c:var(--secondary)">${esc((CAT_LABEL[p.category] || p.category).toUpperCase())}</span>
     <div class="bottom"><div class="row">${icon(p, 62, 'featured')}<div><div class="headline-m ellipsis">${esc(p.name)}</div><span style="color:var(--secondary)">${platformRow(p.platforms)}</span></div></div>
-      <p class="body-m clamp2" style="margin-top:12px;color:#fffaf0d1">${esc(p.description)}</p>
+      <p class="body-m clamp2" style="margin-top:12px;color:color-mix(in srgb, var(--text) 82%, transparent)">${esc(p.description)}</p>
       <div class="row" style="margin-top:14px">${p.release ? `<span class="pill" style="--c:var(--accent,var(--primary))">${esc(p.release.tag)}</span>` : ''}<span style="flex:1"></span><span class="cta">Scopri${svg('arrow')}</span></div></div></a>`;
 }
 
@@ -649,15 +662,19 @@ function info() {
     : `${status('lock', 'var(--primary)', 'Contenuti nascosti', 'Inserisci il PIN per mostrarli')}
        <form id="pin-form" class="pin-form"><input id="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="12" placeholder="PIN" aria-label="PIN">
        <button class="btn press" type="submit">${svg('unlock')}Sblocca</button></form>`;
+  const theme = store('theme') || 'auto';
+  const themes = `${status('palette', 'var(--primary)', 'Tema', 'Automatico segue il sistema')}
+       <div class="chips" style="margin-top:14px">${[['auto', 'Automatico'], ['light', 'Chiaro'], ['dark', 'Scuro']].map(([k, label]) => `<button class="chip press ${theme === k ? 'on' : ''}" data-theme-choice="${k}">${label}</button>`).join('')}</div>`;
   return `<div class="info">
     <button class="round press info-back" id="info-back" aria-label="Indietro">${svg('back')}</button>
     <div class="orbit reveal" style="--i:0"><span class="glow"></span>
-      <svg class="rings" viewBox="0 0 150 150"><g class="r1" fill="none" stroke-width="1.5" stroke-linecap="round"><path d="M75 10 A65 65 0 0 1 136 52" stroke="#ffd84d"/><path d="M75 140 A65 65 0 0 1 22 112" stroke="#ffd84d57"/></g>
-      <g class="r2" fill="none" stroke-width="1.5" stroke-linecap="round"><path d="M75 24 A51 51 0 0 1 124 62" stroke="#fff0ad99"/></g></svg>
+      <svg class="rings" viewBox="0 0 150 150"><g class="r1" fill="none" stroke-width="1.5" stroke-linecap="round"><path d="M75 10 A65 65 0 0 1 136 52" style="stroke:var(--primary)"/><path d="M75 140 A65 65 0 0 1 22 112" style="stroke:var(--line-strong)"/></g>
+      <g class="r2" fill="none" stroke-width="1.5" stroke-linecap="round"><path d="M75 24 A51 51 0 0 1 124 62" style="stroke:color-mix(in srgb, var(--secondary) 60%, transparent)"/></g></svg>
       <div class="box"><img src="assets/ff-mark.png" alt=""></div></div>
     <h1 class="display-s reveal" style="--i:1;margin-top:18px">Dueffe Home</h1>
     <p class="body-m muted reveal" style="--i:2">Versione web${state.version ? ` ${esc(state.version)}` : ''}</p>
     <div class="card reveal" style="--i:3;margin-top:26px">${update}</div>
+    <div class="card reveal" style="--i:3;margin-top:16px">${themes}</div>
     <div class="card reveal" style="--i:4;margin-top:16px"><div class="owner"><span class="ff-badge"><img src="assets/ff-mark.png" alt=""></span><div><div class="title-l">${esc(c.owner.name)}</div><div class="body-s muted">@${esc(c.owner.login)} su GitHub</div></div></div></div>
     <div class="stack reveal" style="--i:5;margin-top:16px">
       ${link('person', 'Profilo GitHub', 'Tutti i repository', esc(c.owner.url), 'target="_blank" rel="noopener"')}
@@ -666,10 +683,15 @@ function info() {
       ${link('refresh', 'Aggiorna il catalogo', `Ultimo aggiornamento ${relativeDate(c.generatedAt)}`, '#/info', 'id="refresh"')}
     </div>
     <div class="card reveal" style="--i:6;margin-top:16px">${hidden}</div>
-    <p class="body-s" style="color:#b8aa8dbf;margin-top:24px">Il catalogo si rigenera ogni giorno da GitHub: nuovi progetti, release e gist compaiono da soli.</p></div>`;
+    <p class="body-s" style="color:var(--muted);opacity:.75;margin-top:24px">Il catalogo si rigenera ogni giorno da GitHub: nuovi progetti, release e gist compaiono da soli.</p></div>`;
 }
 function wireInfo() {
   $('#info-back').addEventListener('click', () => (state.infoFrom ? history.back() : navigate('#/')));
+  $$('[data-theme-choice]').forEach((b) => b.addEventListener('click', () => {
+    store('theme', b.dataset.themeChoice === 'auto' ? null : b.dataset.themeChoice);
+    applyTheme();
+    render();
+  }));
   $('#lock')?.addEventListener('click', () => { lock(); toast('Contenuti nascosti'); render(); });
   $('#pin-form')?.addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -711,16 +733,16 @@ function detail(p) {
     <div class="hero">
       <div class="top">${icon(p, 116, origin)}<div class="reveal" style="--i:1"><span class="pill" style="--c:var(--accent,var(--primary))">${esc((CAT_LABEL[p.category] || p.category).toUpperCase())}</span>
         <h1 class="display-s" style="margin-top:8px">${esc(p.name)}</h1>${p.language ? `<p class="body-m muted">${esc(p.language)}</p>` : ''}</div></div>
-      <p class="body-l reveal" style="--i:2;margin-top:18px;color:#fffaf0db">${esc(p.description)}</p>
+      <p class="body-l reveal" style="--i:2;margin-top:18px;color:color-mix(in srgb, var(--text) 86%, transparent)">${esc(p.description)}</p>
       <div class="statsbar reveal" style="--i:3">${stats.map(([v, l]) => `<div><div class="title-m ellipsis">${esc(v)}</div><div class="label-s muted">${l}</div></div>`).join('')}</div>
       <div class="reveal" style="--i:4;margin-top:18px"><span style="color:var(--secondary)">${platformRow(p.platforms, 18)}</span><div class="actions-row">${primary}${secondary}</div></div>
     </div>
     ${p.screenshots.length || p.video ? `<section class="section reveal" style="--i:5">${sectionHead('Anteprima', p.screenshots.length === 1 ? '1 immagine' : `${p.screenshots.length} immagini`)}
       <div class="hscroll" style="gap:12px">${p.screenshots.map((s, k) => `<button class="shot press reveal" style="--i:${k}" data-shot="${k}"><img src="${esc(s)}" alt="Schermata ${k + 1}" loading="lazy" onload="this.classList.add('loaded');if(this.naturalWidth>this.naturalHeight)this.parentNode.classList.add('wide')"></button>`).join('')}
       ${p.video ? `<a class="video-tile press" href="${esc(p.video)}" target="_blank" rel="noopener"><div><div class="play">${svg('play')}</div><span class="label-l">Guarda il video</span></div></a>` : ''}</div></section>` : ''}
-    ${p.about ? `<section class="section reveal" style="--i:6">${sectionHead('Informazioni')}<div class="pad"><p class="body-l about clamp4" id="about" style="color:#fffaf0d9">${esc(p.about)}</p>
+    ${p.about ? `<section class="section reveal" style="--i:6">${sectionHead('Informazioni')}<div class="pad"><p class="body-l about clamp4" id="about" style="color:color-mix(in srgb, var(--text) 85%, transparent)">${esc(p.about)}</p>
       ${p.about.length > 220 ? `<button class="more" id="more" style="padding-left:0">Leggi tutto${svg('expand')}</button>` : ''}</div></section>` : ''}
-    ${p.features.length ? `<section class="section">${sectionHead('Cosa sa fare')}<div class="features">${p.features.map((f, k) => `<div class="reveal" style="--i:${k}"><i style="--i:${k}"></i><span class="body-m" style="color:#fffaf0e0">${esc(f)}</span></div>`).join('')}</div></section>` : ''}
+    ${p.features.length ? `<section class="section">${sectionHead('Cosa sa fare')}<div class="features">${p.features.map((f, k) => `<div class="reveal" style="--i:${k}"><i style="--i:${k}"></i><span class="body-m" style="color:color-mix(in srgb, var(--text) 88%, transparent)">${esc(f)}</span></div>`).join('')}</div></section>` : ''}
     ${p.release ? `<section class="section">${sectionHead('Novità', `${p.release.name} · ${fullDate(p.release.date)}`)}<div class="card" style="margin:0 20px">
       ${p.release.notes.trim() ? `<p class="body-m muted notes clamp" style="margin-bottom:14px;max-height:200px;overflow:hidden">${esc(cleanNotes(p.release.notes))}</p>` : ''}
       ${p.release.assets.map((a) => `<a class="asset press" href="${esc(a.url)}" data-get="${esc(p.id)}">${svg('box')}<div><div class="title-s ellipsis">${esc(a.name)}</div><div class="body-s muted">${[size(a.size), a.downloads ? `${a.downloads} download` : ''].filter(Boolean).join(' · ')}</div></div>${svg('download')}</a>`).join('')}</div></section>` : ''}
@@ -840,7 +862,8 @@ function aurora() {
     const w = cv.width, h = cv.height;
     const s = (state.tab === 'home' && !state.route?.startsWith('#/p/') ? Math.min(scrollY, 900) : 900) * dpr;
     const bw = Math.min(w, 700 * dpr);
-    ctx.fillStyle = '#050505';
+    const light = document.documentElement.dataset.theme === 'light';
+    ctx.fillStyle = light ? '#fffaf0' : '#050505';
     ctx.fillRect(0, 0, w, h);
     blob(w / 2 - bw / 2 + bw * (0.18 + 0.14 * Math.cos(a)), h * 0.06 + 50 * dpr * Math.sin(a * 2) - s * 0.2, bw * 0.95, 'rgba(255,184,0,0.22)');
     blob(w / 2 - bw / 2 + bw * (0.95 + 0.08 * Math.sin(a)), h * (0.38 + 0.05 * Math.cos(a)) - s * 0.1, bw * 0.75, 'rgba(255,216,77,0.14)');
@@ -849,7 +872,8 @@ function aurora() {
     for (const d of dust) {
       const y = (((d.y - phase * d.s) % 1) + 1) % 1;
       const tw = 0.5 + 0.5 * Math.sin(a * 6 * d.s + d.x * 20);
-      ctx.fillStyle = `rgba(255,240,173,${0.08 + 0.28 * tw * (1 - y * 0.6)})`;
+      // Sull'avorio il pulviscolo è d'oro scuro, sul nero avorio.
+      ctx.fillStyle = `rgba(${light ? '185,133,0' : '255,240,173'},${0.08 + 0.28 * tw * (1 - y * 0.6)})`;
       ctx.beginPath();
       ctx.arc(w * d.x + 14 * dpr * Math.sin(a * 2 + d.y * 9), h * y, d.r * dpr * 1.6, 0, Math.PI * 2);
       ctx.fill();
@@ -857,6 +881,8 @@ function aurora() {
     if (!reduced) requestAnimationFrame(frame);
   };
   requestAnimationFrame(frame);
+  // Fermo (movimento ridotto), lo sfondo si ridisegna solo quando cambia il tema.
+  if (reduced) addEventListener('themechange', () => requestAnimationFrame(frame));
 }
 
 // ---------- avvio ----------

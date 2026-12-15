@@ -46,6 +46,7 @@ import androidx.compose.material.icons.rounded.InstallMobile
 import androidx.compose.material.icons.rounded.Language
 import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material.icons.rounded.LockOpen
+import androidx.compose.material.icons.rounded.Palette
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.Sync
@@ -106,6 +107,8 @@ fun InfoScreen(catalog: Catalog, vm: AppViewModel, scroll: ScrollState, onBack: 
         VerticalGap(26.dp)
         UpdateCard(vm, Modifier.reveal(3))
         VerticalGap(16.dp)
+        ThemeCard(vm, Modifier.reveal(3))
+        VerticalGap(16.dp)
         CardSurface(Modifier.fillMaxWidth().reveal(4)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Box(
@@ -133,6 +136,22 @@ fun InfoScreen(catalog: Catalog, vm: AppViewModel, scroll: ScrollState, onBack: 
             "Il catalogo si rigenera ogni giorno da GitHub: nuovi progetti, release e gist compaiono da soli.",
             style = MaterialTheme.typography.bodySmall, color = DF.Muted.copy(alpha = 0.75f),
         )
+    }
+}
+
+/** Il tema: automatico come il telefono, chiaro (avorio) o scuro. */
+@Composable
+private fun ThemeCard(vm: AppViewModel, modifier: Modifier) {
+    CardSurface(modifier.fillMaxWidth()) {
+        Column(Modifier.fillMaxWidth()) {
+            StatusLine(Icons.Rounded.Palette, DF.Primary, "Tema", "Automatico segue il telefono")
+            VerticalGap(14.dp)
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                listOf("Automatico", "Chiaro", "Scuro").forEachIndexed { i, label ->
+                    DfChip(label, vm.theme == i) { vm.chooseTheme(i) }
+                }
+            }
+        }
     }
 }
 

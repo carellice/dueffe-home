@@ -30,6 +30,28 @@
   --frame: 560px;
   color-scheme: dark;
 }
+/* Tema chiaro: avorio, inchiostro scuro e un oro più profondo (quello tenue sull'avorio sparisce), come nell'app. */
+:root[data-theme="light"] {
+  --bg: #fffaf0;
+  --bg-elevated: #fbf3e3;
+  --surface: #f7eedb;
+  --surface-high: #f0e4ca;
+  --surface-higher: #e6d6b4;
+  --surface-container: #fbf3e3f0;
+  --text: #1a1508;
+  --muted: #6e6248;
+  --line: #a0780029;
+  --line-strong: #b9850057;
+  --primary: #b98500;
+  --primary-strong: #9a6e00;
+  --secondary: #6b4e00;
+  --success: #3e9a4e;
+  --error: #c0392b;
+  --nav: #f7eedbe6;
+  color-scheme: light;
+}
+/* Il logo è avorio con l'ombra d'oro: sul fondo avorio diventa inchiostro e oro scuro (filtro in index.html). */
+:root[data-theme="light"] img[src$="ff-mark.png"] { filter: url(#df-light-mark); }
 
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body { margin: 0; background: var(--bg); color: var(--text); }
@@ -195,7 +217,7 @@ svg.i { width: 24px; height: 24px; fill: currentColor; flex: none; }
 .feat .bg { position: absolute; inset: -9%; width: 118%; height: 118%; object-fit: cover; transform: translateX(var(--px, 0)); }
 .feat .bg.blur { inset: -35%; width: 170%; height: 170%; filter: blur(46px); opacity: .75; }
 .feat .glow { position: absolute; inset: 0; background: radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--accent, var(--primary)) 45%, transparent), transparent 70%); }
-.feat .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 0, #05050526 35%, #050505f7 100%); }
+.feat .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 0, color-mix(in srgb, var(--bg) 15%, transparent) 35%, color-mix(in srgb, var(--bg) 97%, transparent) 100%); }
 .feat .halo { position: absolute; inset: 0; border-radius: 32px; padding: 2px; pointer-events: none; opacity: var(--active, 1);
   background: conic-gradient(from var(--ang), transparent 0 70%, var(--accent, var(--primary)) 82%, transparent 94%);
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); animation: halo 4.2s linear infinite; }
