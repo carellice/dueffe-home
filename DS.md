@@ -1,7 +1,7 @@
 # Design system Dueffe
 
 Il linguaggio visivo di Dueffe Home, separato dall'app perché si possa riusare in altre app.
-Tema solo scuro: fondo quasi nero, superfici calde, testo avorio, accento oro.
+Tema scuro: fondo quasi nero, superfici calde, testo avorio, accento oro. Tema chiaro (scelto nella pagina Info, o automatico col sistema): fondo avorio `#FFFAF0`, superfici `#F7EEDB` / `#F0E4CA` / `#E6D6B4`, testo `#1A1508`, secondario `#6E6248`, oro più profondo `#B98500` (quello tenue sull'avorio sparisce), linee d'oro scuro, errore `#C0392B`, successo `#3E9A4E`; il logo passa a inchiostro e oro scuro con una matrice di colore.
 
 Fonti in questo repository, da tenere allineate con questo file:
 
