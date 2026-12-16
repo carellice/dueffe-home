@@ -416,6 +416,24 @@
         "📨 Messaggio Telegram a ogni riavvio con IP e link delle app",
         "🔁 Resiste ai riavvii e agli aggiornamenti di UGOS"
       ]
+    },
+    "d-music": {
+      "name": "D Music",
+      "category": "android",
+      "platforms": [
+        "android"
+      ],
+      "androidPackage": "app.dmusic",
+      "description": "Lettore di musica e audiolibri per Android, in due sezioni separate e pieno di animazioni",
+      "about": "D Music suona la musica e gli audiolibri che hai sul telefono, tenendoli in due mondi separati: da una parte album e brani, dall'altra i libri, che ricordano capitolo e punto in cui eri rimasto. Vinile che gira, barra a onda, colori che cambiano con la sezione.\n\nScarica DMusic-x.y.z.apk dall'ultima release e aprilo sul telefono (Android 8.0+). Gli aggiornamenti si installano direttamente dall'app.",
+      "features": [
+        "🎵 Musica e audiolibri in due sezioni separate",
+        "📖 Gli audiolibri ricordano capitolo e punto di ascolto",
+        "⏩ Salti di 30 secondi, velocità fino a 2× e timer di spegnimento",
+        "💿 Vinile che gira, barra a onda e animazioni ovunque",
+        "🎧 Riproduzione in background con notifica e comandi delle cuffie",
+        "🔄 Aggiornamenti direttamente dall'app"
+      ]
     }
   }
 }

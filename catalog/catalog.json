@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T10:05:36.863Z",
+ "generatedAt": "2026-12-16T14:56:08.000Z",
  "owner": {
   "login": "carellice",
   "name": "Dueffe",
@@ -59,7 +59,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-10-06T16:46:46Z",
-   "updatedAt": "2026-12-15T10:02:59Z",
+   "updatedAt": "2026-12-16T14:31:59Z",
    "repoUrl": "https://github.com/carellice/hommaterial",
    "webUrl": "https://carellice.github.io/hommaterial/",
    "links": [
@@ -75,8 +75,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.116",
-     "url": "https://github.com/carellice/hommaterial/releases/tag/v1.116"
+     "label": "Release v1.118",
+     "url": "https://github.com/carellice/hommaterial/releases/tag/v1.118"
     },
     {
      "type": "releases",
@@ -95,17 +95,17 @@
    ],
    "video": "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/video/hommaterial-promo.mp4",
    "release": {
-    "tag": "v1.116",
-    "name": "Hommaterial 1.116",
-    "date": "2026-12-15T10:03:00Z",
-    "url": "https://github.com/carellice/hommaterial/releases/tag/v1.116",
-    "notes": "**Full Changelog**: https://github.com/carellice/hommaterial/compare/v1.115...v1.116",
+    "tag": "v1.118",
+    "name": "Hommaterial 1.118",
+    "date": "2026-12-16T14:31:59Z",
+    "url": "https://github.com/carellice/hommaterial/releases/tag/v1.118",
+    "notes": "**Full Changelog**: https://github.com/carellice/hommaterial/compare/v1.117...v1.118",
     "assets": [
      {
-      "name": "Hommaterial-v1.116.apk",
-      "url": "https://github.com/carellice/hommaterial/releases/download/v1.116/Hommaterial-v1.116.apk",
-      "size": 5724750,
-      "downloads": 0
+      "name": "Hommaterial-v1.118.apk",
+      "url": "https://github.com/carellice/hommaterial/releases/download/v1.118/Hommaterial-v1.118.apk",
+      "size": 4966769,
+      "downloads": 1
      }
     ]
    },
@@ -434,6 +434,160 @@
    "dueffe": false
   },
   {
+   "id": "d-music",
+   "name": "D Music",
+   "description": "Lettore di musica e audiolibri per Android, in due sezioni separate e pieno di animazioni",
+   "about": "D Music suona la musica e gli audiolibri che hai sul telefono, tenendoli in due mondi separati: da una parte album e brani, dall'altra i libri, che ricordano capitolo e punto in cui eri rimasto. Vinile che gira, barra a onda, colori che cambiano con la sezione.\n\nScarica DMusic-x.y.z.apk dall'ultima release e aprilo sul telefono (Android 8.0+). Gli aggiornamenti si installano direttamente dall'app.",
+   "features": [
+    "🎵 Musica e audiolibri in due sezioni separate",
+    "📖 Gli audiolibri ricordano capitolo e punto di ascolto",
+    "⏩ Salti di 30 secondi, velocità fino a 2× e timer di spegnimento",
+    "💿 Vinile che gira, barra a onda e animazioni ovunque",
+    "🎧 Riproduzione in background con notifica e comandi delle cuffie",
+    "🔄 Aggiornamenti direttamente dall'app"
+   ],
+   "category": "android",
+   "platforms": [
+    "android"
+   ],
+   "language": "Kotlin",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-12-16T14:55:24Z",
+   "updatedAt": "2026-12-16T14:55:39Z",
+   "repoUrl": "https://github.com/carellice/d-music",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/d-music"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.0.0",
+     "url": "https://github.com/carellice/d-music/releases/tag/v1.0.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/d-music/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/d-music/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/d-music/main/docs/icon.png?v=119e1f77",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/musica.png",
+    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/lettore.png",
+    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/audiolibri.png",
+    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/libro.png"
+   ],
+   "video": null,
+   "release": {
+    "tag": "v1.0.0",
+    "name": "D Music 1.0.0",
+    "date": "2026-12-16T14:55:40Z",
+    "url": "https://github.com/carellice/d-music/releases/tag/v1.0.0",
+    "notes": "## D Music 1.0.0\n\nPrima versione.\n\n### Novità\n- Musica e audiolibri in due sezioni separate, ciascuna con i suoi colori\n- Album, brani, ricerca, casuale e ripetizione\n- Gli audiolibri ricordano capitolo e punto di ascolto, con salti di 30 secondi, velocità e timer di spegnimento\n- Riproduzione in background con notifica e comandi delle cuffie\n- Vinile che gira, barra a onda, logo che si disegna e tante altre animazioni\n- Aggiornamenti direttamente dall'app\n\nScarica **DMusic-1.0.0.apk** e installalo (Android 8.0 o successivo). Gli aggiornamenti successivi si installano dall'icona in alto a destra nell'app.\n",
+    "assets": [
+     {
+      "name": "DMusic-1.0.0.apk",
+      "url": "https://github.com/carellice/d-music/releases/download/v1.0.0/DMusic-1.0.0.apk",
+      "size": 2198828,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": false,
+   "hidden": false,
+   "androidPackage": "app.dmusic",
+   "dueffe": false
+  },
+  {
+   "id": "Vuppienne",
+   "name": "Vuppienne",
+   "description": "Tailscale e Surfshark accesi insieme, in un'unica app per Android, Android TV e Windows",
+   "about": "Vuppienne mette Tailscale e Surfshark nella stessa VPN: la tailnet passa da Tailscale, tutto il resto esce da Surfshark, e la rete di casa resta raggiungibile. Un pulsante accende e spegne tutto, una notifica mostra lo stato.\n\n1. Scarica Vuppienne.apk (telefono e Android TV) o Vuppienne-Windows.zip dall'ultima release. 2. Accedi a Tailscale dall'app, con il browser o con il codice QR. 3. Per Surfshark incolla la chiave privata e scegli il server, oppure importa il file .conf.",
+   "features": [
+    "🔀 Tailscale e Surfshark accesi insieme dentro un'unica VPN",
+    "🏠 La rete di casa resta raggiungibile: TV, Chromecast e server locali",
+    "🔑 Surfshark con la sola chiave privata e il server scelto dall'elenco, oppure con il file .conf",
+    "📺 Android TV: si usa col telecomando, chiave e configurazione arrivano dal telefono con un codice QR",
+    "🔔 Notifica di stato con il tasto Spegni",
+    "🪟 Windows: Tailscale e WireGuard comandati da un solo pulsante, icona nell'area di notifica"
+   ],
+   "category": "android",
+   "platforms": [
+    "android",
+    "windows"
+   ],
+   "language": "Go",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": null,
+   "createdAt": "2026-12-13T17:04:23Z",
+   "updatedAt": "2026-12-16T14:49:08Z",
+   "repoUrl": "https://github.com/carellice/Vuppienne",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/Vuppienne"
+    },
+    {
+     "type": "release",
+     "label": "Release v0.13.0",
+     "url": "https://github.com/carellice/Vuppienne/releases/tag/v0.13.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/Vuppienne/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/Vuppienne/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/Vuppienne/main/art/icon.png?v=3a095960",
+   "screenshots": [],
+   "video": null,
+   "release": {
+    "tag": "v0.13.0",
+    "name": "v0.13.0",
+    "date": "2026-12-16T14:49:41Z",
+    "url": "https://github.com/carellice/Vuppienne/releases/tag/v0.13.0",
+    "notes": "- **Nuova grafica** su Android, Android TV e Windows: tema scuro con luci colorate che seguono le VPN accese, pulsante con un anello che gira quando sei connesso, schede Tailscale e Surfshark affiancate.\n- **Android / Android TV:** nuovo **Percorso del traffico** in tempo reale (tailnet, internet, rete di casa); configurazione Surfshark in un pannello con **⚡ Il più veloce / Server fisso**; aggiornamenti e diagnostica nel menu **⋯**.\n- **Windows:** **Avvia con Windows** e **Cerca aggiornamenti** sono in **Impostazioni e informazioni**.\n\n**Android / Android TV:** aggiornamento dall'app (**Aggiorna alla versione …**) oppure **Vuppienne.apk**.\n**Windows:** aggiornamento dall'app (**Aggiorna**) oppure **Vuppienne-Windows.zip**.\n",
+    "assets": [
+     {
+      "name": "Vuppienne-Windows.zip",
+      "url": "https://github.com/carellice/Vuppienne/releases/download/v0.13.0/Vuppienne-Windows.zip",
+      "size": 63874638,
+      "downloads": 0
+     },
+     {
+      "name": "Vuppienne.apk",
+      "url": "https://github.com/carellice/Vuppienne/releases/download/v0.13.0/Vuppienne.apk",
+      "size": 39447297,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": false,
+   "hidden": false,
+   "androidPackage": "dev.vuppienne",
+   "dueffe": false
+  },
+  {
    "id": "kanso",
    "name": "Kanso Launcher",
    "description": "Launcher minimalista per il benessere digitale: tre schermate, ricerca universale e un respiro prima delle app che distraggono",
@@ -501,91 +655,13 @@
       "name": "Kanso-v1.58.0.apk",
       "url": "https://github.com/carellice/kanso/releases/download/v1.58.0/Kanso-v1.58.0.apk",
       "size": 5110778,
-      "downloads": 1
-     }
-    ]
-   },
-   "featured": false,
-   "hidden": false,
-   "androidPackage": "app.kanso",
-   "dueffe": false
-  },
-  {
-   "id": "Vuppienne",
-   "name": "Vuppienne",
-   "description": "Tailscale e Surfshark accesi insieme, in un'unica app per Android, Android TV e Windows",
-   "about": "Vuppienne mette Tailscale e Surfshark nella stessa VPN: la tailnet passa da Tailscale, tutto il resto esce da Surfshark, e la rete di casa resta raggiungibile. Un pulsante accende e spegne tutto, una notifica mostra lo stato.\n\n1. Scarica Vuppienne.apk (telefono e Android TV) o Vuppienne-Windows.zip dall'ultima release. 2. Accedi a Tailscale dall'app, con il browser o con il codice QR. 3. Per Surfshark incolla la chiave privata e scegli il server, oppure importa il file .conf.",
-   "features": [
-    "🔀 Tailscale e Surfshark accesi insieme dentro un'unica VPN",
-    "🏠 La rete di casa resta raggiungibile: TV, Chromecast e server locali",
-    "🔑 Surfshark con la sola chiave privata e il server scelto dall'elenco, oppure con il file .conf",
-    "📺 Android TV: si usa col telecomando, chiave e configurazione arrivano dal telefono con un codice QR",
-    "🔔 Notifica di stato con il tasto Spegni",
-    "🪟 Windows: Tailscale e WireGuard comandati da un solo pulsante, icona nell'area di notifica"
-   ],
-   "category": "android",
-   "platforms": [
-    "android",
-    "windows"
-   ],
-   "language": "Go",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": null,
-   "createdAt": "2026-12-13T17:04:23Z",
-   "updatedAt": "2026-12-13T22:14:39Z",
-   "repoUrl": "https://github.com/carellice/Vuppienne",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/Vuppienne"
-    },
-    {
-     "type": "release",
-     "label": "Release v0.8.0",
-     "url": "https://github.com/carellice/Vuppienne/releases/tag/v0.8.0"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/Vuppienne/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/Vuppienne/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/Vuppienne/main/art/icon.png?v=3a095960",
-   "screenshots": [],
-   "video": null,
-   "release": {
-    "tag": "v0.8.0",
-    "name": "v0.8.0",
-    "date": "2026-12-13T22:14:47Z",
-    "url": "https://github.com/carellice/Vuppienne/releases/tag/v0.8.0",
-    "notes": "- Surfshark: con Surfshark acceso l'app, la notifica e Vuppienne per Windows mostrano da quale paese sei connesso.\n\n**Android / Android TV:** aggiornamento dall'app (**Aggiorna alla versione …**) oppure **Vuppienne.apk**.\n**Windows:** scarica il nuovo **Vuppienne-Windows.zip**.",
-    "assets": [
-     {
-      "name": "Vuppienne-Windows.zip",
-      "url": "https://github.com/carellice/Vuppienne/releases/download/v0.8.0/Vuppienne-Windows.zip",
-      "size": 63849030,
-      "downloads": 2
-     },
-     {
-      "name": "Vuppienne.apk",
-      "url": "https://github.com/carellice/Vuppienne/releases/download/v0.8.0/Vuppienne.apk",
-      "size": 39420505,
       "downloads": 4
      }
     ]
    },
    "featured": false,
    "hidden": false,
-   "androidPackage": "dev.vuppienne",
+   "androidPackage": "app.kanso",
    "dueffe": false
   },
   {
@@ -660,13 +736,13 @@
       "name": "CasaDeck-Windows.zip",
       "url": "https://github.com/carellice/CasaDeck/releases/download/v1.4/CasaDeck-Windows.zip",
       "size": 64216100,
-      "downloads": 1
+      "downloads": 2
      },
      {
       "name": "CasaDeck.apk",
       "url": "https://github.com/carellice/CasaDeck/releases/download/v1.4/CasaDeck.apk",
       "size": 2713203,
-      "downloads": 2
+      "downloads": 3
      }
     ]
    },
@@ -1447,7 +1523,7 @@
       "name": "Arcadio.apk",
       "url": "https://github.com/carellice/arcade-classici/releases/download/v1.13.2/Arcadio.apk",
       "size": 1946064,
-      "downloads": 0
+      "downloads": 7
      }
     ]
    },
@@ -1914,7 +1990,7 @@
    "id": "IPTVISION",
    "name": "IPTVISION",
    "description": "Lettore IPTV per Windows: TV in diretta, film e serie da Xtream Codes, modalità TV per controller e telecomando, aggiornamenti automatici.",
-   "about": "Lettore IPTV per Windows, Android, Android TV, TV LG (webOS) e TV Samsung (Tizen): leggero e veloce, pensato per guardare la TV dal PC, dal telefono o dal divano.\n\nTV in diretta, film e serie da un account Xtream Codes, con guida TV, ricerca vocale e una modalità TV da usare con controller o telecomando.",
+   "about": "Lettore IPTV per Windows, Android e Android TV: leggero e veloce, pensato per guardare la TV dal PC, dal telefono o dal divano.\n\nTV in diretta, film e serie da un account Xtream Codes, con guida TV, ricerca vocale e una modalità TV da usare con controller o telecomando.",
    "features": [
     "Fluido: motore video libVLC con decodifica hardware. Mentre guarda, il programma usa circa l'1–2% della CPU.",
     "Affidabile: se un flusso si blocca o si interrompe, IPTVISION lo riapre in automatico, aspettando un po' di più a ogni tentativo.",
@@ -1930,7 +2006,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-10-28T15:30:03Z",
-   "updatedAt": "2026-12-13T21:20:25Z",
+   "updatedAt": "2026-12-16T09:19:27Z",
    "repoUrl": "https://github.com/carellice/IPTVISION",
    "webUrl": null,
    "links": [
@@ -1941,8 +2017,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.47.0",
-     "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.47.0"
+     "label": "Release v1.53.1",
+     "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.53.1"
     },
     {
      "type": "releases",
@@ -1963,35 +2039,23 @@
    ],
    "video": null,
    "release": {
-    "tag": "v1.47.0",
-    "name": "IPTVISION 1.47.0",
-    "date": "2026-12-13T21:20:20Z",
-    "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.47.0",
-    "notes": "- Solo con la VPN su tutte le app: senza VPN l'app non si collega n├® alla lista n├® al server, ferma video e download e apre solo le Impostazioni (Android, Windows, iPhone, TV LG e Samsung, PWA)\n- Server PWA 2.34.0: allineato alla release 1.46.0\n\n---\n**Windows:** scarica `IPTVISION-Setup-1.47.0.exe` e avvialo (non servono permessi di amministratore).\n**Android e Android TV:** scarica `IPTVISION-1.47.0.apk` sul dispositivo e aprilo (consenti l'installazione da origini sconosciute).\n**TV LG (webOS):** installa `IPTVISION-1.47.0.ipk` dal PC con la modalità sviluppatore attiva (guida nel README).\n**TV Samsung (Tizen):** avvia `tizen\\installa-tv.bat`: scarica `IPTVISION-1.47.0.wgt`, lo firma e lo installa (guida nel README).\nChi ha già IPTVISION riceve l'aggiornamento direttamente dall'app (Impostazioni → Aggiornamenti).",
+    "tag": "v1.53.1",
+    "name": "IPTVISION 1.53.1",
+    "date": "2026-12-16T09:12:42Z",
+    "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.53.1",
+    "notes": "- Rimossa l'app iOS, che non serve più: su iPhone e iPad resta la versione nel browser (PWA) del server di casa\n\n---\n**Windows:** scarica `IPTVISION-Setup-1.53.1.exe` e avvialo (non servono permessi di amministratore).\n**Android e Android TV:** scarica `IPTVISION-1.53.1.apk` sul dispositivo e aprilo (consenti l'installazione da origini sconosciute).\nChi ha già IPTVISION riceve l'aggiornamento direttamente dall'app (Impostazioni → Aggiornamenti).",
     "assets": [
      {
-      "name": "IPTVISION-1.47.0.apk",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.47.0/IPTVISION-1.47.0.apk",
+      "name": "IPTVISION-1.53.1.apk",
+      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.53.1/IPTVISION-1.53.1.apk",
       "size": 9747958,
-      "downloads": 14
+      "downloads": 3
      },
      {
-      "name": "IPTVISION-1.47.0.ipk",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.47.0/IPTVISION-1.47.0.ipk",
-      "size": 815404,
-      "downloads": 1
-     },
-     {
-      "name": "IPTVISION-1.47.0.wgt",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.47.0/IPTVISION-1.47.0.wgt",
-      "size": 841542,
-      "downloads": 1
-     },
-     {
-      "name": "IPTVISION-Setup-1.47.0.exe",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.47.0/IPTVISION-Setup-1.47.0.exe",
-      "size": 72223166,
-      "downloads": 5
+      "name": "IPTVISION-Setup-1.53.1.exe",
+      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.53.1/IPTVISION-Setup-1.53.1.exe",
+      "size": 72200357,
+      "downloads": 2
      }
     ]
    },
@@ -2940,7 +3004,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-12-15T09:35:12Z",
-   "updatedAt": "2026-12-15T09:47:43Z",
+   "updatedAt": "2026-12-15T10:16:03Z",
    "repoUrl": "https://github.com/carellice/ricerca-casa",
    "webUrl": null,
    "links": [
