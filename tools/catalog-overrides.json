@@ -434,6 +434,26 @@
         "🎧 Riproduzione in background con notifica e comandi delle cuffie",
         "🔄 Aggiornamenti direttamente dall'app"
       ]
+    },
+    "d-note": {
+      "name": "D Note",
+      "category": "android",
+      "featured": true,
+      "platforms": [
+        "android"
+      ],
+      "androidPackage": "app.dnote",
+      "description": "App per appunti a blocchi in stile Notion, per telefono e tablet, open source",
+      "about": "D Note è il tuo quaderno: pagine e sottopagine fatte di blocchi, come in Notion. Titoli, elenchi, to-do, elenchi a scomparsa, citazioni, codice con i colori, immagini e file, con il menu / e le scorciatoie Markdown. Su tablet c'è la colonna laterale con l'albero delle pagine. Tutto resta sul telefono.\n\nScarica DNote-x.y.z.apk dall'ultima release e aprilo sul telefono o sul tablet (Android 8.0+). Gli aggiornamenti si installano direttamente dall'app.",
+      "features": [
+        "🧱 15 tipi di blocco: titoli, elenchi, to-do, toggle, codice, immagini, file e sottopagine",
+        "⌨️ Menu / e scorciatoie Markdown, grassetto e corsivo dal vivo",
+        "📄 Pagine e sottopagine con icona e copertina, preferiti e cestino",
+        "🔍 Ricerca istantanea in titoli e testo",
+        "📱 Ottimizzata per telefono e tablet",
+        "✨ Animazioni ovunque, blocchi da trascinare",
+        "🔄 Aggiornamenti direttamente dall'app"
+      ]
     }
   }
 }

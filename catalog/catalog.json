@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-16T15:04:54.781Z",
+ "generatedAt": "2026-12-16T22:47:41.482Z",
  "owner": {
   "login": "carellice",
   "name": "Dueffe",
@@ -36,8 +36,85 @@
  ],
  "projects": [
   {
+   "id": "d-note",
+   "name": "D Note",
+   "description": "App per appunti a blocchi in stile Notion, per telefono e tablet, open source",
+   "about": "D Note è il tuo quaderno: pagine e sottopagine fatte di blocchi, come in Notion. Titoli, elenchi, to-do, elenchi a scomparsa, citazioni, codice con i colori, immagini e file, con il menu / e le scorciatoie Markdown. Su tablet c'è la colonna laterale con l'albero delle pagine. Tutto resta sul telefono.\n\nScarica DNote-x.y.z.apk dall'ultima release e aprilo sul telefono o sul tablet (Android 8.0+). Gli aggiornamenti si installano direttamente dall'app.",
+   "features": [
+    "🧱 15 tipi di blocco: titoli, elenchi, to-do, toggle, codice, immagini, file e sottopagine",
+    "⌨️ Menu / e scorciatoie Markdown, grassetto e corsivo dal vivo",
+    "📄 Pagine e sottopagine con icona e copertina, preferiti e cestino",
+    "🔍 Ricerca istantanea in titoli e testo",
+    "📱 Ottimizzata per telefono e tablet",
+    "✨ Animazioni ovunque, blocchi da trascinare",
+    "🔄 Aggiornamenti direttamente dall'app"
+   ],
+   "category": "android",
+   "platforms": [
+    "android"
+   ],
+   "language": "Kotlin",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-12-16T22:47:08Z",
+   "updatedAt": "2026-12-16T22:47:17Z",
+   "repoUrl": "https://github.com/carellice/d-note",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/d-note"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.0.0",
+     "url": "https://github.com/carellice/d-note/releases/tag/v1.0.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/d-note/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/d-note/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/d-note/main/docs/icon.png?v=6197de68",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/d-note/main/docs/screenshots/home.jpg",
+    "https://raw.githubusercontent.com/carellice/d-note/main/docs/screenshots/pagina.jpg",
+    "https://raw.githubusercontent.com/carellice/d-note/main/docs/screenshots/blocchi.jpg",
+    "https://raw.githubusercontent.com/carellice/d-note/main/docs/screenshots/tablet.jpg"
+   ],
+   "video": null,
+   "release": {
+    "tag": "v1.0.0",
+    "name": "D Note 1.0.0",
+    "date": "2026-12-16T22:47:17Z",
+    "url": "https://github.com/carellice/d-note/releases/tag/v1.0.0",
+    "notes": "## D Note 1.0.0\n\nPrima versione.\n\n### Novità\n- Pagine e sottopagine con icona emoji e copertina colorata, preferiti, recenti e albero delle pagine\n- 15 tipi di blocco: testo, titoli, elenchi puntati e numerati, da fare, elenchi a scomparsa, citazioni, riquadri, codice con i colori, separatori, immagini, file e sottopagine\n- Menu `/` per scegliere i blocchi e scorciatoie Markdown (`#`, `-`, `1.`, `[]`, `>`, ` ``` `, `---`)\n- Grassetto, corsivo, barrato, codice in linea e link, resi dal vivo\n- Barra sopra la tastiera, blocchi da riordinare trascinando la maniglia\n- Ricerca istantanea, cestino con ripristino, condivisione in Markdown e da altre app\n- Layout per tablet con colonna laterale\n- Animazioni ovunque e aggiornamenti direttamente dall'app\n\nScarica **DNote-1.0.0.apk** e installalo (Android 8.0 o successivo). Gli aggiornamenti successivi si installano da Info → Controlla aggiornamenti.\n",
+    "assets": [
+     {
+      "name": "DNote-1.0.0.apk",
+      "url": "https://github.com/carellice/d-note/releases/download/v1.0.0/DNote-1.0.0.apk",
+      "size": 1343528,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": true,
+   "hidden": false,
+   "androidPackage": "app.dnote",
+   "dueffe": false
+  },
+  {
    "id": "hommaterial",
-   "name": "Hommaterial",
+   "name": "D Home",
    "description": "Comanda la tua smart home, sul tuo server e senza cedere i tuoi dati.",
    "about": "Android · Server di casa (CasaOS) · Gratuita · Open source\n\nPer pubblicare una nuova versione da questo PC usa release.bat: guida al rilascio.",
    "features": [
@@ -59,7 +136,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-10-06T16:46:46Z",
-   "updatedAt": "2026-12-16T14:31:59Z",
+   "updatedAt": "2026-12-16T18:27:14Z",
    "repoUrl": "https://github.com/carellice/hommaterial",
    "webUrl": "https://carellice.github.io/hommaterial/",
    "links": [
@@ -75,8 +152,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.118",
-     "url": "https://github.com/carellice/hommaterial/releases/tag/v1.118"
+     "label": "Release v1.120",
+     "url": "https://github.com/carellice/hommaterial/releases/tag/v1.120"
     },
     {
      "type": "releases",
@@ -89,23 +166,23 @@
      "url": "https://github.com/carellice/hommaterial/issues"
     }
    ],
-   "icon": "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/icon.png?v=a785ba32",
+   "icon": "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/icon.png?v=70148e38",
    "screenshots": [
     "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/video/anteprima.gif"
    ],
    "video": "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/video/hommaterial-promo.mp4",
    "release": {
-    "tag": "v1.118",
-    "name": "Hommaterial 1.118",
-    "date": "2026-12-16T14:31:59Z",
-    "url": "https://github.com/carellice/hommaterial/releases/tag/v1.118",
-    "notes": "**Full Changelog**: https://github.com/carellice/hommaterial/compare/v1.117...v1.118",
+    "tag": "v1.120",
+    "name": "D Home 1.120",
+    "date": "2026-12-16T18:27:01Z",
+    "url": "https://github.com/carellice/hommaterial/releases/tag/v1.120",
+    "notes": "**Full Changelog**: https://github.com/carellice/hommaterial/compare/v1.119...v1.120",
     "assets": [
      {
-      "name": "Hommaterial-v1.118.apk",
-      "url": "https://github.com/carellice/hommaterial/releases/download/v1.118/Hommaterial-v1.118.apk",
-      "size": 4966769,
-      "downloads": 1
+      "name": "Hommaterial-v1.120.apk",
+      "url": "https://github.com/carellice/hommaterial/releases/download/v1.120/Hommaterial-v1.120.apk",
+      "size": 4057197,
+      "downloads": 2
      }
     ]
    },
@@ -434,6 +511,82 @@
    "dueffe": false
   },
   {
+   "id": "MemShot",
+   "name": "D Gallery",
+   "description": "App Android che importa i tuoi screenshot, li legge con l'OCR e li cataloga in automatico (film, prompt AI, ricette…). Kotlin + Jetpack Compose, offline.",
+   "about": "D Gallery (prima MemShot) fa parte della famiglia D, con D Music e D Home. È una galleria vera e propria: foto e video del telefono per giorno o per album, con un visore a tutto schermo. Gli screenshot hanno una sezione tutta loro: ogni screenshot entra da solo nell'app, viene letto e finisce nella categoria giusta: film, prompt per l'AI, ricette, chat, shopping e altre 17. Quando ti serve, lo ritrovi cercando qualsiasi parola scritta dentro.\n\nAndroid 10 o successivo · Gratuita · Senza pubblicità · Senza account · Funziona offline",
+   "features": [],
+   "category": "android",
+   "platforms": [
+    "android"
+   ],
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "ml-kit",
+    "ocr",
+    "screenshots"
+   ],
+   "stars": 0,
+   "forks": 0,
+   "license": null,
+   "createdAt": "2026-10-15T14:40:24Z",
+   "updatedAt": "2026-12-16T22:47:24Z",
+   "repoUrl": "https://github.com/carellice/MemShot",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/MemShot"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.1.1",
+     "url": "https://github.com/carellice/MemShot/releases/tag/v1.1.1"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/MemShot/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/MemShot/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/MemShot/main/docs/icon.png?v=84194c37",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/MemShot/main/docs/screenshots/home.png",
+    "https://raw.githubusercontent.com/carellice/MemShot/main/docs/screenshots/categorie.png",
+    "https://raw.githubusercontent.com/carellice/MemShot/main/docs/screenshots/dettaglio.png",
+    "https://raw.githubusercontent.com/carellice/MemShot/main/docs/screenshots/tiktok.png"
+   ],
+   "video": null,
+   "release": {
+    "tag": "v1.1.1",
+    "name": "D Gallery v1.1.1",
+    "date": "2026-12-16T22:13:47Z",
+    "url": "https://github.com/carellice/MemShot/releases/tag/v1.1.1",
+    "notes": "APK di D Gallery v1.1.1. Se hai già D Gallery (o MemShot), aggiorna da Impostazioni → Aggiornamenti. Altrimenti scarica il file sul telefono Android e aprilo per installarlo (va consentita l'installazione da origini sconosciute).",
+    "assets": [
+     {
+      "name": "DGallery-v1.1.1.apk",
+      "url": "https://github.com/carellice/MemShot/releases/download/v1.1.1/DGallery-v1.1.1.apk",
+      "size": 31190650,
+      "downloads": 2
+     }
+    ]
+   },
+   "featured": false,
+   "hidden": false,
+   "androidPackage": "com.memshot.app",
+   "dueffe": false
+  },
+  {
    "id": "d-music",
    "name": "D Music",
    "description": "Lettore di musica e audiolibri per Android, in due sezioni separate e pieno di animazioni",
@@ -450,13 +603,13 @@
    "platforms": [
     "android"
    ],
-   "language": "Kotlin",
+   "language": "TypeScript",
    "topics": [],
    "stars": 0,
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-12-16T14:55:24Z",
-   "updatedAt": "2026-12-16T14:55:39Z",
+   "updatedAt": "2026-12-16T18:01:17Z",
    "repoUrl": "https://github.com/carellice/d-music",
    "webUrl": null,
    "links": [
@@ -467,8 +620,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.0.0",
-     "url": "https://github.com/carellice/d-music/releases/tag/v1.0.0"
+     "label": "Release v1.2.0",
+     "url": "https://github.com/carellice/d-music/releases/tag/v1.2.0"
     },
     {
      "type": "releases",
@@ -490,101 +643,23 @@
    ],
    "video": null,
    "release": {
-    "tag": "v1.0.0",
-    "name": "D Music 1.0.0",
-    "date": "2026-12-16T14:55:40Z",
-    "url": "https://github.com/carellice/d-music/releases/tag/v1.0.0",
-    "notes": "## D Music 1.0.0\n\nPrima versione.\n\n### Novità\n- Musica e audiolibri in due sezioni separate, ciascuna con i suoi colori\n- Album, brani, ricerca, casuale e ripetizione\n- Gli audiolibri ricordano capitolo e punto di ascolto, con salti di 30 secondi, velocità e timer di spegnimento\n- Riproduzione in background con notifica e comandi delle cuffie\n- Vinile che gira, barra a onda, logo che si disegna e tante altre animazioni\n- Aggiornamenti direttamente dall'app\n\nScarica **DMusic-1.0.0.apk** e installalo (Android 8.0 o successivo). Gli aggiornamenti successivi si installano dall'icona in alto a destra nell'app.\n",
+    "tag": "v1.2.0",
+    "name": "D Music 1.2.0",
+    "date": "2026-12-16T18:01:11Z",
+    "url": "https://github.com/carellice/d-music/releases/tag/v1.2.0",
+    "notes": "## D Music 1.2.0\n\n### Novità\n- **Stop** nel lettore, in alto a destra: ferma musica o audiolibro e chiude il lettore (il punto del libro resta salvato)\n- Audiolibri e album: i capitoli seguono i numeri nel nome, **Part 2** prima di **Part 10**\n\nScarica **DMusic-1.2.0.apk** e installalo (Android 8.0 o successivo), oppure aggiorna dall'icona in alto a destra nell'app.",
     "assets": [
      {
-      "name": "DMusic-1.0.0.apk",
-      "url": "https://github.com/carellice/d-music/releases/download/v1.0.0/DMusic-1.0.0.apk",
-      "size": 2198828,
-      "downloads": 0
+      "name": "DMusic-1.2.0.apk",
+      "url": "https://github.com/carellice/d-music/releases/download/v1.2.0/DMusic-1.2.0.apk",
+      "size": 2232044,
+      "downloads": 2
      }
     ]
    },
    "featured": false,
    "hidden": false,
    "androidPackage": "app.dmusic",
-   "dueffe": false
-  },
-  {
-   "id": "Vuppienne",
-   "name": "Vuppienne",
-   "description": "Tailscale e Surfshark accesi insieme, in un'unica app per Android, Android TV e Windows",
-   "about": "Vuppienne mette Tailscale e Surfshark nella stessa VPN: la tailnet passa da Tailscale, tutto il resto esce da Surfshark, e la rete di casa resta raggiungibile. Un pulsante accende e spegne tutto, una notifica mostra lo stato.\n\n1. Scarica Vuppienne.apk (telefono e Android TV) o Vuppienne-Windows.zip dall'ultima release. 2. Accedi a Tailscale dall'app, con il browser o con il codice QR. 3. Per Surfshark incolla la chiave privata e scegli il server, oppure importa il file .conf.",
-   "features": [
-    "🔀 Tailscale e Surfshark accesi insieme dentro un'unica VPN",
-    "🏠 La rete di casa resta raggiungibile: TV, Chromecast e server locali",
-    "🔑 Surfshark con la sola chiave privata e il server scelto dall'elenco, oppure con il file .conf",
-    "📺 Android TV: si usa col telecomando, chiave e configurazione arrivano dal telefono con un codice QR",
-    "🔔 Notifica di stato con il tasto Spegni",
-    "🪟 Windows: Tailscale e WireGuard comandati da un solo pulsante, icona nell'area di notifica"
-   ],
-   "category": "android",
-   "platforms": [
-    "android",
-    "windows"
-   ],
-   "language": "Go",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": null,
-   "createdAt": "2026-12-13T17:04:23Z",
-   "updatedAt": "2026-12-16T14:49:08Z",
-   "repoUrl": "https://github.com/carellice/Vuppienne",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/Vuppienne"
-    },
-    {
-     "type": "release",
-     "label": "Release v0.13.0",
-     "url": "https://github.com/carellice/Vuppienne/releases/tag/v0.13.0"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/Vuppienne/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/Vuppienne/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/Vuppienne/main/art/icon.png?v=3a095960",
-   "screenshots": [],
-   "video": null,
-   "release": {
-    "tag": "v0.13.0",
-    "name": "v0.13.0",
-    "date": "2026-12-16T14:49:41Z",
-    "url": "https://github.com/carellice/Vuppienne/releases/tag/v0.13.0",
-    "notes": "- **Nuova grafica** su Android, Android TV e Windows: tema scuro con luci colorate che seguono le VPN accese, pulsante con un anello che gira quando sei connesso, schede Tailscale e Surfshark affiancate.\n- **Android / Android TV:** nuovo **Percorso del traffico** in tempo reale (tailnet, internet, rete di casa); configurazione Surfshark in un pannello con **⚡ Il più veloce / Server fisso**; aggiornamenti e diagnostica nel menu **⋯**.\n- **Windows:** **Avvia con Windows** e **Cerca aggiornamenti** sono in **Impostazioni e informazioni**.\n\n**Android / Android TV:** aggiornamento dall'app (**Aggiorna alla versione …**) oppure **Vuppienne.apk**.\n**Windows:** aggiornamento dall'app (**Aggiorna**) oppure **Vuppienne-Windows.zip**.\n",
-    "assets": [
-     {
-      "name": "Vuppienne-Windows.zip",
-      "url": "https://github.com/carellice/Vuppienne/releases/download/v0.13.0/Vuppienne-Windows.zip",
-      "size": 63874638,
-      "downloads": 0
-     },
-     {
-      "name": "Vuppienne.apk",
-      "url": "https://github.com/carellice/Vuppienne/releases/download/v0.13.0/Vuppienne.apk",
-      "size": 39447297,
-      "downloads": 0
-     }
-    ]
-   },
-   "featured": false,
-   "hidden": false,
-   "androidPackage": "dev.vuppienne",
    "dueffe": false
   },
   {
@@ -612,7 +687,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-11-15T15:01:57Z",
-   "updatedAt": "2026-12-15T10:00:09Z",
+   "updatedAt": "2026-12-16T17:57:19Z",
    "repoUrl": "https://github.com/carellice/kanso",
    "webUrl": null,
    "links": [
@@ -623,8 +698,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.58.0",
-     "url": "https://github.com/carellice/kanso/releases/tag/v1.58.0"
+     "label": "Release v1.58.1",
+     "url": "https://github.com/carellice/kanso/releases/tag/v1.58.1"
     },
     {
      "type": "releases",
@@ -645,23 +720,101 @@
    ],
    "video": null,
    "release": {
-    "tag": "v1.58.0",
-    "name": "Kanso 1.58.0",
-    "date": "2026-12-15T09:38:21Z",
-    "url": "https://github.com/carellice/kanso/releases/tag/v1.58.0",
-    "notes": "## Kanso 1.58.0\n\n### Novita\n- Lavoro: a inizio turno la Home resta su Personale, su Lavoro si passa solo col controllo\n- Squadra del cuore: con «Nel giorno della partita» le partite dei giorni non mostrati in agenda non compaiono più in cima\n- Pulsanti rapidi: aggiungendo un link Kanso prende l'icona del sito (manifest, apple-touch-icon o favicon) e fa scegliere se usarla o l'iniziale\n- Server 1.7.0\n\nScarica **Kanso-v1.58.0.apk** e installalo.\n\nAndroid 9 o successivo.",
+    "tag": "v1.58.1",
+    "name": "Kanso 1.58.1",
+    "date": "2026-12-16T17:55:18Z",
+    "url": "https://github.com/carellice/kanso/releases/tag/v1.58.1",
+    "notes": "## Kanso 1.58.1\n\n### Novita\n- Pulsanti rapidi: via Chiarella, Gemini, Claude e l'assistente hommaterial\n- Server 1.8.0\n\nScarica **Kanso-v1.58.1.apk** e installalo.\n\nAndroid 9 o successivo.",
     "assets": [
      {
-      "name": "Kanso-v1.58.0.apk",
-      "url": "https://github.com/carellice/kanso/releases/download/v1.58.0/Kanso-v1.58.0.apk",
-      "size": 5110778,
-      "downloads": 4
+      "name": "Kanso-v1.58.1.apk",
+      "url": "https://github.com/carellice/kanso/releases/download/v1.58.1/Kanso-v1.58.1.apk",
+      "size": 5094394,
+      "downloads": 2
      }
     ]
    },
    "featured": false,
    "hidden": false,
    "androidPackage": "app.kanso",
+   "dueffe": false
+  },
+  {
+   "id": "Vuppienne",
+   "name": "Vuppienne",
+   "description": "Tailscale e Surfshark accesi insieme, in un'unica app per Android, Android TV e Windows",
+   "about": "Vuppienne mette Tailscale e Surfshark nella stessa VPN: la tailnet passa da Tailscale, tutto il resto esce da Surfshark, e la rete di casa resta raggiungibile. Un pulsante accende e spegne tutto, una notifica mostra lo stato.\n\n1. Scarica Vuppienne.apk (telefono e Android TV) o Vuppienne-Windows.zip dall'ultima release. 2. Accedi a Tailscale dall'app, con il browser o con il codice QR. 3. Per Surfshark incolla la chiave privata e scegli il server, oppure importa il file .conf.",
+   "features": [
+    "🔀 Tailscale e Surfshark accesi insieme dentro un'unica VPN",
+    "🏠 La rete di casa resta raggiungibile: TV, Chromecast e server locali",
+    "🔑 Surfshark con la sola chiave privata e il server scelto dall'elenco, oppure con il file .conf",
+    "📺 Android TV: si usa col telecomando, chiave e configurazione arrivano dal telefono con un codice QR",
+    "🔔 Notifica di stato con il tasto Spegni",
+    "🪟 Windows: Tailscale e WireGuard comandati da un solo pulsante, icona nell'area di notifica"
+   ],
+   "category": "android",
+   "platforms": [
+    "android",
+    "windows"
+   ],
+   "language": "Go",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": null,
+   "createdAt": "2026-12-13T17:04:23Z",
+   "updatedAt": "2026-12-16T17:56:58Z",
+   "repoUrl": "https://github.com/carellice/Vuppienne",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/Vuppienne"
+    },
+    {
+     "type": "release",
+     "label": "Release v0.13.1",
+     "url": "https://github.com/carellice/Vuppienne/releases/tag/v0.13.1"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/Vuppienne/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/Vuppienne/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/Vuppienne/main/art/icon.png?v=3a095960",
+   "screenshots": [],
+   "video": null,
+   "release": {
+    "tag": "v0.13.1",
+    "name": "v0.13.1",
+    "date": "2026-12-16T17:57:07Z",
+    "url": "https://github.com/carellice/Vuppienne/releases/tag/v0.13.1",
+    "notes": "- **Windows:** i pulsanti riduci, ingrandisci e chiudi in alto a destra sono bianchi anche con Windows in tema chiaro (prima erano neri su sfondo nero).\n\n**Android / Android TV:** aggiornamento dall'app (**Aggiorna alla versione …**) oppure **Vuppienne.apk**.\n**Windows:** aggiornamento dall'app (**Aggiorna**) oppure **Vuppienne-Windows.zip**.",
+    "assets": [
+     {
+      "name": "Vuppienne-Windows.zip",
+      "url": "https://github.com/carellice/Vuppienne/releases/download/v0.13.1/Vuppienne-Windows.zip",
+      "size": 63874833,
+      "downloads": 1
+     },
+     {
+      "name": "Vuppienne.apk",
+      "url": "https://github.com/carellice/Vuppienne/releases/download/v0.13.1/Vuppienne.apk",
+      "size": 39447297,
+      "downloads": 2
+     }
+    ]
+   },
+   "featured": false,
+   "hidden": false,
+   "androidPackage": "dev.vuppienne",
    "dueffe": false
   },
   {
@@ -825,7 +978,7 @@
       "name": "Declutty-v1.8.0.apk",
       "url": "https://github.com/carellice/declutty/releases/download/v1.8.0/Declutty-v1.8.0.apk",
       "size": 2578621,
-      "downloads": 4
+      "downloads": 5
      }
     ]
    },
@@ -1293,82 +1446,6 @@
    "featured": false,
    "hidden": false,
    "androidPackage": "com.emmdi.app",
-   "dueffe": false
-  },
-  {
-   "id": "MemShot",
-   "name": "MemShot",
-   "description": "App Android che importa i tuoi screenshot, li legge con l'OCR e li cataloga in automatico (film, prompt AI, ricette…). Kotlin + Jetpack Compose, offline.",
-   "about": "Ogni screenshot entra da solo nell'app, viene letto e finisce nella categoria giusta: film, prompt per l'AI, ricette, chat, shopping e altre 17. Quando ti serve, lo ritrovi cercando qualsiasi parola scritta dentro.\n\nAndroid 10 o successivo · Gratuita · Senza pubblicità · Senza account · Funziona offline",
-   "features": [],
-   "category": "android",
-   "platforms": [
-    "android"
-   ],
-   "language": "Kotlin",
-   "topics": [
-    "android",
-    "jetpack-compose",
-    "kotlin",
-    "ml-kit",
-    "ocr",
-    "screenshots"
-   ],
-   "stars": 0,
-   "forks": 0,
-   "license": null,
-   "createdAt": "2026-10-15T14:40:24Z",
-   "updatedAt": "2026-11-07T17:34:38Z",
-   "repoUrl": "https://github.com/carellice/MemShot",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/MemShot"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.0.4",
-     "url": "https://github.com/carellice/MemShot/releases/tag/v1.0.4"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/MemShot/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/MemShot/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/MemShot/main/docs/icon.png?v=e4c51870",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/MemShot/main/docs/screenshots/home.png",
-    "https://raw.githubusercontent.com/carellice/MemShot/main/docs/screenshots/categorie.png",
-    "https://raw.githubusercontent.com/carellice/MemShot/main/docs/screenshots/dettaglio.png",
-    "https://raw.githubusercontent.com/carellice/MemShot/main/docs/screenshots/tiktok.png"
-   ],
-   "video": null,
-   "release": {
-    "tag": "v1.0.4",
-    "name": "MemShot v1.0.4",
-    "date": "2026-11-07T17:34:39Z",
-    "url": "https://github.com/carellice/MemShot/releases/tag/v1.0.4",
-    "notes": "APK di MemShot v1.0.4. Se hai già MemShot, aggiorna da Impostazioni → Aggiornamenti. Altrimenti scarica il file sul telefono Android e aprilo per installarlo (va consentita l'installazione da origini sconosciute).\n\n- Corretto l'errore dell'aggiornamento dall'app: le release ora sono sempre firmate con la stessa chiave, e se la firma non combacia l'app lo spiega invece di fallire.",
-    "assets": [
-     {
-      "name": "MemShot-v1.0.4.apk",
-      "url": "https://github.com/carellice/MemShot/releases/download/v1.0.4/MemShot-v1.0.4.apk",
-      "size": 30862314,
-      "downloads": 4
-     }
-    ]
-   },
-   "featured": false,
-   "hidden": false,
-   "androidPackage": "com.memshot.app",
    "dueffe": false
   },
   {
@@ -2049,7 +2126,7 @@
       "name": "IPTVISION-1.53.1.apk",
       "url": "https://github.com/carellice/IPTVISION/releases/download/v1.53.1/IPTVISION-1.53.1.apk",
       "size": 9747958,
-      "downloads": 3
+      "downloads": 7
      },
      {
       "name": "IPTVISION-Setup-1.53.1.exe",
