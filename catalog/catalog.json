@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T10:02:09.321Z",
+ "generatedAt": "2026-12-17T10:03:32.351Z",
  "owner": {
   "login": "carellice",
   "name": "Dueffe",
@@ -65,7 +65,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-10-21T09:30:02Z",
-   "updatedAt": "2026-12-17T09:52:46Z",
+   "updatedAt": "2026-12-17T10:03:25Z",
    "repoUrl": "https://github.com/carellice/chiarella",
    "webUrl": "https://carellice.github.io/chiarella/",
    "links": [
@@ -95,7 +95,7 @@
      "url": "https://github.com/carellice/chiarella/issues"
     }
    ],
-   "icon": "https://raw.githubusercontent.com/carellice/chiarella/main/branding/chiarella_icon_512.png?v=e5d21728",
+   "icon": "https://raw.githubusercontent.com/carellice/chiarella/main/branding/chiarella_icon_512.png?v=8899df7a",
    "screenshots": [],
    "video": null,
    "release": {
@@ -109,7 +109,7 @@
       "name": "Chiarella-1.26.apk",
       "url": "https://github.com/carellice/chiarella/releases/download/v1.26/Chiarella-1.26.apk",
       "size": 44290933,
-      "downloads": 0
+      "downloads": 2
      },
      {
       "name": "Chiarella-Web-1.26.zip",
@@ -661,7 +661,7 @@
       "name": "Declutty-v1.9.0.apk",
       "url": "https://github.com/carellice/declutty/releases/download/v1.9.0/Declutty-v1.9.0.apk",
       "size": 2569117,
-      "downloads": 1
+      "downloads": 2
      }
     ]
    },
