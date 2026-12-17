@@ -455,6 +455,26 @@
         "✨ Animazioni ovunque, blocchi da trascinare",
         "🔄 Aggiornamenti direttamente dall'app"
       ]
+    },
+    "d-gallery": {
+      "name": "D Gallery",
+      "category": "android",
+      "featured": true,
+      "platforms": [
+        "android"
+      ],
+      "androidPackage": "app.dgallery",
+      "description": "Galleria di foto e video per telefono e tablet, con ricordi, album e tante animazioni, open source",
+      "about": "D Gallery è la galleria della famiglia D: foto e video del telefono divisi per giorno, con le miniature che si allargano o si stringono con due dita. I Ricordi ti riportano alle foto di oggi negli anni passati, gli album raccolgono le cartelle del telefono, i preferiti ciò che ami di più. Il visore cresce dalla miniatura, si sfoglia di lato e si chiude trascinando in giù. Tutto resta sul telefono.\n\nScarica DGallery-x.y.z.apk dall'ultima release e aprilo sul telefono o sul tablet (Android 8.0+). Gli aggiornamenti si installano direttamente dall'app.",
+      "features": [
+        "🗓️ Foto e video per giorno, pizzico per cambiare le colonne",
+        "✨ Ricordi: le foto di oggi negli anni passati",
+        "📁 Album, album Video e Preferiti",
+        "🔍 Visore con zoom, swipe giù per chiudere, video con comandi",
+        "☑️ Selezione multipla: condividi, preferiti, elimina",
+        "📱 Ottimizzata per telefono e tablet",
+        "🔄 Aggiornamenti direttamente dall'app"
+      ]
     }
   }
 }
