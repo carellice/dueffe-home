@@ -54,7 +54,8 @@
         "android",
         "windows",
         "macos"
-      ]
+      ],
+      "name": "D Crypt"
     },
     "slideshower": {
       "category": "desktop",
@@ -94,7 +95,8 @@
     },
     "arcade-classici": {
       "category": "giochi",
-      "featured": true
+      "featured": true,
+      "name": "D Arcade"
     },
     "spariaps-game": {
       "category": "giochi",
@@ -111,7 +113,8 @@
       ]
     },
     "chiarella": {
-      "featured": true
+      "featured": true,
+      "name": "D Chiara"
     },
     "Mappinando": {
       "featured": true
@@ -130,7 +133,8 @@
       "featured": true,
       "platforms": [
         "windows"
-      ]
+      ],
+      "name": "D Vision"
     },
     "piccole-gioie": {
       "featured": true
@@ -327,16 +331,16 @@
       "about": "MonitorSwitch Ricorda i tuoi monitor. Scegli i tuoi schermi. Mantieni la tua risoluzione.\n\nScarica lo ZIP portatile · Scarica l'EXE autonomo"
     },
     "declutty": {
-      "name": "Declutty",
+      "name": "D Clutty",
       "category": "android",
       "androidPackage": "app.declutty",
       "description": "Decluttering digitale: disinstalla più app insieme, elimina le foto simili, categorie automatiche e contatti doppioni da unire",
-      "about": "Declutty aiuta a fare ordine sul telefono. Selezioni le app che non ti servono e le disinstalli in serie, ordinandole per nome, dimensione, data o ultimo utilizzo; le app vengono divise da sole per categoria e quelle che non vuoi vedere si nascondono. Nella galleria trova le foto doppie o quasi uguali, tiene quella venuta meglio e sposta le altre nel cestino. In rubrica trova i doppioni, li unisce in un tocco ed elimina più contatti insieme.\n\nScarica Declutty-vX.Y.Z.apk dall'ultima release e aprilo sul telefono. Gli aggiornamenti si installano da Impostazioni → Aggiornamenti.",
+      "about": "D Clutty aiuta a fare ordine sul telefono. Selezioni le app che non ti servono e le disinstalli in serie, ordinandole per nome, dimensione, data o ultimo utilizzo; le app vengono divise da sole per categoria e quelle che non vuoi vedere si nascondono. Nella galleria trova le foto doppie o quasi uguali, tiene quella venuta meglio e sposta le altre nel cestino. In rubrica trova i doppioni, li unisce in un tocco ed elimina più contatti insieme.\n\nScarica D Clutty-vX.Y.Z.apk dall'ultima release e aprilo sul telefono. Gli aggiornamenti si installano da Impostazioni → Aggiornamenti.",
       "features": [
         "🧹 Disinstalla più app insieme e vedi quanto spazio liberi",
         "↕️ Ordina per nome, dimensione, installazione, aggiornamento o ultimo utilizzo",
         "🗂️ Categorie automatiche, ordinabili, con app spostabili a mano",
-        "🙈 Nascondi da Declutty le app che non vuoi vedere",
+        "🙈 Nascondi da D Clutty le app che non vuoi vedere",
         "🖼️ Trova le foto simili e le copie identiche, tiene la migliore ed elimina le altre",
         "👥 Elimina più contatti insieme e unisci i doppioni",
         "🔄 Aggiornamenti direttamente dall'app"
@@ -373,14 +377,14 @@
       ]
     },
     "Vuppienne": {
-      "name": "Vuppienne",
+      "name": "D Net",
       "category": "android",
       "platforms": [
         "android",
         "windows"
       ],
       "description": "Tailscale e Surfshark accesi insieme, in un'unica app per Android, Android TV e Windows",
-      "about": "Vuppienne mette Tailscale e Surfshark nella stessa VPN: la tailnet passa da Tailscale, tutto il resto esce da Surfshark, e la rete di casa resta raggiungibile. Un pulsante accende e spegne tutto, una notifica mostra lo stato.\n\n1. Scarica Vuppienne.apk (telefono e Android TV) o Vuppienne-Windows.zip dall'ultima release. 2. Accedi a Tailscale dall'app, con il browser o con il codice QR. 3. Per Surfshark incolla la chiave privata e scegli il server, oppure importa il file .conf.",
+      "about": "D Net mette Tailscale e Surfshark nella stessa VPN: la tailnet passa da Tailscale, tutto il resto esce da Surfshark, e la rete di casa resta raggiungibile. Un pulsante accende e spegne tutto, una notifica mostra lo stato.\n\n1. Scarica D Net.apk (telefono e Android TV) o D Net-Windows.zip dall'ultima release. 2. Accedi a Tailscale dall'app, con il browser o con il codice QR. 3. Per Surfshark incolla la chiave privata e scegli il server, oppure importa il file .conf.",
       "features": [
         "🔀 Tailscale e Surfshark accesi insieme dentro un'unica VPN",
         "🏠 La rete di casa resta raggiungibile: TV, Chromecast e server locali",
