@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T10:03:32.351Z",
+ "generatedAt": "2026-12-21T09:49:21.220Z",
  "owner": {
   "login": "carellice",
   "name": "Dueffe",
@@ -8,6 +8,11 @@
   "url": "https://github.com/carellice"
  },
  "categories": [
+  {
+   "id": "ecosistema-d",
+   "title": "Ecosistema D",
+   "subtitle": "Tutte le app della famiglia D"
+  },
   {
    "id": "android",
    "title": "App Android",
@@ -36,175 +41,82 @@
  ],
  "projects": [
   {
-   "id": "chiarella",
-   "name": "D Chiara",
-   "description": "D Chiara — app open source di suoni rilassanti da mescolare, con timer, profili, Live Update e widget",
-   "about": "Suoni della natura da mescolare per rilassarti, concentrarti e dormire. App nativa Android e Windows, più una versione web. Open source.\n\nApp nativa WinUI 3 (Windows App SDK, .NET 8) in windows/Chiarella.Windows, con le stesse funzioni dell'app Android: suoni con volume e scene animate, sfondo \"aurora\", profili, timer con dissolvenza, «Un momento per te». L'audio passa da un unico flusso WASAPI (NAudio) e i file Vorbis vengono riletti a livello di campione (NVorbis), quindi i loop restano senza giunture. I suoni sono gli stessi dell'app Android (app/src/main/res/raw), non duplicati. Dati e profili sono in %LOCALAPPDATA%\\Chiarella.",
+   "id": "IPTVISION",
+   "name": "D Vision",
+   "description": "Lettore IPTV per Windows: TV in diretta, film e serie da Xtream Codes, modalità TV per controller e telecomando, aggiornamenti automatici.",
+   "about": "Lettore IPTV per Windows, Android e Android TV: leggero e veloce, pensato per guardare la TV dal PC, dal telefono o dal divano.\n\nTV in diretta, film e serie da un account Xtream Codes, con guida TV, ricerca vocale e una modalità TV da usare con controller o telecomando.",
    "features": [
-    "Android: scarica Chiarella-X.apk e installalo (Android 8.0 o successivo). Gli aggiornamenti successivi arrivano direttamente dall'app.",
-    "Windows: scarica Chiarella-Windows-X.zip, estrailo dove preferisci e avvia Chiarella.exe (Windows 10 1809 o successivo, 64 bit). Non serve installare nulla.",
-    "Web: apri carellice.github.io/chiarella. Si installa anche come app dal browser e funziona offline. In alternativa Chiarella-Web-X.zip si può pubblicare su un qualsiasi hosting statico."
+    "Fluido: motore video libVLC con decodifica hardware. Mentre guarda, il programma usa circa l'1–2% della CPU.",
+    "Affidabile: se un flusso si blocca o si interrompe, D Vision lo riapre in automatico, aspettando un po' di più a ogni tentativo.",
+    "Semplice: inserisci server, utente e password, oppure incolla il link M3U, e la lista è pronta."
    ],
-   "category": "android",
+   "category": "ecosistema-d",
    "platforms": [
     "android",
-    "windows",
-    "web"
-   ],
-   "language": "Kotlin",
-   "topics": [
-    "ambient-sounds",
-    "android",
-    "jetpack-compose",
-    "kotlin",
-    "relaxing-sounds",
-    "sleep",
-    "white-noise"
-   ],
-   "stars": 0,
-   "forks": 0,
-   "license": "MIT",
-   "createdAt": "2026-10-21T09:30:02Z",
-   "updatedAt": "2026-12-17T10:03:25Z",
-   "repoUrl": "https://github.com/carellice/chiarella",
-   "webUrl": "https://carellice.github.io/chiarella/",
-   "links": [
-    {
-     "type": "web",
-     "label": "Apri online",
-     "url": "https://carellice.github.io/chiarella/"
-    },
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/chiarella"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.26",
-     "url": "https://github.com/carellice/chiarella/releases/tag/v1.26"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/chiarella/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/chiarella/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/chiarella/main/branding/chiarella_icon_512.png?v=8899df7a",
-   "screenshots": [],
-   "video": null,
-   "release": {
-    "tag": "v1.26",
-    "name": "D Chiara 1.26",
-    "date": "2026-12-17T09:52:57Z",
-    "url": "https://github.com/carellice/chiarella/releases/tag/v1.26",
-    "notes": "- **D Chiara**: Chiarella entra nella famiglia D, con un nuovo nome e una nuova icona su Android, Windows e web. Mix, preferiti e impostazioni restano come prima.",
-    "assets": [
-     {
-      "name": "Chiarella-1.26.apk",
-      "url": "https://github.com/carellice/chiarella/releases/download/v1.26/Chiarella-1.26.apk",
-      "size": 44290933,
-      "downloads": 2
-     },
-     {
-      "name": "Chiarella-Web-1.26.zip",
-      "url": "https://github.com/carellice/chiarella/releases/download/v1.26/Chiarella-Web-1.26.zip",
-      "size": 39876105,
-      "downloads": 0
-     },
-     {
-      "name": "Chiarella-Windows-1.26.zip",
-      "url": "https://github.com/carellice/chiarella/releases/download/v1.26/Chiarella-Windows-1.26.zip",
-      "size": 105221805,
-      "downloads": 0
-     }
-    ]
-   },
-   "featured": true,
-   "hidden": false,
-   "androidPackage": "it.chiarella.app",
-   "dueffe": false
-  },
-  {
-   "id": "d-gallery",
-   "name": "D Gallery",
-   "description": "Galleria di foto e video per telefono e tablet, con ricordi, album e tante animazioni, open source",
-   "about": "D Gallery è la galleria della famiglia D: foto e video del telefono divisi per giorno, con le miniature che si allargano o si stringono con due dita. I Ricordi ti riportano alle foto di oggi negli anni passati, gli album raccolgono le cartelle del telefono, i preferiti ciò che ami di più. Il visore cresce dalla miniatura, si sfoglia di lato e si chiude trascinando in giù. Tutto resta sul telefono.\n\nScarica DGallery-x.y.z.apk dall'ultima release e aprilo sul telefono o sul tablet (Android 8.0+). Gli aggiornamenti si installano direttamente dall'app.",
-   "features": [
-    "🗓️ Foto e video per giorno, pizzico per cambiare le colonne",
-    "✨ Ricordi: le foto di oggi negli anni passati",
-    "📁 Album, album Video e Preferiti",
-    "🔍 Visore con zoom, swipe giù per chiudere, video con comandi",
-    "☑️ Selezione multipla: condividi, preferiti, elimina",
-    "📱 Ottimizzata per telefono e tablet",
-    "🔄 Aggiornamenti direttamente dall'app"
-   ],
-   "category": "android",
-   "platforms": [
-    "android"
+    "windows"
    ],
    "language": "Kotlin",
    "topics": [],
    "stars": 0,
    "forks": 0,
    "license": "MIT",
-   "createdAt": "2026-12-17T09:05:28Z",
-   "updatedAt": "2026-12-17T09:05:51Z",
-   "repoUrl": "https://github.com/carellice/d-gallery",
+   "createdAt": "2026-10-28T15:30:03Z",
+   "updatedAt": "2026-12-21T09:48:45Z",
+   "repoUrl": "https://github.com/carellice/IPTVISION",
    "webUrl": null,
    "links": [
     {
      "type": "github",
      "label": "Codice sorgente",
-     "url": "https://github.com/carellice/d-gallery"
+     "url": "https://github.com/carellice/IPTVISION"
     },
     {
      "type": "release",
-     "label": "Release v1.0.0",
-     "url": "https://github.com/carellice/d-gallery/releases/tag/v1.0.0"
+     "label": "Release v1.56.0",
+     "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.56.0"
     },
     {
      "type": "releases",
      "label": "Tutte le release",
-     "url": "https://github.com/carellice/d-gallery/releases"
+     "url": "https://github.com/carellice/IPTVISION/releases"
     },
     {
      "type": "issues",
      "label": "Segnala un problema",
-     "url": "https://github.com/carellice/d-gallery/issues"
+     "url": "https://github.com/carellice/IPTVISION/issues"
     }
    ],
-   "icon": "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/icon.png?v=76cb6bba",
+   "icon": "https://raw.githubusercontent.com/carellice/IPTVISION/main/docs/icon.png?v=c2b7f2d7",
    "screenshots": [
-    "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/screenshots/foto.jpg",
-    "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/screenshots/album.jpg",
-    "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/screenshots/visore.jpg",
-    "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/screenshots/tablet.jpg"
+    "https://raw.githubusercontent.com/carellice/IPTVISION/main/docs/screenshots/principale.png",
+    "https://raw.githubusercontent.com/carellice/IPTVISION/main/docs/screenshots/ricerca.png",
+    "https://raw.githubusercontent.com/carellice/IPTVISION/main/docs/screenshots/modalita-tv.png"
    ],
    "video": null,
    "release": {
-    "tag": "v1.0.0",
-    "name": "D Gallery 1.0.0",
-    "date": "2026-12-17T09:05:52Z",
-    "url": "https://github.com/carellice/d-gallery/releases/tag/v1.0.0",
-    "notes": "Prima versione di D Gallery, la galleria della famiglia D.\n\n- Foto e video per giorno, pizzico per cambiare le colonne (da 2 a 6), mesi con tante colonne\n- Ricordi: le foto di oggi negli anni passati, in card che scorrono da sole\n- Album, album Video, Preferiti\n- Visore che cresce dalla miniatura: sfoglia, trascina giù per chiudere, zoom con due dita o doppio tocco\n- Video con play/pausa e barra di avanzamento\n- Selezione multipla: condividi, preferiti, elimina (nel cestino di sistema su Android 11+)\n- Telefono e tablet, aggiornamenti dall'app\n\nScarica DGallery-1.0.0.apk e aprilo sul telefono (Android 8.0+).",
+    "tag": "v1.56.0",
+    "name": "D Vision 1.56.0",
+    "date": "2026-12-21T09:48:58Z",
+    "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.56.0",
+    "notes": "Nuova icona della famiglia D e variante monocromatica per le icone a tema Android.",
     "assets": [
      {
-      "name": "DGallery-1.0.0.apk",
-      "url": "https://github.com/carellice/d-gallery/releases/download/v1.0.0/DGallery-1.0.0.apk",
-      "size": 1267619,
-      "downloads": 2
+      "name": "IPTVISION-1.56.0.apk",
+      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.56.0/IPTVISION-1.56.0.apk",
+      "size": 9777182,
+      "downloads": 0
+     },
+     {
+      "name": "IPTVISION-Setup-1.56.0.exe",
+      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.56.0/IPTVISION-Setup-1.56.0.exe",
+      "size": 72213698,
+      "downloads": 0
      }
     ]
    },
    "featured": true,
    "hidden": false,
-   "androidPackage": "app.dgallery",
+   "androidPackage": "com.carellice.iptvision",
    "dueffe": false
   },
   {
@@ -221,7 +133,7 @@
     "✨ Animazioni ovunque, blocchi da trascinare",
     "🔄 Aggiornamenti direttamente dall'app"
    ],
-   "category": "android",
+   "category": "ecosistema-d",
    "platforms": [
     "android"
    ],
@@ -231,7 +143,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-12-16T22:47:08Z",
-   "updatedAt": "2026-12-16T22:47:17Z",
+   "updatedAt": "2026-12-21T09:46:54Z",
    "repoUrl": "https://github.com/carellice/d-note",
    "webUrl": null,
    "links": [
@@ -242,8 +154,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.0.0",
-     "url": "https://github.com/carellice/d-note/releases/tag/v1.0.0"
+     "label": "Release v1.1.0",
+     "url": "https://github.com/carellice/d-note/releases/tag/v1.1.0"
     },
     {
      "type": "releases",
@@ -256,7 +168,7 @@
      "url": "https://github.com/carellice/d-note/issues"
     }
    ],
-   "icon": "https://raw.githubusercontent.com/carellice/d-note/main/docs/icon.png?v=6197de68",
+   "icon": "https://raw.githubusercontent.com/carellice/d-note/main/docs/icon.png?v=00871283",
    "screenshots": [
     "https://raw.githubusercontent.com/carellice/d-note/main/docs/screenshots/home.jpg",
     "https://raw.githubusercontent.com/carellice/d-note/main/docs/screenshots/pagina.jpg",
@@ -265,17 +177,17 @@
    ],
    "video": null,
    "release": {
-    "tag": "v1.0.0",
-    "name": "D Note 1.0.0",
-    "date": "2026-12-16T22:47:17Z",
-    "url": "https://github.com/carellice/d-note/releases/tag/v1.0.0",
-    "notes": "## D Note 1.0.0\n\nPrima versione.\n\n### Novità\n- Pagine e sottopagine con icona emoji e copertina colorata, preferiti, recenti e albero delle pagine\n- 15 tipi di blocco: testo, titoli, elenchi puntati e numerati, da fare, elenchi a scomparsa, citazioni, riquadri, codice con i colori, separatori, immagini, file e sottopagine\n- Menu `/` per scegliere i blocchi e scorciatoie Markdown (`#`, `-`, `1.`, `[]`, `>`, ` ``` `, `---`)\n- Grassetto, corsivo, barrato, codice in linea e link, resi dal vivo\n- Barra sopra la tastiera, blocchi da riordinare trascinando la maniglia\n- Ricerca istantanea, cestino con ripristino, condivisione in Markdown e da altre app\n- Layout per tablet con colonna laterale\n- Animazioni ovunque e aggiornamenti direttamente dall'app\n\nScarica **DNote-1.0.0.apk** e installalo (Android 8.0 o successivo). Gli aggiornamenti successivi si installano da Info → Controlla aggiornamenti.\n",
+    "tag": "v1.1.0",
+    "name": "D Note 1.1.0",
+    "date": "2026-12-21T09:46:58Z",
+    "url": "https://github.com/carellice/d-note/releases/tag/v1.1.0",
+    "notes": "Nuova icona della famiglia D e variante monocromatica per le icone a tema Android.",
     "assets": [
      {
-      "name": "DNote-1.0.0.apk",
-      "url": "https://github.com/carellice/d-note/releases/download/v1.0.0/DNote-1.0.0.apk",
-      "size": 1343528,
-      "downloads": 2
+      "name": "DNote-1.1.0.apk",
+      "url": "https://github.com/carellice/d-note/releases/download/v1.1.0/DNote-1.1.0.apk",
+      "size": 1301304,
+      "downloads": 0
      }
     ]
    },
@@ -296,7 +208,7 @@
     "Dati e privacy",
     "Compilazione"
    ],
-   "category": "android",
+   "category": "ecosistema-d",
    "platforms": [
     "android",
     "web",
@@ -308,7 +220,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-10-06T16:46:46Z",
-   "updatedAt": "2026-12-16T18:27:14Z",
+   "updatedAt": "2026-12-21T09:41:06Z",
    "repoUrl": "https://github.com/carellice/hommaterial",
    "webUrl": "https://carellice.github.io/hommaterial/",
    "links": [
@@ -324,8 +236,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.120",
-     "url": "https://github.com/carellice/hommaterial/releases/tag/v1.120"
+     "label": "Release v1.122",
+     "url": "https://github.com/carellice/hommaterial/releases/tag/v1.122"
     },
     {
      "type": "releases",
@@ -338,29 +250,763 @@
      "url": "https://github.com/carellice/hommaterial/issues"
     }
    ],
-   "icon": "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/icon.png?v=70148e38",
+   "icon": "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/icon.png?v=f4c3ea8c",
    "screenshots": [
     "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/video/anteprima.gif"
    ],
    "video": "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/video/hommaterial-promo.mp4",
    "release": {
-    "tag": "v1.120",
-    "name": "D Home 1.120",
-    "date": "2026-12-16T18:27:01Z",
-    "url": "https://github.com/carellice/hommaterial/releases/tag/v1.120",
-    "notes": "**Full Changelog**: https://github.com/carellice/hommaterial/compare/v1.119...v1.120",
+    "tag": "v1.122",
+    "name": "D Home 1.122",
+    "date": "2026-12-21T09:41:10Z",
+    "url": "https://github.com/carellice/hommaterial/releases/tag/v1.122",
+    "notes": "Nuova icona della famiglia D e variante monocromatica per le icone a tema Android.",
     "assets": [
      {
-      "name": "Hommaterial-v1.120.apk",
-      "url": "https://github.com/carellice/hommaterial/releases/download/v1.120/Hommaterial-v1.120.apk",
-      "size": 4057197,
-      "downloads": 2
+      "name": "Hommaterial-v1.122.apk",
+      "url": "https://github.com/carellice/hommaterial/releases/download/v1.122/Hommaterial-v1.122.apk",
+      "size": 3991373,
+      "downloads": 0
      }
     ]
    },
    "featured": true,
    "hidden": false,
    "androidPackage": "app.hommaterial",
+   "dueffe": false
+  },
+  {
+   "id": "d-news",
+   "name": "D News",
+   "description": "Il tuo quotidiano personale con foto, articoli e archivio sul dispositivo",
+   "about": "Scegli le fonti RSS o Atom, sfoglia le pagine e tocca un titolo per leggere il testo disponibile nella stessa app. Ogni giorno D News prepara una nuova edizione.",
+   "features": [
+    "Prima pagina illustrata e lettura a colonne",
+    "Articoli in app con le foto delle fonti",
+    "Archivio delle edizioni e doppia pagina su tablet"
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android"
+   ],
+   "language": "Java",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": null,
+   "createdAt": "2026-12-21T09:40:53Z",
+   "updatedAt": "2026-12-21T09:41:00Z",
+   "repoUrl": "https://github.com/carellice/d-news",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/d-news"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.2",
+     "url": "https://github.com/carellice/d-news/releases/tag/v1.2"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/d-news/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/d-news/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/d-news/main/docs/icon.png?v=bf109127",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/d-news/main/docs/copertina.png",
+    "https://raw.githubusercontent.com/carellice/d-news/main/docs/lettura.png"
+   ],
+   "video": null,
+   "release": {
+    "tag": "v1.2",
+    "name": "D News 1.2",
+    "date": "2026-12-21T09:41:04Z",
+    "url": "https://github.com/carellice/d-news/releases/tag/v1.2",
+    "notes": "Prima release pubblica. Scegli le fonti al primo avvio, sfoglia le pagine con le foto e leggi gli articoli in D News. Se la fonte limita il testo, rimane disponibile il contenuto del feed.",
+    "assets": [
+     {
+      "name": "D-News-v1.2.apk",
+      "url": "https://github.com/carellice/d-news/releases/download/v1.2/D-News-v1.2.apk",
+      "size": 4449044,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": true,
+   "hidden": false,
+   "androidPackage": "it.dnews.reader",
+   "dueffe": false
+  },
+  {
+   "id": "d-gallery",
+   "name": "D Gallery",
+   "description": "Galleria di foto e video per telefono e tablet, con ricordi, album e tante animazioni, open source",
+   "about": "D Gallery è la galleria della famiglia D: foto e video del telefono divisi per giorno, con le miniature che si allargano o si stringono con due dita. I Ricordi ti riportano alle foto di oggi negli anni passati, gli album raccolgono le cartelle del telefono, i preferiti ciò che ami di più. Il visore cresce dalla miniatura, si sfoglia di lato e si chiude trascinando in giù. Tutto resta sul telefono.\n\nScarica DGallery-x.y.z.apk dall'ultima release e aprilo sul telefono o sul tablet (Android 8.0+). Gli aggiornamenti si installano direttamente dall'app.",
+   "features": [
+    "🗓️ Foto e video per giorno, pizzico per cambiare le colonne",
+    "✨ Ricordi: le foto di oggi negli anni passati",
+    "📁 Album, album Video e Preferiti",
+    "🔍 Visore con zoom, swipe giù per chiudere, video con comandi",
+    "☑️ Selezione multipla: condividi, preferiti, elimina",
+    "📱 Ottimizzata per telefono e tablet",
+    "🔄 Aggiornamenti direttamente dall'app"
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android"
+   ],
+   "language": "Kotlin",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-12-17T09:05:28Z",
+   "updatedAt": "2026-12-21T09:39:57Z",
+   "repoUrl": "https://github.com/carellice/d-gallery",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/d-gallery"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.1.0",
+     "url": "https://github.com/carellice/d-gallery/releases/tag/v1.1.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/d-gallery/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/d-gallery/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/icon.png?v=ec7b8324",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/screenshots/foto.jpg",
+    "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/screenshots/album.jpg",
+    "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/screenshots/visore.jpg",
+    "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/screenshots/tablet.jpg"
+   ],
+   "video": null,
+   "release": {
+    "tag": "v1.1.0",
+    "name": "D Gallery 1.1.0",
+    "date": "2026-12-21T09:40:02Z",
+    "url": "https://github.com/carellice/d-gallery/releases/tag/v1.1.0",
+    "notes": "Nuova icona della famiglia D e variante monocromatica per le icone a tema Android.",
+    "assets": [
+     {
+      "name": "DGallery-1.1.0.apk",
+      "url": "https://github.com/carellice/d-gallery/releases/download/v1.1.0/DGallery-1.1.0.apk",
+      "size": 1212415,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": true,
+   "hidden": false,
+   "androidPackage": "app.dgallery",
+   "dueffe": false
+  },
+  {
+   "id": "chiarella",
+   "name": "D Chiara",
+   "description": "D Chiara — app open source di suoni rilassanti da mescolare, con timer, profili, Live Update e widget",
+   "about": "Suoni della natura da mescolare per rilassarti, concentrarti e dormire. App nativa Android e Windows, più una versione web. Open source.\n\nApp nativa WinUI 3 (Windows App SDK, .NET 8) in windows/Chiarella.Windows, con le stesse funzioni dell'app Android: suoni con volume e scene animate, sfondo \"aurora\", profili, timer con dissolvenza, «Un momento per te». L'audio passa da un unico flusso WASAPI (NAudio) e i file Vorbis vengono riletti a livello di campione (NVorbis), quindi i loop restano senza giunture. I suoni sono gli stessi dell'app Android (app/src/main/res/raw), non duplicati. Dati e profili sono in %LOCALAPPDATA%\\Chiarella.",
+   "features": [
+    "Android: scarica Chiarella-X.apk e installalo (Android 8.0 o successivo). Gli aggiornamenti successivi arrivano direttamente dall'app.",
+    "Windows: scarica Chiarella-Windows-X.zip, estrailo dove preferisci e avvia Chiarella.exe (Windows 10 1809 o successivo, 64 bit). Non serve installare nulla.",
+    "Web: apri carellice.github.io/chiarella. Si installa anche come app dal browser e funziona offline. In alternativa Chiarella-Web-X.zip si può pubblicare su un qualsiasi hosting statico."
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android",
+    "windows",
+    "web"
+   ],
+   "language": "Kotlin",
+   "topics": [
+    "ambient-sounds",
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "relaxing-sounds",
+    "sleep",
+    "white-noise"
+   ],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-10-21T09:30:02Z",
+   "updatedAt": "2026-12-21T09:39:35Z",
+   "repoUrl": "https://github.com/carellice/chiarella",
+   "webUrl": "https://carellice.github.io/chiarella/",
+   "links": [
+    {
+     "type": "web",
+     "label": "Apri online",
+     "url": "https://carellice.github.io/chiarella/"
+    },
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/chiarella"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.28",
+     "url": "https://github.com/carellice/chiarella/releases/tag/v1.28"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/chiarella/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/chiarella/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/chiarella/main/docs/icon.png?v=6430cad5",
+   "screenshots": [],
+   "video": null,
+   "release": {
+    "tag": "v1.28",
+    "name": "D Chiara 1.28",
+    "date": "2026-12-21T09:39:51Z",
+    "url": "https://github.com/carellice/chiarella/releases/tag/v1.28",
+    "notes": "Nuova icona della famiglia D e variante monocromatica per le icone a tema Android.",
+    "assets": [
+     {
+      "name": "Chiarella-1.28.apk",
+      "url": "https://github.com/carellice/chiarella/releases/download/v1.28/Chiarella-1.28.apk",
+      "size": 44245508,
+      "downloads": 0
+     },
+     {
+      "name": "Chiarella-Web-1.28.zip",
+      "url": "https://github.com/carellice/chiarella/releases/download/v1.28/Chiarella-Web-1.28.zip",
+      "size": 39689829,
+      "downloads": 0
+     },
+     {
+      "name": "Chiarella-Windows-1.28.zip",
+      "url": "https://github.com/carellice/chiarella/releases/download/v1.28/Chiarella-Windows-1.28.zip",
+      "size": 107152593,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": true,
+   "hidden": false,
+   "androidPackage": "it.chiarella.app",
+   "dueffe": false
+  },
+  {
+   "id": "arcade-classici",
+   "name": "D Arcade",
+   "description": "Snake, Campo Minato, Breakout e Invasori rivisitati in chiave neon/3D per Android (Kotlin + Jetpack Compose)",
+   "about": "Nove giochi classici rivisitati in chiave neon/synthwave e 3D, per Android.\n\n▶ Guarda il video di presentazione (53 s, musica originale)",
+   "features": [
+    "Snake – movimento fluido, bordi attraversabili, stella bonus",
+    "Campo Minato – tre difficoltà, prima mossa sicura, apertura rapida sui numeri",
+    "Breakout – sei livelli, mattoni resistenti e d'acciaio, potenziamenti e combo",
+    "Invasori – in stile Space Invaders: alieni voxel, scudi distruttibili, UFO e potenziamenti",
+    "Blocchi – in stile Tetris: rotazione con un tocco, caduta istantanea, ombra di atterraggio e livelli sempre più veloci",
+    "PONG – duello a 11 punti, 1vCPU con tre difficoltà o 1v1 locale con controlli touch simultanei; supporta anche W/S e frecce sulla tastiera"
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android"
+   ],
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "arcade",
+    "breakout",
+    "game",
+    "jetpack-compose",
+    "kotlin",
+    "minesweeper",
+    "snake",
+    "space-invaders"
+   ],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-10-16T10:13:54Z",
+   "updatedAt": "2026-12-21T09:39:24Z",
+   "repoUrl": "https://github.com/carellice/arcade-classici",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/arcade-classici"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.16.0",
+     "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.16.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/arcade-classici/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/arcade-classici/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/arcade-classici/main/docs/icon.png?v=2c12672b",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/arcade-classici/main/docs/trailer-poster.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/carellice/arcade-classici/main/docs/trailer.mp4",
+   "release": {
+    "tag": "v1.16.0",
+    "name": "D Arcade 1.16.0",
+    "date": "2026-12-21T09:39:30Z",
+    "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.16.0",
+    "notes": "Nuova icona della famiglia D e variante monocromatica per le icone a tema Android.",
+    "assets": [
+     {
+      "name": "Arcadio.apk",
+      "url": "https://github.com/carellice/arcade-classici/releases/download/v1.16.0/Arcadio.apk",
+      "size": 1987656,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": true,
+   "hidden": false,
+   "androidPackage": "com.giochiclassici.arcade",
+   "dueffe": false
+  },
+  {
+   "id": "Vuppienne",
+   "name": "D Net",
+   "description": "Tailscale e Surfshark accesi insieme, in un'unica app per Android, Android TV e Windows",
+   "about": "D Net mette Tailscale e Surfshark nella stessa VPN: la tailnet passa da Tailscale, tutto il resto esce da Surfshark, e la rete di casa resta raggiungibile. Un pulsante accende e spegne tutto, una notifica mostra lo stato.\n\n1. Scarica D Net.apk (telefono e Android TV) o D Net-Windows.zip dall'ultima release. 2. Accedi a Tailscale dall'app, con il browser o con il codice QR. 3. Per Surfshark incolla la chiave privata e scegli il server, oppure importa il file .conf.",
+   "features": [
+    "🔀 Tailscale e Surfshark accesi insieme dentro un'unica VPN",
+    "🏠 La rete di casa resta raggiungibile: TV, Chromecast e server locali",
+    "🔑 Surfshark con la sola chiave privata e il server scelto dall'elenco, oppure con il file .conf",
+    "📺 Android TV: si usa col telecomando, chiave e configurazione arrivano dal telefono con un codice QR",
+    "🔔 Notifica di stato con il tasto Spegni",
+    "🪟 Windows: Tailscale e WireGuard comandati da un solo pulsante, icona nell'area di notifica"
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android",
+    "windows"
+   ],
+   "language": "Go",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": null,
+   "createdAt": "2026-12-13T17:04:23Z",
+   "updatedAt": "2026-12-21T09:46:00Z",
+   "repoUrl": "https://github.com/carellice/Vuppienne",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/Vuppienne"
+    },
+    {
+     "type": "release",
+     "label": "Release v0.16.0",
+     "url": "https://github.com/carellice/Vuppienne/releases/tag/v0.16.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/Vuppienne/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/Vuppienne/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/Vuppienne/main/docs/icon.png?v=eb2c7d45",
+   "screenshots": [],
+   "video": null,
+   "release": {
+    "tag": "v0.16.0",
+    "name": "D Net 0.16.0",
+    "date": "2026-12-21T09:46:10Z",
+    "url": "https://github.com/carellice/Vuppienne/releases/tag/v0.16.0",
+    "notes": "Nuova icona della famiglia D e variante monocromatica per le icone a tema Android.",
+    "assets": [
+     {
+      "name": "Vuppienne-Windows.zip",
+      "url": "https://github.com/carellice/Vuppienne/releases/download/v0.16.0/Vuppienne-Windows.zip",
+      "size": 65918618,
+      "downloads": 0
+     },
+     {
+      "name": "Vuppienne.apk",
+      "url": "https://github.com/carellice/Vuppienne/releases/download/v0.16.0/Vuppienne.apk",
+      "size": 39491609,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": false,
+   "hidden": false,
+   "androidPackage": "dev.vuppienne",
+   "dueffe": false
+  },
+  {
+   "id": "d-music",
+   "name": "D Music",
+   "description": "Lettore di musica e audiolibri per Android, in due sezioni separate e pieno di animazioni",
+   "about": "D Music suona la musica e gli audiolibri che hai sul telefono, tenendoli in due mondi separati: da una parte album e brani, dall'altra i libri, che ricordano capitolo e punto in cui eri rimasto. Vinile che gira, barra a onda, colori che cambiano con la sezione.\n\nScarica DMusic-x.y.z.apk dall'ultima release e aprilo sul telefono (Android 8.0+). Gli aggiornamenti si installano direttamente dall'app.",
+   "features": [
+    "🎵 Musica e audiolibri in due sezioni separate",
+    "📖 Gli audiolibri ricordano capitolo e punto di ascolto",
+    "⏩ Salti di 30 secondi, velocità fino a 2× e timer di spegnimento",
+    "💿 Vinile che gira, barra a onda e animazioni ovunque",
+    "🎧 Riproduzione in background con notifica e comandi delle cuffie",
+    "🔄 Aggiornamenti direttamente dall'app"
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android"
+   ],
+   "language": "TypeScript",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-12-16T14:55:24Z",
+   "updatedAt": "2026-12-21T09:44:14Z",
+   "repoUrl": "https://github.com/carellice/d-music",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/d-music"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.6.0",
+     "url": "https://github.com/carellice/d-music/releases/tag/v1.6.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/d-music/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/d-music/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/d-music/main/docs/icon.png?v=c3462bc7",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/musica.png",
+    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/lettore.png",
+    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/audiolibri.png",
+    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/libro.png"
+   ],
+   "video": null,
+   "release": {
+    "tag": "v1.6.0",
+    "name": "D Music 1.6.0",
+    "date": "2026-12-21T09:44:18Z",
+    "url": "https://github.com/carellice/d-music/releases/tag/v1.6.0",
+    "notes": "Nuova icona della famiglia D e variante monocromatica per le icone a tema Android.",
+    "assets": [
+     {
+      "name": "DMusic-1.6.0.apk",
+      "url": "https://github.com/carellice/d-music/releases/download/v1.6.0/DMusic-1.6.0.apk",
+      "size": 2184628,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": false,
+   "hidden": false,
+   "androidPackage": "app.dmusic",
+   "dueffe": false
+  },
+  {
+   "id": "kanso",
+   "name": "D Launcher",
+   "description": "Launcher minimalista per il benessere digitale: tre schermate, ricerca universale e un respiro prima delle app che distraggono",
+   "about": "D Launcher organizza la schermata Home in tre pagine. Al centro trovi le app essenziali e la ricerca, a destra la libreria per categorie e a sinistra agenda, tempo schermo e notifiche. Dopo aver installato l’APK seleziona D Launcher come app Home.",
+   "features": [
+    "🏠 Home senza distrazioni: riquadri tutti uguali e orologio facoltativo",
+    "🔎 Ricerca universale: app, contatti, indirizzi su Maps e web",
+    "🌬️ Attrito consapevole: un respiro prima delle app che distraggono",
+    "🗂️ Libreria con le app divise da sole per categoria",
+    "📅 Agenda, tempo schermo e sblocchi di oggi",
+    "✨ Riassunto delle notifiche con Cloudflare Workers AI",
+    "🔒 Impostazioni bloccabili con PIN o gesto"
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android",
+    "web"
+   ],
+   "language": "Kotlin",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-11-15T15:01:57Z",
+   "updatedAt": "2026-12-21T09:43:00Z",
+   "repoUrl": "https://github.com/carellice/kanso",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/kanso"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.62.0",
+     "url": "https://github.com/carellice/kanso/releases/tag/v1.62.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/kanso/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/kanso/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/kanso/main/docs/icon.png?v=b665f2eb",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/orologio.jpg",
+    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/agenda.jpg",
+    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/ricerca.jpg"
+   ],
+   "video": null,
+   "release": {
+    "tag": "v1.62.0",
+    "name": "D Launcher 1.62.0",
+    "date": "2026-12-21T09:43:06Z",
+    "url": "https://github.com/carellice/kanso/releases/tag/v1.62.0",
+    "notes": "Nuova icona della famiglia D e variante monocromatica per le icone a tema Android.",
+    "assets": [
+     {
+      "name": "D-Launcher-v1.62.0.apk",
+      "url": "https://github.com/carellice/kanso/releases/download/v1.62.0/D-Launcher-v1.62.0.apk",
+      "size": 4747269,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": false,
+   "hidden": false,
+   "androidPackage": "app.kanso",
+   "dueffe": false
+  },
+  {
+   "id": "easy-crypt",
+   "name": "D Crypt",
+   "description": "Scrivi messaggi che può leggere solo chi conosce la tua password.",
+   "about": "Su Android, Mac e PC è un’app per cifrare e decifrare testi: stessa cifratura, stessi testi.\n\nD Crypt trasforma un testo normale in un testo cifrato da incollare in qualsiasi chat, email o nota, e fa il percorso inverso per chi conosce la password.",
+   "features": [
+    "Funziona ovunque: il testo cifrato è testo semplice, quindi passa per WhatsApp, Telegram, email, note.",
+    "Tutto in locale: nessun server, nessun account, nessuna connessione a Internet.",
+    "Compatibile tra dispositivi: un testo cifrato sul telefono si decifra sul computer (e nella web app EasyCrypt) e viceversa, con la stessa password."
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android",
+    "windows",
+    "macos"
+   ],
+   "language": "Python",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": null,
+   "createdAt": "2026-10-01T18:50:01Z",
+   "updatedAt": "2026-12-21T09:39:02Z",
+   "repoUrl": "https://github.com/carellice/easy-crypt",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/easy-crypt"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.0.13",
+     "url": "https://github.com/carellice/easy-crypt/releases/tag/v1.0.13"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/easy-crypt/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/easy-crypt/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/easy-crypt/main/docs/icon.png?v=5519ffa7",
+   "screenshots": [],
+   "video": null,
+   "release": {
+    "tag": "v1.0.13",
+    "name": "D Crypt 1.0.13",
+    "date": "2026-12-21T09:39:10Z",
+    "url": "https://github.com/carellice/easy-crypt/releases/tag/v1.0.13",
+    "notes": "Nuova icona della famiglia D e variante monocromatica per le icone a tema Android.",
+    "assets": [
+     {
+      "name": "EasyCrypt-Android-1.0.13.apk",
+      "url": "https://github.com/carellice/easy-crypt/releases/download/v1.0.13/EasyCrypt-Android-1.0.13.apk",
+      "size": 1999446,
+      "downloads": 0
+     },
+     {
+      "name": "EasyCrypt-Mac-AppleSilicon-1.0.13.zip",
+      "url": "https://github.com/carellice/easy-crypt/releases/download/v1.0.13/EasyCrypt-Mac-AppleSilicon-1.0.13.zip",
+      "size": 15702762,
+      "downloads": 0
+     },
+     {
+      "name": "EasyCrypt-Mac-Intel-1.0.13.zip",
+      "url": "https://github.com/carellice/easy-crypt/releases/download/v1.0.13/EasyCrypt-Mac-Intel-1.0.13.zip",
+      "size": 13900984,
+      "downloads": 0
+     },
+     {
+      "name": "EasyCrypt-PC-1.0.13.exe",
+      "url": "https://github.com/carellice/easy-crypt/releases/download/v1.0.13/EasyCrypt-PC-1.0.13.exe",
+      "size": 16566347,
+      "downloads": 0
+     },
+     {
+      "name": "EasyCrypt-PC-1.0.13.zip",
+      "url": "https://github.com/carellice/easy-crypt/releases/download/v1.0.13/EasyCrypt-PC-1.0.13.zip",
+      "size": 51637,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": false,
+   "hidden": false,
+   "androidPackage": "com.easycrypt.keyboard",
+   "dueffe": false
+  },
+  {
+   "id": "declutty",
+   "name": "D Clutty",
+   "description": "Decluttering digitale: disinstalla più app insieme, elimina le foto simili, categorie automatiche e contatti doppioni da unire",
+   "about": "D Clutty aiuta a fare ordine sul telefono. Selezioni le app che non ti servono e le disinstalli in serie, ordinandole per nome, dimensione, data o ultimo utilizzo; le app vengono divise da sole per categoria e quelle che non vuoi vedere si nascondono. Nella galleria trova le foto doppie o quasi uguali, tiene quella venuta meglio e sposta le altre nel cestino. In rubrica trova i doppioni, li unisce in un tocco ed elimina più contatti insieme.\n\nScarica D Clutty-vX.Y.Z.apk dall'ultima release e aprilo sul telefono. Gli aggiornamenti si installano da Impostazioni → Aggiornamenti.",
+   "features": [
+    "🧹 Disinstalla più app insieme e vedi quanto spazio liberi",
+    "↕️ Ordina per nome, dimensione, installazione, aggiornamento o ultimo utilizzo",
+    "🗂️ Categorie automatiche, ordinabili, con app spostabili a mano",
+    "🙈 Nascondi da D Clutty le app che non vuoi vedere",
+    "🖼️ Trova le foto simili e le copie identiche, tiene la migliore ed elimina le altre",
+    "👥 Elimina più contatti insieme e unisci i doppioni",
+    "🔄 Aggiornamenti direttamente dall'app"
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android"
+   ],
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "declutter",
+    "jetpack-compose",
+    "kotlin"
+   ],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-11-13T23:21:05Z",
+   "updatedAt": "2026-12-17T09:47:55Z",
+   "repoUrl": "https://github.com/carellice/declutty",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/declutty"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.9.0",
+     "url": "https://github.com/carellice/declutty/releases/tag/v1.9.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/declutty/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/declutty/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/dueffe-home/main/web/assets/d-clutty.png",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/home.jpg",
+    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/app.jpg",
+    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/categorie.jpg",
+    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/doppioni.jpg",
+    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/pulizia.jpg"
+   ],
+   "video": null,
+   "release": {
+    "tag": "v1.9.0",
+    "name": "D Clutty 1.9.0",
+    "date": "2026-12-17T09:48:01Z",
+    "url": "https://github.com/carellice/declutty/releases/tag/v1.9.0",
+    "notes": "## D Clutty 1.9.0\n\n### Novita\n- D Clutty: Declutty entra nella famiglia D, nuovo nome e nuova icona\n\nScarica **Declutty-v1.9.0.apk** e installalo, oppure aggiorna da **Impostazioni > Aggiornamenti** dentro l'app.\n\nAndroid 8.0 o successivo.",
+    "assets": [
+     {
+      "name": "Declutty-v1.9.0.apk",
+      "url": "https://github.com/carellice/declutty/releases/download/v1.9.0/Declutty-v1.9.0.apk",
+      "size": 2569117,
+      "downloads": 5
+     }
+    ]
+   },
+   "featured": false,
+   "hidden": false,
+   "androidPackage": "app.declutty",
    "dueffe": false
   },
   {
@@ -585,320 +1231,6 @@
    "featured": true,
    "hidden": false,
    "androidPackage": "it.piccolegioie.app",
-   "dueffe": false
-  },
-  {
-   "id": "declutty",
-   "name": "D Clutty",
-   "description": "Decluttering digitale: disinstalla più app insieme, elimina le foto simili, categorie automatiche e contatti doppioni da unire",
-   "about": "D Clutty aiuta a fare ordine sul telefono. Selezioni le app che non ti servono e le disinstalli in serie, ordinandole per nome, dimensione, data o ultimo utilizzo; le app vengono divise da sole per categoria e quelle che non vuoi vedere si nascondono. Nella galleria trova le foto doppie o quasi uguali, tiene quella venuta meglio e sposta le altre nel cestino. In rubrica trova i doppioni, li unisce in un tocco ed elimina più contatti insieme.\n\nScarica D Clutty-vX.Y.Z.apk dall'ultima release e aprilo sul telefono. Gli aggiornamenti si installano da Impostazioni → Aggiornamenti.",
-   "features": [
-    "🧹 Disinstalla più app insieme e vedi quanto spazio liberi",
-    "↕️ Ordina per nome, dimensione, installazione, aggiornamento o ultimo utilizzo",
-    "🗂️ Categorie automatiche, ordinabili, con app spostabili a mano",
-    "🙈 Nascondi da D Clutty le app che non vuoi vedere",
-    "🖼️ Trova le foto simili e le copie identiche, tiene la migliore ed elimina le altre",
-    "👥 Elimina più contatti insieme e unisci i doppioni",
-    "🔄 Aggiornamenti direttamente dall'app"
-   ],
-   "category": "android",
-   "platforms": [
-    "android"
-   ],
-   "language": "Kotlin",
-   "topics": [
-    "android",
-    "declutter",
-    "jetpack-compose",
-    "kotlin"
-   ],
-   "stars": 0,
-   "forks": 0,
-   "license": "MIT",
-   "createdAt": "2026-11-13T23:21:05Z",
-   "updatedAt": "2026-12-17T09:47:55Z",
-   "repoUrl": "https://github.com/carellice/declutty",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/declutty"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.9.0",
-     "url": "https://github.com/carellice/declutty/releases/tag/v1.9.0"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/declutty/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/declutty/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/declutty/main/docs/icon.png?v=778e41bd",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/home.jpg",
-    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/app.jpg",
-    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/categorie.jpg",
-    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/doppioni.jpg",
-    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/pulizia.jpg"
-   ],
-   "video": null,
-   "release": {
-    "tag": "v1.9.0",
-    "name": "D Clutty 1.9.0",
-    "date": "2026-12-17T09:48:01Z",
-    "url": "https://github.com/carellice/declutty/releases/tag/v1.9.0",
-    "notes": "## D Clutty 1.9.0\n\n### Novita\n- D Clutty: Declutty entra nella famiglia D, nuovo nome e nuova icona\n\nScarica **Declutty-v1.9.0.apk** e installalo, oppure aggiorna da **Impostazioni > Aggiornamenti** dentro l'app.\n\nAndroid 8.0 o successivo.",
-    "assets": [
-     {
-      "name": "Declutty-v1.9.0.apk",
-      "url": "https://github.com/carellice/declutty/releases/download/v1.9.0/Declutty-v1.9.0.apk",
-      "size": 2569117,
-      "downloads": 2
-     }
-    ]
-   },
-   "featured": false,
-   "hidden": false,
-   "androidPackage": "app.declutty",
-   "dueffe": false
-  },
-  {
-   "id": "Vuppienne",
-   "name": "D Net",
-   "description": "Tailscale e Surfshark accesi insieme, in un'unica app per Android, Android TV e Windows",
-   "about": "D Net mette Tailscale e Surfshark nella stessa VPN: la tailnet passa da Tailscale, tutto il resto esce da Surfshark, e la rete di casa resta raggiungibile. Un pulsante accende e spegne tutto, una notifica mostra lo stato.\n\n1. Scarica D Net.apk (telefono e Android TV) o D Net-Windows.zip dall'ultima release. 2. Accedi a Tailscale dall'app, con il browser o con il codice QR. 3. Per Surfshark incolla la chiave privata e scegli il server, oppure importa il file .conf.",
-   "features": [
-    "🔀 Tailscale e Surfshark accesi insieme dentro un'unica VPN",
-    "🏠 La rete di casa resta raggiungibile: TV, Chromecast e server locali",
-    "🔑 Surfshark con la sola chiave privata e il server scelto dall'elenco, oppure con il file .conf",
-    "📺 Android TV: si usa col telecomando, chiave e configurazione arrivano dal telefono con un codice QR",
-    "🔔 Notifica di stato con il tasto Spegni",
-    "🪟 Windows: Tailscale e WireGuard comandati da un solo pulsante, icona nell'area di notifica"
-   ],
-   "category": "android",
-   "platforms": [
-    "android",
-    "windows"
-   ],
-   "language": "Go",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": null,
-   "createdAt": "2026-12-13T17:04:23Z",
-   "updatedAt": "2026-12-17T09:43:26Z",
-   "repoUrl": "https://github.com/carellice/Vuppienne",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/Vuppienne"
-    },
-    {
-     "type": "release",
-     "label": "Release v0.15.0",
-     "url": "https://github.com/carellice/Vuppienne/releases/tag/v0.15.0"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/Vuppienne/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/Vuppienne/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/Vuppienne/main/art/icon.png?v=77af7a72",
-   "screenshots": [],
-   "video": null,
-   "release": {
-    "tag": "v0.15.0",
-    "name": "D Net 0.15.0",
-    "date": "2026-12-17T09:43:34Z",
-    "url": "https://github.com/carellice/Vuppienne/releases/tag/v0.15.0",
-    "notes": "- **D Net**: Vuppienne entra nella famiglia D, con un nuovo nome e una nuova icona su Android, Android TV e Windows. Impostazioni e configurazioni restano come prima.\n\n**Android / Android TV:** aggiornamento dall'app (**Aggiorna alla versione …**) oppure **Vuppienne.apk**.\n**Windows:** aggiornamento dall'app (**Aggiorna**) oppure **Vuppienne-Windows.zip**.",
-    "assets": [
-     {
-      "name": "Vuppienne-Windows.zip",
-      "url": "https://github.com/carellice/Vuppienne/releases/download/v0.15.0/Vuppienne-Windows.zip",
-      "size": 64039984,
-      "downloads": 0
-     },
-     {
-      "name": "Vuppienne.apk",
-      "url": "https://github.com/carellice/Vuppienne/releases/download/v0.15.0/Vuppienne.apk",
-      "size": 39534709,
-      "downloads": 0
-     }
-    ]
-   },
-   "featured": false,
-   "hidden": false,
-   "androidPackage": "dev.vuppienne",
-   "dueffe": false
-  },
-  {
-   "id": "d-music",
-   "name": "D Music",
-   "description": "Lettore di musica e audiolibri per Android, in due sezioni separate e pieno di animazioni",
-   "about": "D Music suona la musica e gli audiolibri che hai sul telefono, tenendoli in due mondi separati: da una parte album e brani, dall'altra i libri, che ricordano capitolo e punto in cui eri rimasto. Vinile che gira, barra a onda, colori che cambiano con la sezione.\n\nScarica DMusic-x.y.z.apk dall'ultima release e aprilo sul telefono (Android 8.0+). Gli aggiornamenti si installano direttamente dall'app.",
-   "features": [
-    "🎵 Musica e audiolibri in due sezioni separate",
-    "📖 Gli audiolibri ricordano capitolo e punto di ascolto",
-    "⏩ Salti di 30 secondi, velocità fino a 2× e timer di spegnimento",
-    "💿 Vinile che gira, barra a onda e animazioni ovunque",
-    "🎧 Riproduzione in background con notifica e comandi delle cuffie",
-    "🔄 Aggiornamenti direttamente dall'app"
-   ],
-   "category": "android",
-   "platforms": [
-    "android"
-   ],
-   "language": "TypeScript",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": "MIT",
-   "createdAt": "2026-12-16T14:55:24Z",
-   "updatedAt": "2026-12-16T18:01:17Z",
-   "repoUrl": "https://github.com/carellice/d-music",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/d-music"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.2.0",
-     "url": "https://github.com/carellice/d-music/releases/tag/v1.2.0"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/d-music/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/d-music/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/d-music/main/docs/icon.png?v=119e1f77",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/musica.png",
-    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/lettore.png",
-    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/audiolibri.png",
-    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/libro.png"
-   ],
-   "video": null,
-   "release": {
-    "tag": "v1.2.0",
-    "name": "D Music 1.2.0",
-    "date": "2026-12-16T18:01:11Z",
-    "url": "https://github.com/carellice/d-music/releases/tag/v1.2.0",
-    "notes": "## D Music 1.2.0\n\n### Novità\n- **Stop** nel lettore, in alto a destra: ferma musica o audiolibro e chiude il lettore (il punto del libro resta salvato)\n- Audiolibri e album: i capitoli seguono i numeri nel nome, **Part 2** prima di **Part 10**\n\nScarica **DMusic-1.2.0.apk** e installalo (Android 8.0 o successivo), oppure aggiorna dall'icona in alto a destra nell'app.",
-    "assets": [
-     {
-      "name": "DMusic-1.2.0.apk",
-      "url": "https://github.com/carellice/d-music/releases/download/v1.2.0/DMusic-1.2.0.apk",
-      "size": 2232044,
-      "downloads": 3
-     }
-    ]
-   },
-   "featured": false,
-   "hidden": false,
-   "androidPackage": "app.dmusic",
-   "dueffe": false
-  },
-  {
-   "id": "kanso",
-   "name": "Kanso Launcher",
-   "description": "Launcher minimalista per il benessere digitale: tre schermate, ricerca universale e un respiro prima delle app che distraggono",
-   "about": "Kanso è un launcher Android che toglie il superfluo. Al centro la Home con pochi riquadri essenziali e una barra di ricerca per app, contatti, indirizzi e web; a destra la Libreria con tutte le altre app divise per categoria; a sinistra la Consapevolezza con agenda, tempo schermo, sblocchi e riassunto AI delle notifiche. Prima di aprire un'app non essenziale Kanso chiede se vuoi davvero aprirla.\n\nScarica Kanso-vX.Y.Z.apk dall'ultima release, installalo e sceglilo come app Home.",
-   "features": [
-    "🏠 Home senza distrazioni: riquadri tutti uguali e orologio facoltativo",
-    "🔎 Ricerca universale: app, contatti, indirizzi su Maps e web",
-    "🌬️ Attrito consapevole: un respiro prima delle app che distraggono",
-    "🗂️ Libreria con le app divise da sole per categoria",
-    "📅 Agenda, tempo schermo e sblocchi di oggi",
-    "✨ Riassunto delle notifiche con Cloudflare Workers AI",
-    "🔒 Impostazioni bloccabili con PIN o gesto"
-   ],
-   "category": "android",
-   "platforms": [
-    "android",
-    "web"
-   ],
-   "language": "Kotlin",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": "MIT",
-   "createdAt": "2026-11-15T15:01:57Z",
-   "updatedAt": "2026-12-16T17:57:19Z",
-   "repoUrl": "https://github.com/carellice/kanso",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/kanso"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.58.1",
-     "url": "https://github.com/carellice/kanso/releases/tag/v1.58.1"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/kanso/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/kanso/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/kanso/main/docs/icon.png?v=8fad40ff",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/orologio.jpg",
-    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/agenda.jpg",
-    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/ricerca.jpg"
-   ],
-   "video": null,
-   "release": {
-    "tag": "v1.58.1",
-    "name": "Kanso 1.58.1",
-    "date": "2026-12-16T17:55:18Z",
-    "url": "https://github.com/carellice/kanso/releases/tag/v1.58.1",
-    "notes": "## Kanso 1.58.1\n\n### Novita\n- Pulsanti rapidi: via Chiarella, Gemini, Claude e l'assistente hommaterial\n- Server 1.8.0\n\nScarica **Kanso-v1.58.1.apk** e installalo.\n\nAndroid 9 o successivo.",
-    "assets": [
-     {
-      "name": "Kanso-v1.58.1.apk",
-      "url": "https://github.com/carellice/kanso/releases/download/v1.58.1/Kanso-v1.58.1.apk",
-      "size": 5094394,
-      "downloads": 2
-     }
-    ]
-   },
-   "featured": false,
-   "hidden": false,
-   "androidPackage": "app.kanso",
    "dueffe": false
   },
   {
@@ -1528,89 +1860,6 @@
    "dueffe": false
   },
   {
-   "id": "arcade-classici",
-   "name": "D Arcade",
-   "description": "Snake, Campo Minato, Breakout e Invasori rivisitati in chiave neon/3D per Android (Kotlin + Jetpack Compose)",
-   "about": "Nove giochi classici rivisitati in chiave neon/synthwave e 3D, per Android.\n\n▶ Guarda il video di presentazione (53 s, musica originale)",
-   "features": [
-    "Snake – movimento fluido, bordi attraversabili, stella bonus",
-    "Campo Minato – tre difficoltà, prima mossa sicura, apertura rapida sui numeri",
-    "Breakout – sei livelli, mattoni resistenti e d'acciaio, potenziamenti e combo",
-    "Invasori – in stile Space Invaders: alieni voxel, scudi distruttibili, UFO e potenziamenti",
-    "Blocchi – in stile Tetris: rotazione con un tocco, caduta istantanea, ombra di atterraggio e livelli sempre più veloci",
-    "PONG – duello a 11 punti, 1vCPU con tre difficoltà o 1v1 locale con controlli touch simultanei; supporta anche W/S e frecce sulla tastiera"
-   ],
-   "category": "giochi",
-   "platforms": [
-    "android"
-   ],
-   "language": "Kotlin",
-   "topics": [
-    "android",
-    "arcade",
-    "breakout",
-    "game",
-    "jetpack-compose",
-    "kotlin",
-    "minesweeper",
-    "snake",
-    "space-invaders"
-   ],
-   "stars": 0,
-   "forks": 0,
-   "license": "MIT",
-   "createdAt": "2026-10-16T10:13:54Z",
-   "updatedAt": "2026-12-17T09:46:14Z",
-   "repoUrl": "https://github.com/carellice/arcade-classici",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/arcade-classici"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.14.0",
-     "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.14.0"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/arcade-classici/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/arcade-classici/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/arcade-classici/main/docs/icon.png?v=a5810573",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/arcade-classici/main/docs/trailer-poster.jpg"
-   ],
-   "video": "https://raw.githubusercontent.com/carellice/arcade-classici/main/docs/trailer.mp4",
-   "release": {
-    "tag": "v1.14.0",
-    "name": "D Arcade 1.14.0",
-    "date": "2026-12-17T09:46:11Z",
-    "url": "https://github.com/carellice/arcade-classici/releases/tag/v1.14.0",
-    "notes": "- D Arcade: Arcadio entra nella famiglia D, nuovo nome e nuova icona\n\n---\nScarica **Arcadio.apk** qui sotto e installalo, oppure aggiorna direttamente dall'app: **Impostazioni → Aggiornamenti**.",
-    "assets": [
-     {
-      "name": "Arcadio.apk",
-      "url": "https://github.com/carellice/arcade-classici/releases/download/v1.14.0/Arcadio.apk",
-      "size": 2029956,
-      "downloads": 3
-     }
-    ]
-   },
-   "featured": true,
-   "hidden": false,
-   "androidPackage": "com.giochiclassici.arcade",
-   "dueffe": false
-  },
-  {
    "id": "Topperia",
    "name": "Topperia",
    "description": "Topperia: il trivia Android delle Top 10. Classifiche reali, sfide locali e nuove curiosità.",
@@ -2065,178 +2314,6 @@
    "dueffe": false
   },
   {
-   "id": "IPTVISION",
-   "name": "D Vision",
-   "description": "Lettore IPTV per Windows: TV in diretta, film e serie da Xtream Codes, modalità TV per controller e telecomando, aggiornamenti automatici.",
-   "about": "Lettore IPTV per Windows, Android e Android TV: leggero e veloce, pensato per guardare la TV dal PC, dal telefono o dal divano.\n\nTV in diretta, film e serie da un account Xtream Codes, con guida TV, ricerca vocale e una modalità TV da usare con controller o telecomando.",
-   "features": [
-    "Fluido: motore video libVLC con decodifica hardware. Mentre guarda, il programma usa circa l'1–2% della CPU.",
-    "Affidabile: se un flusso si blocca o si interrompe, D Vision lo riapre in automatico, aspettando un po' di più a ogni tentativo.",
-    "Semplice: inserisci server, utente e password, oppure incolla il link M3U, e la lista è pronta."
-   ],
-   "category": "desktop",
-   "platforms": [
-    "windows"
-   ],
-   "language": "Kotlin",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": "MIT",
-   "createdAt": "2026-10-28T15:30:03Z",
-   "updatedAt": "2026-12-17T09:49:03Z",
-   "repoUrl": "https://github.com/carellice/IPTVISION",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/IPTVISION"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.54.0",
-     "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.54.0"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/IPTVISION/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/IPTVISION/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/IPTVISION/main/src/IPTVISION/Assets/logo.png?v=a99b7283",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/IPTVISION/main/docs/screenshots/principale.png",
-    "https://raw.githubusercontent.com/carellice/IPTVISION/main/docs/screenshots/ricerca.png",
-    "https://raw.githubusercontent.com/carellice/IPTVISION/main/docs/screenshots/modalita-tv.png"
-   ],
-   "video": null,
-   "release": {
-    "tag": "v1.54.0",
-    "name": "D Vision 1.54.0",
-    "date": "2026-12-17T09:48:48Z",
-    "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.54.0",
-    "notes": "- **D Vision**: IPTVISION entra nella famiglia D, con un nuovo nome e una nuova icona su Windows, Android, Android TV e nel browser. Account, preferiti e impostazioni restano come prima.\n\n---\n**Windows:** scarica `IPTVISION-Setup-1.54.0.exe` e avvialo (non servono permessi di amministratore).\n**Android e Android TV:** scarica `IPTVISION-1.54.0.apk` sul dispositivo e aprilo (consenti l'installazione da origini sconosciute).\nChi ha già D Vision riceve l'aggiornamento direttamente dall'app (Impostazioni → Aggiornamenti).",
-    "assets": [
-     {
-      "name": "IPTVISION-1.54.0.apk",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.54.0/IPTVISION-1.54.0.apk",
-      "size": 9979694,
-      "downloads": 0
-     },
-     {
-      "name": "IPTVISION-Setup-1.54.0.exe",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.54.0/IPTVISION-Setup-1.54.0.exe",
-      "size": 72402416,
-      "downloads": 0
-     }
-    ]
-   },
-   "featured": true,
-   "hidden": false,
-   "androidPackage": "com.carellice.iptvision",
-   "dueffe": false
-  },
-  {
-   "id": "easy-crypt",
-   "name": "D Crypt",
-   "description": "Scrivi messaggi che può leggere solo chi conosce la tua password.",
-   "about": "Su Android, Mac e PC è un’app per cifrare e decifrare testi: stessa cifratura, stessi testi.\n\nD Crypt trasforma un testo normale in un testo cifrato da incollare in qualsiasi chat, email o nota, e fa il percorso inverso per chi conosce la password.",
-   "features": [
-    "Funziona ovunque: il testo cifrato è testo semplice, quindi passa per WhatsApp, Telegram, email, note.",
-    "Tutto in locale: nessun server, nessun account, nessuna connessione a Internet.",
-    "Compatibile tra dispositivi: un testo cifrato sul telefono si decifra sul computer (e nella web app EasyCrypt) e viceversa, con la stessa password."
-   ],
-   "category": "desktop",
-   "platforms": [
-    "android",
-    "windows",
-    "macos"
-   ],
-   "language": "Python",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": null,
-   "createdAt": "2026-10-01T18:50:01Z",
-   "updatedAt": "2026-12-17T09:49:20Z",
-   "repoUrl": "https://github.com/carellice/easy-crypt",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/easy-crypt"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.0.12",
-     "url": "https://github.com/carellice/easy-crypt/releases/tag/v1.0.12"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/easy-crypt/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/easy-crypt/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/easy-crypt/main/EasyCrypt-Mac-PC/icon.png?v=02ebc3fb",
-   "screenshots": [],
-   "video": null,
-   "release": {
-    "tag": "v1.0.12",
-    "name": "D Crypt 1.0.12",
-    "date": "2026-12-17T09:49:20Z",
-    "url": "https://github.com/carellice/easy-crypt/releases/tag/v1.0.12",
-    "notes": "## D Crypt 1.0.12\n\nEasyCrypt entra nella famiglia D: nuovo nome e nuova icona su Android, Mac e PC. Password salvate e impostazioni restano come prima.\n\n| File | Per | Come si installa |\n|---|---|---|\n| `EasyCrypt-Android-1.0.12.apk` | Android 8.0+ | Apri l'APK sul telefono e imposta la password nelle Impostazioni dell'app |\n| `EasyCrypt-Mac-AppleSilicon-1.0.12.zip` / `EasyCrypt-Mac-Intel-1.0.12.zip` | Mac | Compaiono qui qualche minuto dopo la pubblicazione. Estrai e apri EasyCrypt.app. Al primo avvio macOS blocca le app non firmate: clic destro → «Apri», oppure Impostazioni › Privacy e sicurezza › «Apri comunque» |\n| `EasyCrypt-PC-1.0.12.zip` | Windows, con Python | Serve [Python 3](https://www.python.org/downloads/). Estrai e fai doppio clic su «Avvia EasyCrypt.bat» |\n| `EasyCrypt-PC-1.0.12.exe` | Windows, senza Python | Compare qui qualche minuto dopo la pubblicazione. Doppio clic; se SmartScreen avvisa: «Ulteriori informazioni» → «Esegui comunque» |\n\nSu tutti i dispositivi va usata la stessa password.\n",
-    "assets": [
-     {
-      "name": "EasyCrypt-Android-1.0.12.apk",
-      "url": "https://github.com/carellice/easy-crypt/releases/download/v1.0.12/EasyCrypt-Android-1.0.12.apk",
-      "size": 2043746,
-      "downloads": 0
-     },
-     {
-      "name": "EasyCrypt-Mac-AppleSilicon-1.0.12.zip",
-      "url": "https://github.com/carellice/easy-crypt/releases/download/v1.0.12/EasyCrypt-Mac-AppleSilicon-1.0.12.zip",
-      "size": 16947172,
-      "downloads": 0
-     },
-     {
-      "name": "EasyCrypt-Mac-Intel-1.0.12.zip",
-      "url": "https://github.com/carellice/easy-crypt/releases/download/v1.0.12/EasyCrypt-Mac-Intel-1.0.12.zip",
-      "size": 15144419,
-      "downloads": 0
-     },
-     {
-      "name": "EasyCrypt-PC-1.0.12.exe",
-      "url": "https://github.com/carellice/easy-crypt/releases/download/v1.0.12/EasyCrypt-PC-1.0.12.exe",
-      "size": 16719574,
-      "downloads": 0
-     },
-     {
-      "name": "EasyCrypt-PC-1.0.12.zip",
-      "url": "https://github.com/carellice/easy-crypt/releases/download/v1.0.12/EasyCrypt-PC-1.0.12.zip",
-      "size": 147993,
-      "downloads": 0
-     }
-    ]
-   },
-   "featured": false,
-   "hidden": false,
-   "androidPackage": "com.easycrypt.keyboard",
-   "dueffe": false
-  },
-  {
    "id": "claude-monitor",
    "name": "Claude Monitor",
    "description": "Limiti di utilizzo Claude (5 ore e settimanali) su Windows e Android, con widget",
@@ -2508,7 +2585,7 @@
       "name": "MonitorSwitch-portable-win-x64.zip",
       "url": "https://github.com/carellice/MonitorSwitch/releases/download/v3.0.1/MonitorSwitch-portable-win-x64.zip",
       "size": 154470,
-      "downloads": 14
+      "downloads": 15
      },
      {
       "name": "MonitorSwitch.exe",
@@ -2678,7 +2755,7 @@
       "name": "Slideshower-android.apk",
       "url": "https://github.com/carellice/slideshower/releases/download/v1.1.0/Slideshower-android.apk",
       "size": 4243629,
-      "downloads": 1
+      "downloads": 2
      },
      {
       "name": "Slideshower-mac-arm64.dmg",

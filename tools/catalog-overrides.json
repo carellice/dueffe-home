@@ -15,6 +15,11 @@
   ],
   "categories": [
     {
+      "id": "ecosistema-d",
+      "title": "Ecosistema D",
+      "subtitle": "Tutte le app della famiglia D"
+    },
+    {
       "id": "android",
       "title": "App Android",
       "subtitle": "Native, in Kotlin e Jetpack Compose"
@@ -49,13 +54,15 @@
       ]
     },
     "easy-crypt": {
-      "category": "desktop",
+      "category": "ecosistema-d",
       "platforms": [
         "android",
         "windows",
         "macos"
       ],
-      "name": "D Crypt"
+      "name": "D Crypt",
+      "icon": "docs/icon.png",
+      "androidPackage": "com.easycrypt.keyboard"
     },
     "slideshower": {
       "category": "desktop",
@@ -74,13 +81,16 @@
       "description": "Mirroring e controllo dello schermo Android via Wi-Fi. App nativa per Windows realizzata con WinUI 3 e .NET."
     },
     "hommaterial": {
-      "category": "android",
+      "category": "ecosistema-d",
       "featured": true,
       "platforms": [
         "android",
         "web",
         "windows"
-      ]
+      ],
+      "name": "D Home",
+      "icon": "docs/icon.png",
+      "androidPackage": "app.hommaterial"
     },
     "Topperia": {
       "category": "giochi",
@@ -94,9 +104,11 @@
       "category": "giochi"
     },
     "arcade-classici": {
-      "category": "giochi",
+      "category": "ecosistema-d",
       "featured": true,
-      "name": "D Arcade"
+      "name": "D Arcade",
+      "icon": "docs/icon.png",
+      "androidPackage": "com.giochiclassici.arcade"
     },
     "spariaps-game": {
       "category": "giochi",
@@ -114,7 +126,10 @@
     },
     "chiarella": {
       "featured": true,
-      "name": "D Chiara"
+      "name": "D Chiara",
+      "category": "ecosistema-d",
+      "icon": "docs/icon.png",
+      "androidPackage": "it.chiarella.app"
     },
     "Mappinando": {
       "featured": true
@@ -129,12 +144,15 @@
       "featured": true
     },
     "IPTVISION": {
-      "category": "desktop",
+      "category": "ecosistema-d",
       "featured": true,
       "platforms": [
+        "android",
         "windows"
       ],
-      "name": "D Vision"
+      "name": "D Vision",
+      "icon": "docs/icon.png",
+      "androidPackage": "com.carellice.iptvision"
     },
     "piccole-gioie": {
       "featured": true
@@ -332,7 +350,7 @@
     },
     "declutty": {
       "name": "D Clutty",
-      "category": "android",
+      "category": "ecosistema-d",
       "androidPackage": "app.declutty",
       "description": "Decluttering digitale: disinstalla più app insieme, elimina le foto simili, categorie automatiche e contatti doppioni da unire",
       "about": "D Clutty aiuta a fare ordine sul telefono. Selezioni le app che non ti servono e le disinstalli in serie, ordinandole per nome, dimensione, data o ultimo utilizzo; le app vengono divise da sole per categoria e quelle che non vuoi vedere si nascondono. Nella galleria trova le foto doppie o quasi uguali, tiene quella venuta meglio e sposta le altre nel cestino. In rubrica trova i doppioni, li unisce in un tocco ed elimina più contatti insieme.\n\nScarica D Clutty-vX.Y.Z.apk dall'ultima release e aprilo sul telefono. Gli aggiornamenti si installano da Impostazioni → Aggiornamenti.",
@@ -344,14 +362,15 @@
         "🖼️ Trova le foto simili e le copie identiche, tiene la migliore ed elimina le altre",
         "👥 Elimina più contatti insieme e unisci i doppioni",
         "🔄 Aggiornamenti direttamente dall'app"
-      ]
+      ],
+      "icon": "https://raw.githubusercontent.com/carellice/dueffe-home/main/web/assets/d-clutty.png"
     },
     "kanso": {
-      "name": "Kanso Launcher",
-      "category": "android",
+      "name": "D Launcher",
+      "category": "ecosistema-d",
       "androidPackage": "app.kanso",
       "description": "Launcher minimalista per il benessere digitale: tre schermate, ricerca universale e un respiro prima delle app che distraggono",
-      "about": "Kanso è un launcher Android che toglie il superfluo. Al centro la Home con pochi riquadri essenziali e una barra di ricerca per app, contatti, indirizzi e web; a destra la Libreria con tutte le altre app divise per categoria; a sinistra la Consapevolezza con agenda, tempo schermo, sblocchi e riassunto AI delle notifiche. Prima di aprire un'app non essenziale Kanso chiede se vuoi davvero aprirla.\n\nScarica Kanso-vX.Y.Z.apk dall'ultima release, installalo e sceglilo come app Home.",
+      "about": "D Launcher organizza la schermata Home in tre pagine. Al centro trovi le app essenziali e la ricerca, a destra la libreria per categorie e a sinistra agenda, tempo schermo e notifiche. Dopo aver installato l’APK seleziona D Launcher come app Home.",
       "features": [
         "🏠 Home senza distrazioni: riquadri tutti uguali e orologio facoltativo",
         "🔎 Ricerca universale: app, contatti, indirizzi su Maps e web",
@@ -360,7 +379,8 @@
         "📅 Agenda, tempo schermo e sblocchi di oggi",
         "✨ Riassunto delle notifiche con Cloudflare Workers AI",
         "🔒 Impostazioni bloccabili con PIN o gesto"
-      ]
+      ],
+      "icon": "docs/icon.png"
     },
     "extract-audio-from-video": {
       "category": "web",
@@ -378,7 +398,7 @@
     },
     "Vuppienne": {
       "name": "D Net",
-      "category": "android",
+      "category": "ecosistema-d",
       "platforms": [
         "android",
         "windows"
@@ -392,7 +412,9 @@
         "📺 Android TV: si usa col telecomando, chiave e configurazione arrivano dal telefono con un codice QR",
         "🔔 Notifica di stato con il tasto Spegni",
         "🪟 Windows: Tailscale e WireGuard comandati da un solo pulsante, icona nell'area di notifica"
-      ]
+      ],
+      "icon": "docs/icon.png",
+      "androidPackage": "dev.vuppienne"
     },
     "ricerca-casa": {
       "name": "Ricerca casa",
@@ -424,7 +446,7 @@
     },
     "d-music": {
       "name": "D Music",
-      "category": "android",
+      "category": "ecosistema-d",
       "platforms": [
         "android"
       ],
@@ -438,11 +460,12 @@
         "💿 Vinile che gira, barra a onda e animazioni ovunque",
         "🎧 Riproduzione in background con notifica e comandi delle cuffie",
         "🔄 Aggiornamenti direttamente dall'app"
-      ]
+      ],
+      "icon": "docs/icon.png"
     },
     "d-note": {
       "name": "D Note",
-      "category": "android",
+      "category": "ecosistema-d",
       "featured": true,
       "platforms": [
         "android"
@@ -458,11 +481,12 @@
         "📱 Ottimizzata per telefono e tablet",
         "✨ Animazioni ovunque, blocchi da trascinare",
         "🔄 Aggiornamenti direttamente dall'app"
-      ]
+      ],
+      "icon": "docs/icon.png"
     },
     "d-gallery": {
       "name": "D Gallery",
-      "category": "android",
+      "category": "ecosistema-d",
       "featured": true,
       "platforms": [
         "android"
@@ -478,7 +502,25 @@
         "☑️ Selezione multipla: condividi, preferiti, elimina",
         "📱 Ottimizzata per telefono e tablet",
         "🔄 Aggiornamenti direttamente dall'app"
-      ]
+      ],
+      "icon": "docs/icon.png"
+    },
+    "d-news": {
+      "featured": true,
+      "platforms": [
+        "android"
+      ],
+      "description": "Il tuo quotidiano personale con foto, articoli e archivio sul dispositivo",
+      "about": "Scegli le fonti RSS o Atom, sfoglia le pagine e tocca un titolo per leggere il testo disponibile nella stessa app. Ogni giorno D News prepara una nuova edizione.",
+      "features": [
+        "Prima pagina illustrata e lettura a colonne",
+        "Articoli in app con le foto delle fonti",
+        "Archivio delle edizioni e doppia pagina su tablet"
+      ],
+      "name": "D News",
+      "category": "ecosistema-d",
+      "icon": "docs/icon.png",
+      "androidPackage": "it.dnews.reader"
     }
   }
 }

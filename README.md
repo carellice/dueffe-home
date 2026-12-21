@@ -24,6 +24,12 @@ Un piccolo store personale, nativo per Android e identico sul web, che raccoglie
   <img src="docs/screenshots/gist.jpg" width="19%" alt="Gist">
 </p>
 
+## Ecosistema D
+
+Nella Home trovi tutte le app della famiglia D in una sola sezione. Seleziona [Vedi tutti](https://carellice.github.io/dueffe-home/#/esplora?cat=ecosistema-d) per filtrare il catalogo. D Launcher mantiene il pacchetto Android `app.kanso` per gli aggiornamenti delle installazioni esistenti.
+
+![Le dodici icone dell’ecosistema D](docs/ecosistema-d.png)
+
 ## Cosa trovi
 
 - **Home**: i progetti in evidenza in un carosello 3D, le categorie, le ultime release e una riga per ogni tipo di progetto.

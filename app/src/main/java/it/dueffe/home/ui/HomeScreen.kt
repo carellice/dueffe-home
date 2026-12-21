@@ -510,6 +510,7 @@ fun FfRefreshIndicator(state: PullToRefreshState, refreshing: Boolean, modifier:
 }
 
 fun categoryLabel(id: String): String = when (id) {
+    "ecosistema-d" -> "Ecosistema D"
     "android" -> "App Android"
     "giochi" -> "Gioco"
     "desktop" -> "Windows e Mac"

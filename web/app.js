@@ -69,8 +69,8 @@ darkQuery.addEventListener('change', applyTheme);
 applyTheme();
 
 const PLATFORM = { android: ['Android', 'android'], windows: ['Windows', 'windows'], macos: ['macOS', 'macos'], web: ['Web', 'web'] };
-const CAT_ICON = { android: 'phone', giochi: 'game', desktop: 'windows', web: 'web', sviluppo: 'terminal' };
-const CAT_LABEL = { android: 'App Android', giochi: 'Gioco', desktop: 'Windows e Mac', web: 'Web app', sviluppo: 'AI e sviluppo' };
+const CAT_ICON = { "ecosistema-d": "widgets", android: 'phone', giochi: 'game', desktop: 'windows', web: 'web', sviluppo: 'terminal' };
+const CAT_LABEL = { "ecosistema-d": "Ecosistema D", android: 'App Android', giochi: 'Gioco', desktop: 'Windows e Mac', web: 'Web app', sviluppo: 'AI e sviluppo' };
 const platformRow = (ps, size = 14) => `<span class="plat" style="--ps:${size}px">${ps.map((p) => `<span title="${PLATFORM[p]?.[0] ?? p}">${svg(PLATFORM[p]?.[1] ?? 'widgets')}</span>`).join('')}</span>`;
 
 const state = {
