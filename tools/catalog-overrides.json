@@ -46,6 +46,15 @@
     }
   ],
   "projects": {
+    "jonica": {
+      "showReleases": false,
+      "name": "Jonica",
+      "platforms": [
+        "web"
+      ],
+      "category": "web",
+      "about": "Scopri i prodotti di stagione, trova botteghe e produttori di Roma e del Lazio e segui la filiera della spesa direttamente dal browser."
+    },
     "claude-monitor": {
       "category": "desktop",
       "platforms": [

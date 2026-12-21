@@ -1496,20 +1496,19 @@
   {
    "id": "jonica",
    "name": "Jonica",
-   "description": "Jonica: app Android etica per scoprire la stagionalità dei prodotti e le botteghe di quartiere",
-   "about": "Mangia di stagione. Compra vicino. Scarica l'ultima versione · Apri la versione web\n\nJonica è un'app Android etica che aiuta a fare una spesa più consapevole: scoprire cosa è davvero di stagione, capire dove vanno i soldi della spesa e trovare le botteghe di quartiere (fruttivendoli, macellerie, forni, pescherie, mercati rionali) vicino a te.",
+   "description": "Guida alla spesa di stagione e alle botteghe di quartiere di Roma e del Lazio.",
+   "about": "Scopri i prodotti di stagione, trova botteghe e produttori di Roma e del Lazio e segui la filiera della spesa direttamente dal browser.",
    "features": [
-    "Oggi: la data, la stagione, cosa succede nei campi questo mese (olio nuovo al frantoio, vendemmia, castagne, fermo pesca…), frutta e verdura al meglio adesso, novità e prodotti agli sgoccioli, curiosità e la bottega più vicina.",
-    "Stagioni: calendario mese per mese di frutta, verdura, pesce del Tirreno e dispensa (olio, ricotta, miele, legumi…), con consigli d'acquisto per ogni prodotto.",
-    "Filiera: dove va 1 € della spesa, perché la stagionalità conta, come leggere le etichette e una lista di piccoli impegni da spuntare.",
-    "Introduzione animata al primo avvio, rivedibile da Filiera, e"
+    "Oggi raccoglie i prodotti del mese, le novità e gli eventi nei campi.",
+    "Stagioni mostra quando acquistare frutta, verdura, pesce e prodotti di dispensa.",
+    "Botteghe permette di esplorare la mappa, cercare produttori e ordinare i risultati per distanza.",
+    "Filiera spiega come leggere le etichette e permette di salvare piccoli impegni nel browser."
    ],
-   "category": "android",
+   "category": "web",
    "platforms": [
-    "android",
     "web"
    ],
-   "language": "Kotlin",
+   "language": "JavaScript",
    "topics": [],
    "stars": 0,
    "forks": 0,
@@ -1530,52 +1529,18 @@
      "url": "https://github.com/carellice/jonica"
     },
     {
-     "type": "release",
-     "label": "Release v1.9.1",
-     "url": "https://github.com/carellice/jonica/releases/tag/v1.9.1"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/jonica/releases"
-    },
-    {
      "type": "issues",
      "label": "Segnala un problema",
      "url": "https://github.com/carellice/jonica/issues"
     }
    ],
    "icon": "https://raw.githubusercontent.com/carellice/jonica/main/docs/logo.png?v=09c55ed5",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/jonica/main/docs/screenshots/onb1.jpg",
-    "https://raw.githubusercontent.com/carellice/jonica/main/docs/screenshots/today.jpg",
-    "https://raw.githubusercontent.com/carellice/jonica/main/docs/screenshots/seasons.jpg",
-    "https://raw.githubusercontent.com/carellice/jonica/main/docs/screenshots/shops.jpg",
-    "https://raw.githubusercontent.com/carellice/jonica/main/docs/screenshots/onb2.jpg",
-    "https://raw.githubusercontent.com/carellice/jonica/main/docs/screenshots/onb3.jpg",
-    "https://raw.githubusercontent.com/carellice/jonica/main/docs/screenshots/aware.jpg",
-    "https://raw.githubusercontent.com/carellice/jonica/main/docs/screenshots/shops_full.jpg",
-    "https://raw.githubusercontent.com/carellice/jonica/main/docs/screenshots/today_dark.jpg"
-   ],
+   "screenshots": [],
    "video": null,
-   "release": {
-    "tag": "v1.9.1",
-    "name": "v1.9.1",
-    "date": "2026-11-10T14:38:15Z",
-    "url": "https://github.com/carellice/jonica/releases/tag/v1.9.1",
-    "notes": "Jonica si presenta.\n\n- Versione web: nuovo bottone \"?\" nella barra che spiega cos'è Jonica, perché esiste, cosa trovi in ogni sezione e come usarla\n- L'app resta com'era\n\nPuoi aggiornare direttamente dall'app.",
-    "assets": [
-     {
-      "name": "Jonica-1.9.1.apk",
-      "url": "https://github.com/carellice/jonica/releases/download/v1.9.1/Jonica-1.9.1.apk",
-      "size": 12647916,
-      "downloads": 3
-     }
-    ]
-   },
+   "release": null,
    "featured": false,
    "hidden": false,
-   "androidPackage": "it.jonica.app",
+   "androidPackage": null,
    "dueffe": false
   },
   {

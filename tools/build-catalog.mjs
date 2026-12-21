@@ -223,7 +223,7 @@ async function buildProject(repo) {
   const web = homepage && !/\/releases/.test(homepage) ? homepage : pagesUrl;
   if (web) links.unshift({ type: 'web', label: 'Apri online', url: web });
   if (release) links.push({ type: 'release', label: `Release ${release.tag_name}`, url: release.html_url });
-  links.push({ type: 'releases', label: 'Tutte le release', url: `${repo.html_url}/releases` });
+  if (ov.showReleases !== false) links.push({ type: 'releases', label: 'Tutte le release', url: `${repo.html_url}/releases` });
   if (repo.has_issues) links.push({ type: 'issues', label: 'Segnala un problema', url: `${repo.html_url}/issues` });
   for (const l of ov.links || []) links.push(l);
 
