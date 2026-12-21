@@ -65,12 +65,18 @@
       "androidPackage": "com.easycrypt.keyboard"
     },
     "slideshower": {
-      "category": "desktop",
+      "category": "ecosistema-d",
       "platforms": [
+        "android",
         "windows",
         "macos",
-        "android"
-      ]
+        "web"
+      ],
+      "name": "D Slideshow",
+      "icon": "docs/icon.png",
+      "androidPackage": "app.dslideshow",
+      "description": "Presentazioni automatiche di foto e video su Android, Mac, Windows e web",
+      "about": "Scegli una cartella per avviare la presentazione. Puoi regolare la durata delle immagini, scegliere le transizioni e alternare foto e video. Su Android D Slideshow si installa accanto alla precedente Slideshower e richiede di selezionare di nuovo la cartella."
     },
     "Castino": {
       "category": "desktop",
@@ -363,7 +369,7 @@
         "👥 Elimina più contatti insieme e unisci i doppioni",
         "🔄 Aggiornamenti direttamente dall'app"
       ],
-      "icon": "https://raw.githubusercontent.com/carellice/dueffe-home/main/web/assets/d-clutty.png"
+      "icon": "docs/icon.png"
     },
     "kanso": {
       "name": "D Launcher",

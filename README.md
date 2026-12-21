@@ -28,7 +28,7 @@ Un piccolo store personale, nativo per Android e identico sul web, che raccoglie
 
 Nella Home trovi tutte le app della famiglia D in una sola sezione. Seleziona [Vedi tutti](https://carellice.github.io/dueffe-home/#/esplora?cat=ecosistema-d) per filtrare il catalogo. D Launcher mantiene il pacchetto Android `app.kanso` per gli aggiornamenti delle installazioni esistenti.
 
-![Le dodici icone dell’ecosistema D](docs/ecosistema-d.png)
+![Le tredici icone dell’ecosistema D](docs/ecosistema-d.png)
 
 ## Cosa trovi
 

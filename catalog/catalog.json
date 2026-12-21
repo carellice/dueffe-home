@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-21T09:49:21.220Z",
+ "generatedAt": "2026-12-21T10:11:05.942Z",
  "owner": {
   "login": "carellice",
   "name": "Dueffe",
@@ -104,13 +104,13 @@
       "name": "IPTVISION-1.56.0.apk",
       "url": "https://github.com/carellice/IPTVISION/releases/download/v1.56.0/IPTVISION-1.56.0.apk",
       "size": 9777182,
-      "downloads": 0
+      "downloads": 2
      },
      {
       "name": "IPTVISION-Setup-1.56.0.exe",
       "url": "https://github.com/carellice/IPTVISION/releases/download/v1.56.0/IPTVISION-Setup-1.56.0.exe",
       "size": 72213698,
-      "downloads": 0
+      "downloads": 1
      }
     ]
    },
@@ -187,7 +187,7 @@
       "name": "DNote-1.1.0.apk",
       "url": "https://github.com/carellice/d-note/releases/download/v1.1.0/DNote-1.1.0.apk",
       "size": 1301304,
-      "downloads": 0
+      "downloads": 1
      }
     ]
    },
@@ -266,7 +266,7 @@
       "name": "Hommaterial-v1.122.apk",
       "url": "https://github.com/carellice/hommaterial/releases/download/v1.122/Hommaterial-v1.122.apk",
       "size": 3991373,
-      "downloads": 0
+      "downloads": 2
      }
     ]
    },
@@ -337,7 +337,7 @@
       "name": "D-News-v1.2.apk",
       "url": "https://github.com/carellice/d-news/releases/download/v1.2/D-News-v1.2.apk",
       "size": 4449044,
-      "downloads": 0
+      "downloads": 2
      }
     ]
    },
@@ -414,7 +414,7 @@
       "name": "DGallery-1.1.0.apk",
       "url": "https://github.com/carellice/d-gallery/releases/download/v1.1.0/DGallery-1.1.0.apk",
       "size": 1212415,
-      "downloads": 0
+      "downloads": 1
      }
     ]
    },
@@ -497,19 +497,19 @@
       "name": "Chiarella-1.28.apk",
       "url": "https://github.com/carellice/chiarella/releases/download/v1.28/Chiarella-1.28.apk",
       "size": 44245508,
-      "downloads": 0
+      "downloads": 2
      },
      {
       "name": "Chiarella-Web-1.28.zip",
       "url": "https://github.com/carellice/chiarella/releases/download/v1.28/Chiarella-Web-1.28.zip",
       "size": 39689829,
-      "downloads": 0
+      "downloads": 1
      },
      {
       "name": "Chiarella-Windows-1.28.zip",
       "url": "https://github.com/carellice/chiarella/releases/download/v1.28/Chiarella-Windows-1.28.zip",
       "size": 107152593,
-      "downloads": 0
+      "downloads": 1
      }
     ]
    },
@@ -592,13 +592,201 @@
       "name": "Arcadio.apk",
       "url": "https://github.com/carellice/arcade-classici/releases/download/v1.16.0/Arcadio.apk",
       "size": 1987656,
-      "downloads": 0
+      "downloads": 2
      }
     ]
    },
    "featured": true,
    "hidden": false,
    "androidPackage": "com.giochiclassici.arcade",
+   "dueffe": false
+  },
+  {
+   "id": "slideshower",
+   "name": "D Slideshow",
+   "description": "Presentazioni automatiche di foto e video su Android, Mac, Windows e web",
+   "about": "Scegli una cartella per avviare la presentazione. Puoi regolare la durata delle immagini, scegliere le transizioni e alternare foto e video. Su Android D Slideshow si installa accanto alla precedente Slideshower e richiede di selezionare di nuovo la cartella.",
+   "features": [
+    "Una cartella, tutto automatico — scegli la cartella (o trascinala nella finestra su Mac e PC) e la presentazione parte. Le ultime cartelle restano tra i Recenti.",
+    "Foto e video insieme — durata di ogni foto da 1 secondo a 10 minuti; i video possono andare per intero, avere un tempo massimo oppure durare quanto le foto.",
+    "Ordine — per nome, per data o casuale, anche al contrario. Alla fine ricomincia da capo oppure si ferma, e in ordine casuale può rimescolare a ogni giro.",
+    "12 transizioni — dissolvenza, scorrimento, verticale, zoom, sfocatura, copertura, capovolgi, cubo 3D, tendina, cerchio, nessuna e casuale, con durata regolabile e anteprima animata.",
+    "Aspetto — foto intera con sfondo sfocato o nero, oppure a tutto schermo; movimento lento sulle foto (effetto Ken Burns); barra di avanzamento, contatore, nome del file e orologio a scelta.",
+    "Contenuti — solo foto, solo video o entrambi; sottocartelle incluse o escluse."
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android",
+    "windows",
+    "macos",
+    "web"
+   ],
+   "language": "JavaScript",
+   "topics": [
+    "android",
+    "electron",
+    "photos",
+    "slideshow"
+   ],
+   "stars": 0,
+   "forks": 0,
+   "license": null,
+   "createdAt": "2026-10-08T17:13:49Z",
+   "updatedAt": "2026-12-21T10:10:31Z",
+   "repoUrl": "https://github.com/carellice/slideshower",
+   "webUrl": "https://carellice.github.io/slideshower/",
+   "links": [
+    {
+     "type": "web",
+     "label": "Apri online",
+     "url": "https://carellice.github.io/slideshower/"
+    },
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/slideshower"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.2.0",
+     "url": "https://github.com/carellice/slideshower/releases/tag/v1.2.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/slideshower/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/slideshower/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/slideshower/main/docs/icon.png?v=b5176af3",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/slideshower/main/docs/home.png",
+    "https://raw.githubusercontent.com/carellice/slideshower/main/docs/impostazioni.png"
+   ],
+   "video": null,
+   "release": {
+    "tag": "v1.2.0",
+    "name": "D Slideshow 1.2.0",
+    "date": "2026-12-21T10:10:54Z",
+    "url": "https://github.com/carellice/slideshower/releases/tag/v1.2.0",
+    "notes": "Slideshower diventa D Slideshow. Nuove icone, guida iniziale aggiornata e compatibilità migliorata con Android WebView. Su Android si installa accanto a Slideshower con una nuova firma. Seleziona di nuovo la cartella al primo avvio. Per Windows estrai lo ZIP e avvia D Slideshow.exe. Su Mac scegli arm64 per Apple Silicon o x64 per Intel.",
+    "assets": [
+     {
+      "name": "D-Slideshow-android.apk",
+      "url": "https://github.com/carellice/slideshower/releases/download/v1.2.0/D-Slideshow-android.apk",
+      "size": 3066999,
+      "downloads": 0
+     },
+     {
+      "name": "D-Slideshow-mac-arm64.dmg",
+      "url": "https://github.com/carellice/slideshower/releases/download/v1.2.0/D-Slideshow-mac-arm64.dmg",
+      "size": 127847280,
+      "downloads": 0
+     },
+     {
+      "name": "D-Slideshow-mac-x64.dmg",
+      "url": "https://github.com/carellice/slideshower/releases/download/v1.2.0/D-Slideshow-mac-x64.dmg",
+      "size": 131653612,
+      "downloads": 0
+     },
+     {
+      "name": "D-Slideshow-windows.zip",
+      "url": "https://github.com/carellice/slideshower/releases/download/v1.2.0/D-Slideshow-windows.zip",
+      "size": 153173176,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": false,
+   "hidden": false,
+   "androidPackage": "app.dslideshow",
+   "dueffe": false
+  },
+  {
+   "id": "declutty",
+   "name": "D Clutty",
+   "description": "Decluttering digitale: disinstalla più app insieme, elimina le foto simili, categorie automatiche e contatti doppioni da unire",
+   "about": "D Clutty aiuta a fare ordine sul telefono. Selezioni le app che non ti servono e le disinstalli in serie, ordinandole per nome, dimensione, data o ultimo utilizzo; le app vengono divise da sole per categoria e quelle che non vuoi vedere si nascondono. Nella galleria trova le foto doppie o quasi uguali, tiene quella venuta meglio e sposta le altre nel cestino. In rubrica trova i doppioni, li unisce in un tocco ed elimina più contatti insieme.\n\nScarica D Clutty-vX.Y.Z.apk dall'ultima release e aprilo sul telefono. Gli aggiornamenti si installano da Impostazioni → Aggiornamenti.",
+   "features": [
+    "🧹 Disinstalla più app insieme e vedi quanto spazio liberi",
+    "↕️ Ordina per nome, dimensione, installazione, aggiornamento o ultimo utilizzo",
+    "🗂️ Categorie automatiche, ordinabili, con app spostabili a mano",
+    "🙈 Nascondi da D Clutty le app che non vuoi vedere",
+    "🖼️ Trova le foto simili e le copie identiche, tiene la migliore ed elimina le altre",
+    "👥 Elimina più contatti insieme e unisci i doppioni",
+    "🔄 Aggiornamenti direttamente dall'app"
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android"
+   ],
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "declutter",
+    "jetpack-compose",
+    "kotlin"
+   ],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-11-13T23:21:05Z",
+   "updatedAt": "2026-12-21T10:02:13Z",
+   "repoUrl": "https://github.com/carellice/declutty",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/declutty"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.10.0",
+     "url": "https://github.com/carellice/declutty/releases/tag/v1.10.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/declutty/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/declutty/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/declutty/main/docs/icon.png?v=faac4cb0",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/home.jpg",
+    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/app.jpg",
+    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/categorie.jpg",
+    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/doppioni.jpg",
+    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/pulizia.jpg"
+   ],
+   "video": null,
+   "release": {
+    "tag": "v1.10.0",
+    "name": "D Clutty 1.10.0",
+    "date": "2026-12-21T10:02:16Z",
+    "url": "https://github.com/carellice/declutty/releases/tag/v1.10.0",
+    "notes": "La nuova icona di D Clutty riprende la D bianca della famiglia, con una scopa su fondo verde. Inclusa la variante per le icone a tema Android.",
+    "assets": [
+     {
+      "name": "Declutty-v1.10.0.apk",
+      "url": "https://github.com/carellice/declutty/releases/download/v1.10.0/Declutty-v1.10.0.apk",
+      "size": 2538533,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": false,
+   "hidden": false,
+   "androidPackage": "app.declutty",
    "dueffe": false
   },
   {
@@ -664,13 +852,13 @@
       "name": "Vuppienne-Windows.zip",
       "url": "https://github.com/carellice/Vuppienne/releases/download/v0.16.0/Vuppienne-Windows.zip",
       "size": 65918618,
-      "downloads": 0
+      "downloads": 1
      },
      {
       "name": "Vuppienne.apk",
       "url": "https://github.com/carellice/Vuppienne/releases/download/v0.16.0/Vuppienne.apk",
       "size": 39491609,
-      "downloads": 0
+      "downloads": 2
      }
     ]
    },
@@ -746,7 +934,7 @@
       "name": "DMusic-1.6.0.apk",
       "url": "https://github.com/carellice/d-music/releases/download/v1.6.0/DMusic-1.6.0.apk",
       "size": 2184628,
-      "downloads": 0
+      "downloads": 2
      }
     ]
    },
@@ -823,7 +1011,7 @@
       "name": "D-Launcher-v1.62.0.apk",
       "url": "https://github.com/carellice/kanso/releases/download/v1.62.0/D-Launcher-v1.62.0.apk",
       "size": 4747269,
-      "downloads": 0
+      "downloads": 2
      }
     ]
    },
@@ -893,120 +1081,37 @@
       "name": "EasyCrypt-Android-1.0.13.apk",
       "url": "https://github.com/carellice/easy-crypt/releases/download/v1.0.13/EasyCrypt-Android-1.0.13.apk",
       "size": 1999446,
-      "downloads": 0
+      "downloads": 1
      },
      {
       "name": "EasyCrypt-Mac-AppleSilicon-1.0.13.zip",
       "url": "https://github.com/carellice/easy-crypt/releases/download/v1.0.13/EasyCrypt-Mac-AppleSilicon-1.0.13.zip",
       "size": 15702762,
-      "downloads": 0
+      "downloads": 1
      },
      {
       "name": "EasyCrypt-Mac-Intel-1.0.13.zip",
       "url": "https://github.com/carellice/easy-crypt/releases/download/v1.0.13/EasyCrypt-Mac-Intel-1.0.13.zip",
       "size": 13900984,
-      "downloads": 0
+      "downloads": 1
      },
      {
       "name": "EasyCrypt-PC-1.0.13.exe",
       "url": "https://github.com/carellice/easy-crypt/releases/download/v1.0.13/EasyCrypt-PC-1.0.13.exe",
       "size": 16566347,
-      "downloads": 0
+      "downloads": 1
      },
      {
       "name": "EasyCrypt-PC-1.0.13.zip",
       "url": "https://github.com/carellice/easy-crypt/releases/download/v1.0.13/EasyCrypt-PC-1.0.13.zip",
       "size": 51637,
-      "downloads": 0
+      "downloads": 1
      }
     ]
    },
    "featured": false,
    "hidden": false,
    "androidPackage": "com.easycrypt.keyboard",
-   "dueffe": false
-  },
-  {
-   "id": "declutty",
-   "name": "D Clutty",
-   "description": "Decluttering digitale: disinstalla più app insieme, elimina le foto simili, categorie automatiche e contatti doppioni da unire",
-   "about": "D Clutty aiuta a fare ordine sul telefono. Selezioni le app che non ti servono e le disinstalli in serie, ordinandole per nome, dimensione, data o ultimo utilizzo; le app vengono divise da sole per categoria e quelle che non vuoi vedere si nascondono. Nella galleria trova le foto doppie o quasi uguali, tiene quella venuta meglio e sposta le altre nel cestino. In rubrica trova i doppioni, li unisce in un tocco ed elimina più contatti insieme.\n\nScarica D Clutty-vX.Y.Z.apk dall'ultima release e aprilo sul telefono. Gli aggiornamenti si installano da Impostazioni → Aggiornamenti.",
-   "features": [
-    "🧹 Disinstalla più app insieme e vedi quanto spazio liberi",
-    "↕️ Ordina per nome, dimensione, installazione, aggiornamento o ultimo utilizzo",
-    "🗂️ Categorie automatiche, ordinabili, con app spostabili a mano",
-    "🙈 Nascondi da D Clutty le app che non vuoi vedere",
-    "🖼️ Trova le foto simili e le copie identiche, tiene la migliore ed elimina le altre",
-    "👥 Elimina più contatti insieme e unisci i doppioni",
-    "🔄 Aggiornamenti direttamente dall'app"
-   ],
-   "category": "ecosistema-d",
-   "platforms": [
-    "android"
-   ],
-   "language": "Kotlin",
-   "topics": [
-    "android",
-    "declutter",
-    "jetpack-compose",
-    "kotlin"
-   ],
-   "stars": 0,
-   "forks": 0,
-   "license": "MIT",
-   "createdAt": "2026-11-13T23:21:05Z",
-   "updatedAt": "2026-12-17T09:47:55Z",
-   "repoUrl": "https://github.com/carellice/declutty",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/declutty"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.9.0",
-     "url": "https://github.com/carellice/declutty/releases/tag/v1.9.0"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/declutty/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/declutty/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/dueffe-home/main/web/assets/d-clutty.png",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/home.jpg",
-    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/app.jpg",
-    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/categorie.jpg",
-    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/doppioni.jpg",
-    "https://raw.githubusercontent.com/carellice/declutty/main/docs/screenshots/pulizia.jpg"
-   ],
-   "video": null,
-   "release": {
-    "tag": "v1.9.0",
-    "name": "D Clutty 1.9.0",
-    "date": "2026-12-17T09:48:01Z",
-    "url": "https://github.com/carellice/declutty/releases/tag/v1.9.0",
-    "notes": "## D Clutty 1.9.0\n\n### Novita\n- D Clutty: Declutty entra nella famiglia D, nuovo nome e nuova icona\n\nScarica **Declutty-v1.9.0.apk** e installalo, oppure aggiorna da **Impostazioni > Aggiornamenti** dentro l'app.\n\nAndroid 8.0 o successivo.",
-    "assets": [
-     {
-      "name": "Declutty-v1.9.0.apk",
-      "url": "https://github.com/carellice/declutty/releases/download/v1.9.0/Declutty-v1.9.0.apk",
-      "size": 2569117,
-      "downloads": 5
-     }
-    ]
-   },
-   "featured": false,
-   "hidden": false,
-   "androidPackage": "app.declutty",
    "dueffe": false
   },
   {
@@ -2676,110 +2781,6 @@
    "featured": false,
    "hidden": false,
    "androidPackage": null,
-   "dueffe": false
-  },
-  {
-   "id": "slideshower",
-   "name": "Slideshower",
-   "description": "Presentazioni automatiche di foto e video da una cartella, per Mac, Windows e Android",
-   "about": "Scegli una cartella. Al resto pensiamo noi.\n\nPresentazioni automatiche di foto e video, fluide e personalizzabili, per Mac, Windows e Android — e anche direttamente nel browser.",
-   "features": [
-    "Una cartella, tutto automatico — scegli la cartella (o trascinala nella finestra su Mac e PC) e la presentazione parte. Le ultime cartelle restano tra i Recenti.",
-    "Foto e video insieme — durata di ogni foto da 1 secondo a 10 minuti; i video possono andare per intero, avere un tempo massimo oppure durare quanto le foto.",
-    "Ordine — per nome, per data o casuale, anche al contrario. Alla fine ricomincia da capo oppure si ferma, e in ordine casuale può rimescolare a ogni giro.",
-    "12 transizioni — dissolvenza, scorrimento, verticale, zoom, sfocatura, copertura, capovolgi, cubo 3D, tendina, cerchio, nessuna e casuale, con durata regolabile e anteprima animata.",
-    "Aspetto — foto intera con sfondo sfocato o nero, oppure a tutto schermo; movimento lento sulle foto (effetto Ken Burns); barra di avanzamento, contatore, nome del file e orologio a scelta.",
-    "Contenuti — solo foto, solo video o entrambi; sottocartelle incluse o escluse."
-   ],
-   "category": "desktop",
-   "platforms": [
-    "windows",
-    "macos",
-    "android"
-   ],
-   "language": "JavaScript",
-   "topics": [
-    "android",
-    "electron",
-    "photos",
-    "slideshow"
-   ],
-   "stars": 0,
-   "forks": 0,
-   "license": null,
-   "createdAt": "2026-10-08T17:13:49Z",
-   "updatedAt": "2026-10-09T07:23:31Z",
-   "repoUrl": "https://github.com/carellice/slideshower",
-   "webUrl": "https://carellice.github.io/slideshower/",
-   "links": [
-    {
-     "type": "web",
-     "label": "Apri online",
-     "url": "https://carellice.github.io/slideshower/"
-    },
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/slideshower"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.1.0",
-     "url": "https://github.com/carellice/slideshower/releases/tag/v1.1.0"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/slideshower/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/slideshower/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/slideshower/main/build/icon.png?v=86d14247",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/slideshower/main/docs/home.png",
-    "https://raw.githubusercontent.com/carellice/slideshower/main/docs/impostazioni.png"
-   ],
-   "video": null,
-   "release": {
-    "tag": "v1.1.0",
-    "name": "Slideshower 1.1.0",
-    "date": "2026-10-08T22:15:33Z",
-    "url": "https://github.com/carellice/slideshower/releases/tag/v1.1.0",
-    "notes": "Novità: introduzione guidata al primo avvio, rivedibile da Impostazioni → Aiuto.",
-    "assets": [
-     {
-      "name": "Slideshower-android.apk",
-      "url": "https://github.com/carellice/slideshower/releases/download/v1.1.0/Slideshower-android.apk",
-      "size": 4243629,
-      "downloads": 2
-     },
-     {
-      "name": "Slideshower-mac-arm64.dmg",
-      "url": "https://github.com/carellice/slideshower/releases/download/v1.1.0/Slideshower-mac-arm64.dmg",
-      "size": 128630790,
-      "downloads": 1
-     },
-     {
-      "name": "Slideshower-mac-x64.dmg",
-      "url": "https://github.com/carellice/slideshower/releases/download/v1.1.0/Slideshower-mac-x64.dmg",
-      "size": 132435832,
-      "downloads": 0
-     },
-     {
-      "name": "Slideshower-windows.zip",
-      "url": "https://github.com/carellice/slideshower/releases/download/v1.1.0/Slideshower-windows.zip",
-      "size": 153251569,
-      "downloads": 1
-     }
-    ]
-   },
-   "featured": false,
-   "hidden": false,
-   "androidPackage": "com.flaviocecca.slideshower",
    "dueffe": false
   },
   {
