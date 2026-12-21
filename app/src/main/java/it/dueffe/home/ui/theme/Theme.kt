@@ -29,23 +29,25 @@ object DF {
     var light by mutableStateOf(false)
     private fun pick(dark: Long, light: Long) = Color(if (this.light) light else dark)
 
-    val Bg get() = pick(0xFF050505, 0xFFFFFAF0)
-    val BgElevated get() = pick(0xFF0B0A08, 0xFFFBF3E3)
-    val Surface get() = pick(0xFF11100D, 0xFFF7EEDB)
-    val SurfaceHigh get() = pick(0xFF1A1711, 0xFFF0E4CA)
-    val SurfaceHigher get() = pick(0xFF242016, 0xFFE6D6B4)
-    val SurfaceContainer get() = pick(0xF012100C, 0xF0FBF3E3)
+    val Bg get() = pick(0xFF050505, 0xFFFFFCF6)
+    val BgElevated get() = pick(0xFF0B0A08, 0xFFFAF6EC)
+    val Surface get() = pick(0xFF11100D, 0xFFFFFFFF)
+    val SurfaceHigh get() = pick(0xFF1A1711, 0xFFF8F3E8)
+    val SurfaceHigher get() = pick(0xFF242016, 0xFFEFE6D3)
+    val SurfaceContainer get() = pick(0xF012100C, 0xFAFFFCF6)
     val Text get() = pick(0xFFFFFAF0, 0xFF1A1508)
-    val Muted get() = pick(0xFFB8AA8D, 0xFF6E6248)
-    val Line get() = pick(0x29FFDC80, 0x29A07800)
-    val LineStrong get() = pick(0x57FFD84D, 0x57B98500)
-    val Primary get() = pick(0xFFFFD84D, 0xFFB98500)
-    val PrimaryStrong get() = pick(0xFFFFB800, 0xFF9A6E00)
+    val Muted get() = pick(0xFFB8AA8D, 0xFF564F43)
+    val Line get() = pick(0x29FFDC80, 0x40655024)
+    val LineStrong get() = pick(0x57FFD84D, 0xA3886B2F)
+    val Primary get() = pick(0xFFFFD84D, 0xFF795100)
+    val PrimaryStrong get() = pick(0xFFFFB800, 0xFF634200)
     val Secondary get() = pick(0xFFFFF0AD, 0xFF6B4E00)
+    val Fill get() = pick(0xFFFFD84D, 0xFFFFD459)
+    val FillEnd get() = pick(0xFFFFB800, 0xFFFFBE32)
     val OnPrimary = Color(0xFF161006)
-    val Success get() = pick(0xFFA8F0B0, 0xFF3E9A4E)
-    val Error get() = pick(0xFFFF9B85, 0xFFC0392B)
-    val Nav get() = pick(0xF5080705, 0xF5F7EEDB)
+    val Success get() = pick(0xFFA8F0B0, 0xFF206736)
+    val Error get() = pick(0xFFFF9B85, 0xFFA32921)
+    val Nav get() = pick(0xF5080705, 0xFAFFFCF6)
 }
 
 /** Curve del design system. */
@@ -93,11 +95,11 @@ private val typography = Typography(
 
 private fun colors() = (if (DF.light) lightColorScheme() else darkColorScheme()).copy(
     primary = DF.Primary,
-    onPrimary = DF.OnPrimary,
+    onPrimary = if (DF.light) Color.White else DF.OnPrimary,
     primaryContainer = DF.SurfaceHigher,
     onPrimaryContainer = DF.Secondary,
     secondary = DF.Secondary,
-    onSecondary = DF.OnPrimary,
+    onSecondary = if (DF.light) Color.White else DF.OnPrimary,
     background = DF.Bg,
     onBackground = DF.Text,
     surface = DF.Surface,

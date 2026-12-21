@@ -78,6 +78,15 @@ import it.dueffe.home.ui.theme.Motion
 import kotlinx.coroutines.launch
 import kotlin.math.sign
 
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.runtime.key
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.unit.Dp
+
+val LocalPaneWidth = staticCompositionLocalOf { 360.dp }
+
 enum class Tab(val label: String, val icon: ImageVector, val inNav: Boolean = true) {
     Home("Home", Icons.Rounded.Home),
     Explore("Esplora", Icons.Rounded.Explore),
@@ -103,8 +112,6 @@ fun DueffeHomeApp(vm: AppViewModel) {
     val gistList = rememberLazyListState()
     val appsList = rememberLazyListState()
     val infoScroll = rememberScrollState()
-    val featuredCount = vm.catalog?.featured?.size ?: 0
-    val pager = rememberPagerState { featuredCount }
     val scope = rememberCoroutineScope()
 
     // Le installazioni avvengono fuori dall'app: al ritorno si rilegge cosa è installato.
@@ -120,13 +127,58 @@ fun DueffeHomeApp(vm: AppViewModel) {
     val open: (Opened) -> Unit = { o -> opened?.let { history.add(it) }; opened = o }
     val bottomPadding = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding() + 112.dp
 
-    Box(Modifier.fillMaxSize()) {
+    BoxWithConstraints(Modifier.fillMaxSize()) {
+        val tablet = maxWidth >= 720.dp && maxHeight >= 430.dp
         AuroraBackground(scroll = {
             if (tab == Tab.Home && homeList.firstVisibleItemIndex == 0) homeList.firstVisibleItemScrollOffset.toFloat() else 900f
         })
         val catalog = vm.catalog
         if (catalog != null) {
-            SharedTransitionLayout {
+            @Composable fun Browse(scopes: SharedScopes?) {
+                        MainTabs(
+                            catalog, vm, tab, category, scopes, tablet,
+                            homeList, exploreList, gistList, appsList, infoScroll, if (tablet) bottomPadding - 90.dp else bottomPadding,
+                            onTab = { t ->
+                                opened = null; history.clear()
+                                if (t == tab) scope.launch {
+                                    when (t) {
+                                        Tab.Home -> homeList.animateScrollToItem(0)
+                                        Tab.Explore -> exploreList.animateScrollToItem(0)
+                                        Tab.Gist -> gistList.animateScrollToItem(0)
+                                        Tab.Apps -> appsList.animateScrollToItem(0)
+                                        Tab.Info -> infoScroll.animateScrollTo(0)
+                                    }
+                                }
+                                if (t == Tab.Info && tab != Tab.Info) infoFrom = tab
+                                tab = t
+                            },
+                            onInfoBack = { tab = infoFrom },
+                            onCategory = { opened = null; history.clear(); category = it; tab = Tab.Explore; scope.launch { exploreList.scrollToItem(0) } },
+                            onCategoryInline = { category = it },
+                            onOpen = { history.clear(); opened = it },
+                        )
+            }
+            if (tablet) {
+                val split = maxWidth >= 910.dp
+                val detailWidth = (maxWidth * .46f).coerceIn(400.dp, 620.dp)
+                Row(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))) {
+                    if (split || opened == null) {
+                        Box(Modifier.weight(1f).fillMaxHeight()) { Browse(null) }
+                    }
+                    val detail = opened
+                    if (detail != null) {
+                        if (split) Spacer(Modifier.width(1.dp).fillMaxHeight().background(DF.Line))
+                        Box(Modifier.fillMaxHeight().then(if (split) Modifier.width(detailWidth) else Modifier.weight(1f))
+                            .background(DF.Bg), contentAlignment = Alignment.TopCenter) {
+                            key(detail.project.id) {
+                                Box(Modifier.widthIn(max = 720.dp)) {
+                                    DetailScreen(detail, catalog, vm, null, onBack = { opened = history.removeLastOrNull() }, onOpen = open)
+                                }
+                            }
+                        }
+                    }
+                }
+            } else SharedTransitionLayout {
                 AnimatedContent(
                     opened,
                     contentKey = { it?.project?.id },
@@ -143,27 +195,7 @@ fun DueffeHomeApp(vm: AppViewModel) {
                 ) { target ->
                     val scopes = SharedScopes(this@SharedTransitionLayout, this@AnimatedContent)
                     if (target == null) {
-                        MainTabs(
-                            catalog, vm, tab, category, scopes, splashDone,
-                            homeList, exploreList, gistList, appsList, infoScroll, pager, bottomPadding,
-                            onTab = { t ->
-                                if (t == tab) scope.launch {
-                                    when (t) {
-                                        Tab.Home -> homeList.animateScrollToItem(0)
-                                        Tab.Explore -> exploreList.animateScrollToItem(0)
-                                        Tab.Gist -> gistList.animateScrollToItem(0)
-                                        Tab.Apps -> appsList.animateScrollToItem(0)
-                                        Tab.Info -> infoScroll.animateScrollTo(0)
-                                    }
-                                }
-                                if (t == Tab.Info && tab != Tab.Info) infoFrom = tab
-                                tab = t
-                            },
-                            onInfoBack = { tab = infoFrom },
-                            onCategory = { category = it; tab = Tab.Explore },
-                            onCategoryInline = { category = it },
-                            onOpen = open,
-                        )
+                        Browse(scopes)
                     } else {
                         DetailScreen(target, catalog, vm, scopes, onBack = { opened = history.removeLastOrNull() }, onOpen = open)
                     }
@@ -196,14 +228,13 @@ private fun MainTabs(
     vm: AppViewModel,
     tab: Tab,
     category: String?,
-    scopes: SharedScopes,
-    splashDone: Boolean,
+    scopes: SharedScopes?,
+    tablet: Boolean,
     homeList: androidx.compose.foundation.lazy.LazyListState,
     exploreList: androidx.compose.foundation.lazy.LazyListState,
     gistList: androidx.compose.foundation.lazy.LazyListState,
     appsList: androidx.compose.foundation.lazy.LazyListState,
     infoScroll: androidx.compose.foundation.ScrollState,
-    pager: androidx.compose.foundation.pager.PagerState,
     bottomPadding: androidx.compose.ui.unit.Dp,
     onTab: (Tab) -> Unit,
     onInfoBack: () -> Unit,
@@ -211,41 +242,66 @@ private fun MainTabs(
     onCategoryInline: (String?) -> Unit,
     onOpen: (Opened) -> Unit,
 ) {
-    Box(Modifier.fillMaxSize()) {
-        AnimatedContent(
-            tab,
-            transitionSpec = {
-                val dir = (targetState.ordinal - initialState.ordinal).sign
-                (fadeIn(tween(300, 80)) + slideInHorizontally(tween(460, easing = Motion.Reveal)) { dir * it / 5 }) togetherWith
-                    (fadeOut(tween(160)) + slideOutHorizontally(tween(300)) { -dir * it / 8 })
-            },
-            label = "tabs",
-        ) { t ->
-            when (t) {
-                Tab.Home -> HomeScreen(
-                    catalog, vm, homeList, pager, scopes,
-                    headlineDelay = if (splashDone) 0L else 1150L,
-                    bottomPadding = bottomPadding,
-                    onOpen = onOpen, onCategory = onCategory,
-                    onGists = { onTab(Tab.Gist) }, onInfo = { onTab(Tab.Info) },
-                )
-                Tab.Explore -> ExploreScreen(catalog, exploreList, category, onCategoryInline, scopes, bottomPadding, onOpen)
-                Tab.Gist -> GistScreen(catalog.gists, vm, gistList, bottomPadding)
-                Tab.Apps -> AppsScreen(catalog, vm, appsList, scopes, bottomPadding, onOpen) { onTab(Tab.Explore) }
-                Tab.Info -> InfoScreen(catalog, vm, infoScroll, onInfoBack)
+    Row(Modifier.fillMaxSize()) {
+        if (tablet) {
+            Column(Modifier.width(98.dp).fillMaxHeight().background(DF.Nav).statusBarsPadding().navigationBarsPadding()
+                .verticalScroll(rememberScrollState()).padding(8.dp, 20.dp),
+                horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                FfMark(Modifier.height(34.dp))
+                Tab.entries.forEach { t ->
+                    val active = tab == t
+                    val tint = if (active) DF.OnPrimary else DF.Muted
+                    Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp))
+                        .background(if (active) DF.Fill else androidx.compose.ui.graphics.Color.Transparent)
+                        .pressScale { onTab(t) }.padding(vertical = 11.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                        Icon(t.icon, t.label, tint = tint)
+                        VerticalGap(4.dp)
+                        Text(t.label, style = MaterialTheme.typography.labelMedium, color = tint)
+                        if (t == Tab.Apps && vm.installed.any { it.hasUpdate }) Text("•", color = DF.Error)
+                    }
+                }
             }
         }
-        Box(
-            Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars.add(WindowInsets(top = 12.dp)))
-                .background(Brush.verticalGradient(listOf(DF.Bg.copy(alpha = 0.92f), DF.Bg.copy(alpha = 0f)))),
-        )
-        AnimatedVisibility(
-            tab.inNav,
-            modifier = Modifier.align(Alignment.BottomCenter),
-            enter = slideInVertically(spring(dampingRatio = 0.8f, stiffness = 400f)) { it } + fadeIn(),
-            exit = slideOutVertically(tween(260)) { it } + fadeOut(tween(200)),
-        ) {
-            BottomNav(if (tab.inNav) tab else Tab.Home, onTab, vm.installed.any { it.hasUpdate }, Modifier)
+        BoxWithConstraints(Modifier.weight(1f).fillMaxHeight(), contentAlignment = Alignment.TopCenter) {
+            val width = maxWidth.coerceAtMost(if (tab == Tab.Gist || tab == Tab.Info) 700.dp else 1180.dp)
+            CompositionLocalProvider(LocalPaneWidth provides width) {
+            val contentInset = if (tablet) bottomPadding else 22.dp
+            AnimatedContent(
+                tab, modifier = Modifier.widthIn(max = width).fillMaxHeight()
+                    .padding(bottom = if (!tablet && tab.inNav) bottomPadding - 22.dp else 0.dp),
+                transitionSpec = {
+                    val dir = (targetState.ordinal - initialState.ordinal).sign
+                    (fadeIn(tween(300, 80)) + slideInHorizontally(tween(460, easing = Motion.Reveal)) { dir * it / 5 }) togetherWith
+                        (fadeOut(tween(160)) + slideOutHorizontally(tween(300)) { -dir * it / 8 })
+                },
+                label = "tabs",
+            ) { t ->
+                when (t) {
+                    Tab.Home -> HomeScreen(
+                        catalog, vm, homeList, scopes,
+                        bottomPadding = contentInset,
+                        onOpen = onOpen, onCategory = onCategory,
+                        onInfo = { onTab(Tab.Info) },
+                    )
+                    Tab.Explore -> ExploreScreen(catalog, exploreList, category, onCategoryInline, scopes, contentInset, onOpen)
+                    Tab.Gist -> GistScreen(catalog.gists, vm, gistList, contentInset)
+                    Tab.Apps -> AppsScreen(catalog, vm, appsList, scopes, contentInset, onOpen) { onTab(Tab.Explore) }
+                    Tab.Info -> InfoScreen(catalog, vm, infoScroll, onInfoBack)
+                }
+            }
+            Box(
+                Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars.add(WindowInsets(top = 12.dp)))
+                    .background(Brush.verticalGradient(listOf(DF.Bg.copy(alpha = 0.92f), DF.Bg.copy(alpha = 0f)))),
+            )
+            androidx.compose.animation.AnimatedVisibility(
+                !tablet && tab.inNav,
+                modifier = Modifier.align(Alignment.BottomCenter),
+                enter = slideInVertically(spring(dampingRatio = 0.8f, stiffness = 400f)) { it } + fadeIn(),
+                exit = slideOutVertically(tween(260)) { it } + fadeOut(tween(200)),
+            ) {
+                BottomNav(if (tab.inNav) tab else Tab.Home, onTab, vm.installed.any { it.hasUpdate }, Modifier)
+            }
+        }
         }
     }
 }
@@ -276,7 +332,7 @@ private fun BottomNav(selected: Tab, onSelect: (Tab) -> Unit, updateDot: Boolean
             val right by animateDpAsState(slot * (selected.ordinal + 1), if (dir > 0) fast else slow, label = "r")
             Box(
                 Modifier.offset(x = left).width(right - left).fillMaxHeight().clip(RoundedCornerShape(22.dp))
-                    .background(Brush.linearGradient(listOf(DF.Primary, DF.PrimaryStrong))),
+                    .background(Brush.linearGradient(listOf(DF.Fill, DF.FillEnd))),
             )
             Row(Modifier.fillMaxSize()) {
                 tabs.forEach { t ->

@@ -134,7 +134,7 @@ fun InfoScreen(catalog: Catalog, vm: AppViewModel, scroll: ScrollState, onBack: 
         VerticalGap(24.dp)
         Text(
             "Il catalogo si rigenera ogni giorno da GitHub: nuovi progetti, release e gist compaiono da soli.",
-            style = MaterialTheme.typography.bodySmall, color = DF.Muted.copy(alpha = 0.75f),
+            style = MaterialTheme.typography.bodySmall, color = DF.Muted.copy(alpha = if (DF.light) 1f else 0.75f),
         )
     }
 }

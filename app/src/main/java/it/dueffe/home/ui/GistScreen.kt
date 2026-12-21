@@ -113,7 +113,7 @@ private fun GistCard(g: Gist, vm: AppViewModel, modifier: Modifier) {
                     shown.forEachIndexed { i, line ->
                         Text(
                             buildAnnotatedString {
-                                withStyle(SpanStyle(color = DF.Muted.copy(alpha = 0.45f))) { append((i + 1).toString().padStart(3) + "  ") }
+                                withStyle(SpanStyle(color = DF.Muted.copy(alpha = if (DF.light) 1f else 0.45f))) { append((i + 1).toString().padStart(3) + "  ") }
                                 append(highlight(line))
                             },
                             fontFamily = FontFamily.Monospace, fontSize = 11.5.sp, lineHeight = 17.sp, color = DF.Text.copy(alpha = 0.88f),
@@ -169,7 +169,7 @@ private fun highlight(line: String) = buildAnnotatedString {
     val trimmed = line.trimStart()
     when {
         trimmed.startsWith("::") || trimmed.lowercase().startsWith("rem ") ->
-            withStyle(SpanStyle(color = DF.Muted.copy(alpha = 0.7f))) { append(line) }
+            withStyle(SpanStyle(color = DF.Muted.copy(alpha = if (DF.light) 1f else 0.7f))) { append(line) }
         trimmed.startsWith(":") -> withStyle(SpanStyle(color = DF.PrimaryStrong)) { append(line) }
         else -> {
             var last = 0

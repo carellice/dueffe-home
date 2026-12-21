@@ -6,7 +6,7 @@
 
 **Tutti i progetti di Flavio, in un solo posto.**
 
-Un piccolo store personale, nativo per Android e identico sul web, che raccoglie app, giochi, strumenti e gist pubblicati su [GitHub](https://github.com/carellice).
+Un piccolo store personale, per Android e per il web, che raccoglie app, giochi, strumenti e gist pubblicati su [GitHub](https://github.com/carellice).
 
 <a href="https://github.com/carellice/dueffe-home/releases/latest"><img src="https://img.shields.io/github/v/release/carellice/dueffe-home?label=Scarica%20APK&style=for-the-badge&color=FFD84D&labelColor=11100D" alt="Scarica l'APK"></a>
 <a href="https://carellice.github.io/dueffe-home/"><img src="https://img.shields.io/badge/Apri-versione%20web-FFB800?style=for-the-badge&labelColor=11100D" alt="Apri la versione web"></a>
@@ -17,40 +17,31 @@ Un piccolo store personale, nativo per Android e identico sul web, che raccoglie
 </div>
 
 <p align="center">
-  <img src="docs/screenshots/splash.jpg" width="19%" alt="Splash">
-  <img src="docs/screenshots/home.jpg" width="19%" alt="Home">
-  <img src="docs/screenshots/dettaglio.jpg" width="19%" alt="Dettaglio di un progetto">
-  <img src="docs/screenshots/esplora.jpg" width="19%" alt="Esplora">
-  <img src="docs/screenshots/gist.jpg" width="19%" alt="Gist">
+  <img src="docs/screenshots/chiaro.png" width="24%" alt="Home in tema chiaro">
+  <img src="docs/screenshots/tablet.png" width="68%" alt="Catalogo e scheda affiancati su tablet">
 </p>
 
 ## Ecosistema D
 
-Nella Home trovi tutte le app della famiglia D in una sola sezione. Seleziona [Vedi tutti](https://carellice.github.io/dueffe-home/#/esplora?cat=ecosistema-d) per filtrare il catalogo. D Launcher mantiene il pacchetto Android `app.kanso` per gli aggiornamenti delle installazioni esistenti.
+Nella Home trovi tutte le app della famiglia D in una sola sezione. Seleziona [Vedi tutte](https://carellice.github.io/dueffe-home/#/esplora?cat=ecosistema-d) per filtrare il catalogo. D Launcher mantiene il pacchetto Android `app.kanso` per gli aggiornamenti delle installazioni esistenti.
 
 ![Le tredici icone dell’ecosistema D](docs/ecosistema-d.png)
 
-## Cosa trovi
+## Su Android
 
-- **Home**: i progetti in evidenza in un carosello 3D, le categorie, le ultime release e una riga per ogni tipo di progetto.
-- **Esplora**: ricerca istantanea, filtri per categoria e piattaforma, ordinamento per data, nome o stelle.
-- **Scheda progetto**: icona, descrizione, screenshot a schermo intero con zoom, funzionalità, note dell'ultima release, file da scaricare e tutti i link utili.
-- **Gist**: gli script pubblicati su GitHub Gist con anteprima evidenziata, copia negli appunti con un tocco.
-- **Info**: aggiornamenti in-app, profilo e link.
+La Home mette in evidenza l’ultima app D aggiornata. Sotto la griglia delle app trovi le altre categorie e le uscite recenti. In **Esplora** puoi cercare un progetto e filtrare per categoria o piattaforma. Ogni scheda raccoglie anteprime, note di rilascio, download e collegamenti. Nella sezione **Gist** puoi leggere e copiare gli script.
 
-Il catalogo si genera da solo: ogni giorno una GitHub Action legge repository pubblici, release e gist e pubblica `catalog.json` insieme al sito. L'app lo scarica all'avvio e ne tiene una copia per l'uso offline.
+Sui tablet la navigazione si sposta sul lato sinistro. A partire da 910 dp di larghezza puoi aprire una scheda accanto al catalogo. Il tema chiaro usa testi scuri su fondi avorio e il tema scuro conserva gli accenti dorati.
 
-## Animazioni
+In **Info → Controlla aggiornamenti** puoi scaricare l’APK di Dueffe Home e aprire l’installazione di Android. Quando è disponibile una nuova versione compare anche un avviso in Home.
 
-Splash «Dueffe + Home» dal design system Dueffe con apertura circolare, fondale con nebulose dorate e pulviscolo, titolo che entra parola per parola con sottolineatura disegnata a mano, numeri che contano, carosello con rotazione 3D, parallasse e alone che percorre il bordo, icona condivisa tra lista e dettaglio, barra di navigazione con indicatore "liquido", pressioni a molla ovunque.
+## Sul web
 
-## Aggiornamenti in-app
+[Apri Dueffe Home](https://carellice.github.io/dueffe-home/) e usa il catalogo con il mouse, il touch o la tastiera. Premi `/` o `Ctrl+K` per cercare. Nelle anteprime usa le frecce per cambiare immagine ed `Esc` per chiudere. Puoi condividere il link di una ricerca con i filtri già impostati.
 
-In **Info → Controlla aggiornamenti** l'app legge l'ultima release di questa repository, scarica l'APK allegato mostrando l'avanzamento e apre l'installazione di Android. Quando c'è una versione nuova compare anche un banner in Home.
+![Sito su desktop](docs/screenshots/web.png)
 
-## Versione web
-
-[carellice.github.io/dueffe-home](https://carellice.github.io/dueffe-home/) riproduce l'app 1:1 in HTML, CSS e JavaScript senza dipendenze: stesse schermate, stessi colori, stesse animazioni. Si può installare come PWA.
+Ogni giorno GitHub Actions aggiorna `catalog.json` a partire dai repository pubblici, dalle release e dai Gist. L’app conserva una copia del catalogo per la consultazione offline.
 
 ## Struttura
 

@@ -52,6 +52,7 @@ kotlin { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarg
 // Il catalogo incluso nell'APK serve come primo avvio offline: viene copiato da catalog/catalog.json.
 val copyCatalog by tasks.registering(Copy::class) {
     from(rootProject.file("catalog/catalog.json"))
+    from(rootProject.file("web/assets/family")) { into("family") }
     into(layout.buildDirectory.dir("generated/catalogAssets"))
 }
 tasks.named("preBuild") { dependsOn(copyCatalog) }

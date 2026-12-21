@@ -54,6 +54,7 @@ function store(key, value) {
   } catch { return null; }
   return value;
 }
+const bundledIcons = new Set(['arcade-classici', 'chiarella', 'd-gallery', 'd-music', 'd-news', 'd-note', 'declutty', 'easy-crypt', 'hommaterial', 'IPTVISION', 'kanso', 'slideshower', 'Vuppienne']);
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // Tema: automatico (come il sistema), chiaro o scuro. Su <html> va sempre quello effettivo, per il CSS.
@@ -83,7 +84,7 @@ const state = {
   sort: 0,
   latest: null,
   version: null,
-  splashDone: false,
+
   full: null,
   unlocked: store('unlocked') === '1',
   // App scaricate da questo browser: id del progetto -> tag della release scaricata.
@@ -113,70 +114,17 @@ function hashHue(s) { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0
 function icon(p, px, origin) {
   const hue = hashHue(p.id);
   const mono = `<span class="mono" style="--fs:${Math.round(px * 0.46)}px;background:linear-gradient(135deg,hsl(${hue} 55% 42%),hsl(${(hue + 40) % 360} 70% 14%))">${esc(p.name.trim()[0]?.toUpperCase())}</span>`;
-  const img = p.icon ? `<img src="${esc(p.icon)}" alt="" loading="lazy" decoding="async" onload="this.classList.add('loaded')" onerror="this.remove()">` : '';
+  const bundled = p.category === 'ecosistema-d' && bundledIcons.has(p.id);
+  const img = p.icon ? `<img src="${esc(bundled ? "assets/family/" + p.id + ".png" : p.icon)}" alt="" loading="lazy" decoding="async" onload="this.classList.add('loaded')" onerror="this.remove()">` : '';
   return `<span class="icon" data-icon="${esc(origin)}/${esc(p.id)}" style="width:${px}px;height:${px}px">${mono}${img}</span>`;
 }
 
-const accentCache = new Map();
-function accentOf(url) {
-  if (!url) return Promise.resolve(null);
-  if (accentCache.has(url)) return accentCache.get(url);
-  const job = new Promise((resolve) => {
-    const img = new Image();
-    img.crossOrigin = 'anonymous';
-    img.onload = () => {
-      try {
-        const c = document.createElement('canvas');
-        c.width = c.height = 32;
-        const ctx = c.getContext('2d', { willReadFrequently: true });
-        ctx.drawImage(img, 0, 0, 32, 32);
-        const d = ctx.getImageData(0, 0, 32, 32).data;
-        let r = 0, g = 0, b = 0, w = 0;
-        for (let i = 0; i < d.length; i += 4) {
-          if (d[i + 3] < 160) continue;
-          const [h, s, v] = rgbToHsv(d[i], d[i + 1], d[i + 2]);
-          if (s < 0.25 || v < 0.3) continue;
-          const k = s * v; r += d[i] * k; g += d[i + 1] * k; b += d[i + 2] * k; w += k;
-        }
-        if (w < 6) return resolve(null);
-        let [h, s, v] = rgbToHsv(r / w, g / w, b / w);
-        s = Math.min(0.8, Math.max(0.35, s)); v = Math.max(0.88, v);
-        resolve(hsvToHex(h, s, v));
-      } catch { resolve(null); }
-    };
-    img.onerror = () => resolve(null);
-    img.src = url;
-  });
-  accentCache.set(url, job);
-  return job;
-}
-function rgbToHsv(r, g, b) {
-  r /= 255; g /= 255; b /= 255;
-  const max = Math.max(r, g, b), min = Math.min(r, g, b), d = max - min;
-  let h = 0;
-  if (d) h = max === r ? ((g - b) / d) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
-  return [(h * 60 + 360) % 360, max ? d / max : 0, max];
-}
-function hsvToHex(h, s, v) {
-  const f = (n) => { const k = (n + h / 60) % 6; return v - v * s * Math.max(Math.min(k, 4 - k, 1), 0); };
-  return '#' + [f(5), f(3), f(1)].map((x) => Math.round(x * 255).toString(16).padStart(2, '0')).join('');
-}
-const luminance = (hex) => { const n = parseInt(hex.slice(1), 16); return (0.2126 * (n >> 16) + 0.7152 * ((n >> 8) & 255) + 0.0722 * (n & 255)) / 255; };
-function applyAccent(el, url) {
-  accentOf(url).then((c) => {
-    if (!c || !el) return;
-    el.style.setProperty('--accent', c);
-    el.style.setProperty('--on-accent', luminance(c) > 0.45 ? '#161006' : '#fffaf0');
-  });
-}
-
-// ---------- dati ----------
 async function loadCatalog() {
   const stamp = Math.floor(Date.now() / 60000);
   for (const u of CATALOG_URLS) {
     try {
       const r = await fetch(`${u}?t=${stamp}`, { cache: 'no-store' });
-      if (r.ok) { const c = await r.json(); localStorage.setItem('catalog', JSON.stringify(c)); return c; }
+      if (r.ok) { const c = await r.json(); store('catalog', JSON.stringify(c)); return c; }
     } catch { /* prova la fonte successiva */ }
   }
   try { return JSON.parse(localStorage.getItem('catalog')); } catch { return null; }
@@ -188,7 +136,9 @@ async function loadLatest() {
     const j = await r.json();
     const apk = j.assets.find((a) => a.name.endsWith('.apk'));
     state.latest = { tag: j.tag_name, version: j.tag_name.replace(/^v/, ''), url: j.html_url, apk: apk?.browser_download_url, size: apk?.size, notes: j.body || '', date: j.published_at };
-    if ((state.tab === 'info' || state.tab === 'home') && !state.route.startsWith('#/p/')) render();
+    const link = document.getElementById('home-apk');
+    if (link && state.latest.apk) link.href = state.latest.apk;
+    if (state.tab === 'info' && !document.activeElement.closest('form')) render();
   } catch { /* offline */ }
 }
 async function loadVersion() {
@@ -232,12 +182,8 @@ function updateAppsDot() {
 }
 
 // ---------- routing ----------
-const TAB_ORDER = ['home', 'explore', 'gist', 'apps'];
-let lastTabIndex = 0;
-let pendingShared = null;
-
 function parseRoute() {
-  const h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
+  let h; try { h = decodeURIComponent(location.hash.replace(/^#\/?/, '')); } catch { h = ''; }
   if (h.startsWith('p/')) return { name: 'detail', id: h.slice(2) };
   if (h.startsWith('esplora')) return { name: 'explore', cat: new URLSearchParams(h.split('?')[1] || '').get('cat') };
   if (h === 'gist') return { name: 'gist' };
@@ -246,214 +192,6 @@ function parseRoute() {
   return { name: 'home' };
 }
 
-function navigate(hash) { if (location.hash !== hash) location.hash = hash; else render(); }
-
-function onRoute() {
-  const prev = state.route;
-  if (prev && !prev.startsWith('#/p/')) state.scroll[state.tab] = scrollY;
-  const r = parseRoute();
-  const key = location.hash || '#/';
-  const goingDetail = r.name === 'detail';
-  const leavingDetail = prev?.startsWith('#/p/') && !goingDetail;
-  state.route = key;
-  if (r.name === 'explore' && r.cat !== undefined) state.category = r.cat || null;
-  const swap = () => render(r, prev, r.name === 'detail' ? 0 : state.scroll[r.name] || 0);
-  if (document.startViewTransition && !reduced && (goingDetail || leavingDetail)) {
-    // Icona condivisa tra lista e dettaglio con le View Transitions.
-    const from = goingDetail ? pendingShared : $('.hero [data-icon]');
-    if (from) from.style.viewTransitionName = 'shared-icon';
-    document.startViewTransition(() => {
-      swap();
-      const to = goingDetail ? $('.hero [data-icon]') : (pendingShared && $(`[data-icon="${CSS.escape(pendingShared.dataset.icon)}"]`));
-      if (to) to.style.viewTransitionName = 'shared-icon';
-    }).finished.catch(() => {}).finally(() => { $$('[style*="view-transition-name"]').forEach((e) => (e.style.viewTransitionName = '')); });
-  } else swap();
-}
-
-// ---------- render ----------
-// `top` è lo scorrimento della pagina in arrivo; senza, si ridisegna la pagina corrente restando dove si è.
-function render(r = parseRoute(), prev = null, top = scrollY) {
-  const view = $('#view');
-  const c = state.catalog;
-  if (!c) { view.innerHTML = ''; return; }
-  const nav = $('#nav');
-  if (r.name === 'detail') {
-    const p = c.projects.find((x) => x.id === r.id);
-    if (!p) return navigate('#/');
-    nav.classList.add('hidden');
-    view.innerHTML = `<div class="page detail-in">${detail(p)}</div>`;
-    wireDetail(p);
-    requestAnimationFrame(() => fitLabels());
-    scrollTo(0, top);
-    return;
-  }
-  state.tab = r.name;
-  let dirClass = '';
-  // Info si apre dal pulsante in alto nella Home: la barra si nasconde come nel dettaglio.
-  if (r.name === 'info') {
-    nav.classList.add('hidden');
-    if (prev !== '#/info') state.infoFrom = prev;
-  } else {
-    nav.classList.remove('hidden');
-    const idx = TAB_ORDER.indexOf(r.name);
-    dirClass = prev && !prev.startsWith('#/p/') && prev !== '#/info' && idx < lastTabIndex ? 'from-left' : '';
-    moveIndicator(idx);
-    lastTabIndex = idx;
-  }
-  const html = { home, explore, gist, apps, info }[r.name]();
-  view.innerHTML = `<div class="page ${dirClass}">${html}</div>`;
-  ({ home: wireHome, explore: wireExplore, gist: wireGist, apps: wireApps, info: wireInfo })[r.name]();
-  requestAnimationFrame(() => fitLabels());
-  scrollTo(0, top);
-}
-
-/** Shrinks the label of each button and tab until it fits, instead of being cut (as FitText on Android). */
-function fitLabels(root = document) {
-  for (const el of root.querySelectorAll('.btn, #nav a span')) {
-    el.style.fontSize = '';
-    let size = parseFloat(getComputedStyle(el).fontSize);
-    const box = el.matches('#nav a span') ? el.parentElement : el;
-    while (box.scrollWidth > box.clientWidth + 0.5 && size > 8) {
-      size -= 0.5;
-      el.style.fontSize = `${size}px`;
-    }
-  }
-}
-addEventListener('resize', () => fitLabels());
-document.fonts?.ready.then(() => fitLabels());
-
-function moveIndicator(idx) {
-  const ind = $('.nav-indicator');
-  const prevIdx = Number(ind.dataset.idx ?? idx);
-  ind.classList.toggle('right', idx > prevIdx);
-  ind.classList.toggle('left', idx < prevIdx);
-  ind.dataset.idx = idx;
-  ind.style.setProperty('--l', `calc(6px + (100% - 12px) * ${idx / 4})`);
-  ind.style.setProperty('--r', `calc(6px + (100% - 12px) * ${(3 - idx) / 4})`);
-  $$('#nav a').forEach((a, i) => a.classList.toggle('on', i === idx));
-}
-
-const sectionHead = (title, sub, action, href) => `<div class="section-head"><div><h2 class="headline-s">${esc(title)}</h2>${sub ? `<p class="body-m muted">${esc(sub)}</p>` : ''}</div>${action ? `<a class="action press" href="${href}">${esc(action)}${svg('arrow')}</a>` : ''}</div>`;
-
-// ---------- Home ----------
-function home() {
-  const c = state.catalog;
-  const d = state.splashDone ? 0 : 1150;
-  const words = [['Tutti', 'i', 'miei'], ['progetti,', 'in', 'un'], ['solo', 'posto.']];
-  let i = 0;
-  const headline = words.map((line) => `<div>${line.map((w, wi) => {
-    const gold = w.startsWith('progetti');
-    const txt = esc(w) + (wi < line.length - 1 ? ' ' : '');
-    return `<span class="w ${gold ? 'g' : ''}" style="--i:${i++};--d:${d}ms">${gold ? `progetti<svg viewBox="0 0 100 12" preserveAspectRatio="none"><path style="--d:${d}ms" d="M0 8 C 20 2, 35 12, 55 6 S 85 3, 100 4"/></svg>, ` : txt}</span>`;
-  }).join('')}</div>`).join('');
-  const releases = c.projects.filter((p) => p.release).length;
-  const featured = c.projects.filter((p) => p.featured);
-  const recent = c.projects.filter((p) => p.release?.date).sort((a, b) => b.release.date.localeCompare(a.release.date)).slice(0, 5);
-  return `
-  <header class="home-head">
-    <div class="brand"><span class="logo-type">Dueffe Home</span>
-      <a href="#/info" class="press avatar${state.latest?.apk ? ' dot' : ''}" aria-label="Info">${svg('info')}</a></div>
-    <h1 class="display-m headline">${headline}</h1>
-    <p class="body-l muted reveal" style="--i:4;margin-top:10px">App Android, giochi, strumenti per il PC e web app di ${esc(c.owner.name)}. Tutto aggiornato in tempo reale da GitHub.</p>
-    <div class="stats">
-      ${[[c.projects.length, 'progetti'], [releases, 'con release'], [c.gists.length, 'gist']].map(([n, l], k) => `<div class="card reveal" style="--i:${5 + k}"><b data-count="${n}">0</b><span class="label-m muted">${l}</span></div>`).join('')}
-    </div>
-  </header>
-  ${state.latest?.apk ? `<a class="banner press" href="#/info">${svg('phoneDl', 'i')}<div><div class="title-m">Dueffe Home per Android</div><div class="body-s" style="opacity:.8">Scarica l'app nativa · ${esc(state.latest.tag)}</div></div>${svg('arrow', 'i')}</a>` : ''}
-  ${featured.length ? `<section class="reveal" style="--i:1">${sectionHead('In evidenza', 'I progetti a cui tengo di più')}
-    <div class="carousel-wrap"><button class="car-btn prev" id="car-prev" aria-label="Precedente">${svg('left')}</button>
-      <div class="carousel" id="carousel">${featured.map((p) => feat(p)).join('')}</div>
-      <button class="car-btn next" id="car-next" aria-label="Successivo">${svg('right')}</button></div>
-    <div class="dots" id="dots">${featured.map((_, k) => `<i class="${k ? '' : 'on'}"></i>`).join('')}</div></section>` : ''}
-  <section class="section reveal" style="--i:2">${sectionHead('Categorie', 'Ordinati per tipo, per trovare subito tutto', 'Tutti', '#/esplora?cat=')}
-    <div class="hscroll" style="gap:12px">${c.categories.map((cat, k) => `<a class="card cat-card press reveal" style="--i:${k + 2};--t:${1.8 + k * 0.23}s" href="#/esplora?cat=${cat.id}">
-      <div class="badge">${svg(CAT_ICON[cat.id] || 'widgets')}</div><div class="title-m ellipsis">${esc(cat.title)}</div>
-      <div class="body-s muted">${c.projects.filter((p) => p.category === cat.id).length} progetti</div></a>`).join('')}</div></section>
-  ${recent.length ? `<section class="section">${sectionHead('Ultime release', 'Le versioni appena uscite')}
-    ${recent.map((p, k) => `<a class="row-item press reveal" style="--i:${k + 3}" href="#/p/${encodeURIComponent(p.id)}" data-origin="recent">${icon(p, 54, 'recent')}
-      <div class="mid"><div class="title-m ellipsis">${esc(p.name)}</div><div class="body-s muted ellipsis">${esc(p.description)}</div></div>
-      <div class="end"><div class="label-m gold">${svg('release')}${esc(p.release.tag)}</div><div class="label-s muted">${relativeDate(p.release.date)}</div></div></a>`).join('')}</section>` : ''}
-  ${c.categories.map((cat) => `<section class="section">${sectionHead(cat.title, cat.subtitle, 'Vedi tutti', `#/esplora?cat=${cat.id}`)}
-    <div class="hscroll">${c.projects.filter((p) => p.category === cat.id).map((p, k) => tile(p, `row-${cat.id}`, k)).join('')}</div></section>`).join('')}
-  ${c.gists.length ? `<a class="card press" href="#/gist" style="display:flex;align-items:center;gap:14px;margin:32px 20px 0">
-    <span style="width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--surface-higher);border:1px solid var(--line-strong);color:var(--primary)">${svg('code', 'i')}</span>
-    <span style="flex:1"><span class="title-m" style="display:block">Gist e script</span><span class="body-s muted">${c.gists.length} piccoli strumenti pronti da usare</span></span><span class="gold">${svg('arrow', 'i')}</span></a>` : ''}
-  <footer class="footer"><img src="assets/ff-mark.png" alt=""><p class="body-s muted">Fatto con cura da ${esc(c.owner.name)}</p>
-    <p class="label-s" style="color:color-mix(in srgb, var(--muted) 60%, transparent)">Catalogo aggiornato ${relativeDate(c.generatedAt)}</p></footer>`;
-}
-
-function feat(p) {
-  const shot = p.screenshots[0];
-  const bg = shot ? `<img class="bg" src="${esc(shot)}" alt="" loading="lazy">` : `${p.icon ? `<img class="bg blur" src="${esc(p.icon)}" alt="" loading="lazy">` : ''}<div class="glow"></div>`;
-  return `<a class="feat" href="#/p/${encodeURIComponent(p.id)}" data-accent="${esc(p.icon || '')}">${bg}<div class="scrim"></div><div class="halo"></div>
-    <span class="pill top" style="--c:var(--secondary)">${esc((CAT_LABEL[p.category] || p.category).toUpperCase())}</span>
-    <div class="bottom"><div class="row">${icon(p, 62, 'featured')}<div><div class="headline-m ellipsis">${esc(p.name)}</div><span style="color:var(--secondary)">${platformRow(p.platforms)}</span></div></div>
-      <p class="body-m clamp2" style="margin-top:12px;color:color-mix(in srgb, var(--text) 82%, transparent)">${esc(p.description)}</p>
-      <div class="row" style="margin-top:14px">${p.release ? `<span class="pill" style="--c:var(--accent,var(--primary))">${esc(p.release.tag)}</span>` : ''}<span style="flex:1"></span><span class="cta">Scopri${svg('arrow')}</span></div></div></a>`;
-}
-
-function tile(p, origin, k) {
-  return `<a class="tile press reveal" style="--i:${k}" href="#/p/${encodeURIComponent(p.id)}" data-accent="${esc(p.icon || '')}">
-    <div class="wrap">${icon(p, 104, origin)}</div><div class="title-s name ellipsis">${esc(p.name)}</div>
-    <div class="meta">${platformRow(p.platforms, 12)}${p.release ? `<span class="label-s muted ellipsis">${esc(p.release.tag)}</span>` : ''}</div></a>`;
-}
-
-function wireHome() {
-  // Conteggio animato dei numeri.
-  $$('[data-count]').forEach((el) => {
-    const target = Number(el.dataset.count);
-    const start = performance.now() + (state.splashDone ? 300 : 1300);
-    const step = (t) => {
-      const k = Math.min(1, Math.max(0, (t - start) / 1400));
-      el.textContent = Math.round(target * (1 - Math.pow(1 - k, 3)));
-      if (k < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-  });
-  $$('[data-accent]').forEach((el) => applyAccent(el, el.dataset.accent));
-  const car = $('#carousel');
-  if (!car) return;
-  const cards = $$('.feat', car);
-  const dots = $$('#dots i');
-  // Carosello 3D: rotazione, scala e parallasse in base alla distanza dal centro.
-  const update = () => {
-    const mid = car.scrollLeft + car.clientWidth / 2;
-    let best = 0, bestD = Infinity;
-    cards.forEach((card, k) => {
-      const center = card.offsetLeft + card.offsetWidth / 2;
-      const off = (center - mid) / (card.offsetWidth + 14);
-      const a = Math.min(1, Math.abs(off));
-      card.style.transform = `rotateY(${-off * 16}deg) scale(${1 - 0.14 * a})`;
-      card.style.opacity = 1 - 0.45 * a;
-      card.style.setProperty('--px', `${-off * 90}px`);
-      card.style.setProperty('--active', String(1 - a));
-      if (Math.abs(off) < bestD) { bestD = Math.abs(off); best = k; }
-    });
-    dots.forEach((d, k) => d.classList.toggle('on', k === best));
-    $('#car-prev').disabled = best === 0;
-    $('#car-next').disabled = best === cards.length - 1;
-    return best;
-  };
-  const goTo = (k) => car.scrollTo({ left: cards[k].offsetLeft - (car.clientWidth - cards[k].offsetWidth) / 2, behavior: 'smooth' });
-  car.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
-  update();
-  let timer;
-  const auto = () => {
-    clearTimeout(timer);
-    timer = setTimeout(() => {
-      if (!document.body.contains(car)) return;
-      goTo((update() + 1) % cards.length);
-      auto();
-    }, 5200);
-  };
-  car.addEventListener('pointerdown', () => clearTimeout(timer));
-  car.addEventListener('pointerup', auto);
-  $('#car-prev').addEventListener('click', () => { goTo(Math.max(0, update() - 1)); auto(); });
-  $('#car-next').addEventListener('click', () => { goTo(Math.min(cards.length - 1, update() + 1)); auto(); });
-  auto();
-}
-
-// ---------- Esplora ----------
 const SORTS = ['Aggiornati', 'A-Z', 'Stelle'];
 function results() {
   const q = state.query.trim().toLowerCase();
@@ -466,47 +204,6 @@ function results() {
   if (state.sort === 2) list = list.sort((a, b) => b.stars - a.stars);
   return list;
 }
-function explore() {
-  const c = state.catalog;
-  return `<div class="page-head"><h1 class="display-s">Esplora</h1><p class="body-m muted">Cerca tra ${c.projects.length} progetti</p></div>
-  <label class="search ${state.query ? 'has' : ''}">${svg('search')}<input id="q" type="search" placeholder="App, giochi, linguaggi…" value="${esc(state.query)}" autocomplete="off"><button id="clear" aria-label="Cancella">${svg('close', 'clear')}</button></label>
-  <div class="chips" style="margin-top:14px" id="cats"><button class="chip ${state.category ? '' : 'on'}" data-cat="">Tutti</button>${c.categories.map((cat) => `<button class="chip ${state.category === cat.id ? 'on' : ''}" data-cat="${cat.id}">${svg(CAT_ICON[cat.id] || 'widgets')}${esc(cat.title)}</button>`).join('')}</div>
-  <div class="chips" style="margin-top:8px" id="plats">${Object.entries(PLATFORM).map(([k, [l, ic]]) => `<button class="chip ${state.platform === k ? 'on' : ''}" data-plat="${k}">${svg(ic)}${l}</button>`).join('')}</div>
-  <div class="result-bar"><span class="label-l muted" id="count"></span><button class="sort press" id="sort">${svg('sort')}<span class="label-l">${SORTS[state.sort]}</span></button></div>
-  <div id="results"></div>`;
-}
-function renderResults() {
-  const list = results();
-  $('#count').textContent = list.length === 1 ? '1 risultato' : `${list.length} risultati`;
-  $('#results').innerHTML = list.length ? list.map((p, k) => `<a class="x-row press" style="--i:${k}" href="#/p/${encodeURIComponent(p.id)}">${icon(p, 64, 'explore')}
-    <div class="mid"><div style="display:flex;align-items:center;gap:6px"><span class="title-m ellipsis">${esc(p.name)}</span>${p.stars ? `<span class="star">${svg('star')}${p.stars}</span>` : ''}</div>
-    <div class="body-s muted clamp2">${esc(p.description)}</div>
-    <div class="meta">${platformRow(p.platforms, 13)}${p.language ? `<span class="label-s muted">${esc(p.language)}</span>` : ''}${p.release ? `<span class="pill">${esc(p.release.tag)}</span>` : ''}</div></div></a>`).join('')
-    : `<div class="empty"><div class="bubble">${svg('searchOff')}</div><div class="title-l">Nessun progetto trovato</div><p class="body-m muted">Prova con un'altra parola o togli un filtro</p></div>`;
-}
-function wireExplore() {
-  renderResults();
-  const q = $('#q');
-  q.addEventListener('input', () => { state.query = q.value; q.parentNode.classList.toggle('has', !!q.value); renderResults(); });
-  $('#clear').addEventListener('click', (e) => { e.preventDefault(); q.value = ''; q.dispatchEvent(new Event('input')); q.focus(); });
-  $('#cats').addEventListener('click', (e) => {
-    const b = e.target.closest('[data-cat]'); if (!b) return;
-    state.category = b.dataset.cat && state.category !== b.dataset.cat ? b.dataset.cat : null;
-    $$('#cats .chip').forEach((x) => x.classList.toggle('on', (x.dataset.cat || null) === state.category));
-    history.replaceState(null, '', `#/esplora?cat=${state.category || ''}`);
-    state.route = location.hash;
-    renderResults();
-  });
-  $('#plats').addEventListener('click', (e) => {
-    const b = e.target.closest('[data-plat]'); if (!b) return;
-    state.platform = state.platform === b.dataset.plat ? null : b.dataset.plat;
-    $$('#plats .chip').forEach((x) => x.classList.toggle('on', x.dataset.plat === state.platform));
-    renderResults();
-  });
-  $('#sort').addEventListener('click', () => { state.sort = (state.sort + 1) % SORTS.length; $('#sort span').textContent = SORTS[state.sort]; renderResults(); });
-}
-
-// ---------- Gist ----------
 const KW = /\b(echo|set|if|else|goto|call|exit|for|do|in|not|exist|pause|rem|setlocal|endlocal|start|choice|errorlevel|cls|title)\b/gi;
 function highlight(line) {
   const t = line.trimStart();
@@ -549,7 +246,7 @@ async function onGistClick(e) {
   const toggle = e.target.closest('[data-toggle]');
   if (copy) {
     try {
-      const text = await (await fetch(copy.dataset.copy)).text();
+      const response = await fetch(copy.dataset.copy); if (!response.ok) throw Error(); const text = await response.text();
       await navigator.clipboard.writeText(text);
       toast(`${copy.dataset.name} copiato negli appunti`);
     } catch { toast('Copia non riuscita: sei offline?'); }
@@ -606,154 +303,13 @@ function pickAsset(assets = []) {
   return a || (assets[0] ? { asset: assets[0], label: 'Scarica' } : null);
 }
 
-// ---------- Le tue app ----------
-function apps() {
-  const list = myAppList();
-  const updates = list.filter(hasUpdate);
-  const rest = list.filter((p) => !hasUpdate(p));
-  const row = (p, k) => {
-    const dl = pickAsset(p.release?.assets)?.asset;
-    const action = hasUpdate(p) && dl ? `<a class="btn press small" href="${esc(dl.url)}" data-update="${esc(p.id)}">Aggiorna</a>`
-      : p.webUrl ? `<a class="btn ghost press small" href="${esc(p.webUrl)}" target="_blank" rel="noopener">Apri</a>`
-        : '<span class="label-m gold">Aggiornata</span>';
-    const sub = hasUpdate(p) ? `<span class="gold">${esc(state.myApps[p.id])} → ${esc(p.release.tag)}</span>`
-      : p.release ? `Versione ${esc(p.release.tag)}` : 'Web app';
-    return `<div class="row-item my-app reveal" style="--i:${k}"><a class="press" href="#/p/${encodeURIComponent(p.id)}">${icon(p, 54, 'apps')}</a>
-      <a class="mid press" href="#/p/${encodeURIComponent(p.id)}"><div class="title-m ellipsis">${esc(p.name)}</div><div class="body-s muted ellipsis">${sub}</div></a>
-      <div class="end">${action}</div></div>`;
-  };
-  return `<header class="page-head"><h1 class="display-s">Le tue app</h1><p class="body-m muted">Le app scaricate da questo browser</p>
-    <button class="btn ghost press" id="check" style="width:100%;margin-top:16px">${svg('refresh')}Controlla aggiornamenti</button></header>
-    ${list.length ? '' : `<div class="empty"><div class="bubble">${svg('apps')}</div><div class="title-l">Nessuna app scaricata</div>
-      <p class="body-m muted" style="margin:6px 32px 18px">Scarica un'app dal catalogo: la ritroverai qui, con gli aggiornamenti.</p><a class="btn press" href="#/esplora">${svg('search')}Esplora le app</a></div>`}
-    ${updates.length ? `<section class="section">${sectionHead('Aggiornamenti', updates.length === 1 ? '1 app da aggiornare' : `${updates.length} app da aggiornare`)}${updates.map(row).join('')}</section>` : ''}
-    ${rest.length ? `<section class="section">${sectionHead('Scaricate', rest.length === 1 ? '1 app' : `${rest.length} app`)}${rest.map(row).join('')}</section>` : ''}`;
-}
-function wireApps() {
-  $('#check').addEventListener('click', async () => {
-    const c = await loadCatalog();
-    if (!c) return toast("Sei offline: mostro l'ultimo catalogo salvato");
-    setCatalog(c);
-    const n = state.catalog.projects.filter(hasUpdate).length;
-    toast(n ? (n === 1 ? '1 aggiornamento disponibile' : `${n} aggiornamenti disponibili`) : 'Tutte le app sono aggiornate');
-    render();
-  });
-  $$('[data-update]').forEach((a) => a.addEventListener('click', () => {
-    const p = state.catalog.projects.find((x) => x.id === a.dataset.update);
-    remember(p, p.release.tag);
-    setTimeout(() => render(), 300);
-  }));
-}
-
-// ---------- Info ----------
-function info() {
-  const c = state.catalog;
-  const l = state.latest;
-  const status = (ic, color, title, sub) => `<div class="status"><span class="ic" style="--c:${color}">${svg(ic)}</span><div><div class="title-m">${esc(title)}</div><div class="body-s muted">${esc(sub)}</div></div></div>`;
-  const update = l?.apk
-    ? `${status('phoneDl', 'var(--primary)', `App Android ${l.version}`, `Versione nativa con aggiornamenti in-app · ${size(l.size)}`)}
-       <a class="btn" style="width:100%;margin-top:14px" href="${esc(l.apk)}">${svg('download')}Scarica l'APK</a>`
-    : `${status('check', 'var(--success)', 'Sei aggiornato', 'La versione web è sempre l\'ultima')}
-       <a class="btn ghost" style="width:100%;margin-top:14px" href="https://github.com/${REPO}/releases">${svg('release')}Release su GitHub</a>`;
-  const link = (ic, t, s, href, attrs = '') => `<a class="link-row press" href="${href}" ${attrs}>${svg(ic)}<div><div class="title-s">${esc(t)}</div><div class="body-s muted">${esc(s)}</div></div>${svg('arrow')}</a>`;
-  const hidden = state.unlocked
-    ? `${status('unlock', 'var(--success)', 'Contenuti nascosti visibili', 'Li trovi nel catalogo insieme agli altri')}
-       <button class="btn ghost press" id="lock" style="width:100%;margin-top:14px">${svg('lock')}Nascondi di nuovo</button>`
-    : `${status('lock', 'var(--primary)', 'Contenuti nascosti', 'Inserisci il PIN per mostrarli')}
-       <form id="pin-form" class="pin-form"><input id="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="12" placeholder="PIN" aria-label="PIN">
-       <button class="btn press" type="submit">${svg('unlock')}Sblocca</button></form>`;
-  const theme = store('theme') || 'auto';
-  const themes = `${status('palette', 'var(--primary)', 'Tema', 'Automatico segue il sistema')}
-       <div class="chips" style="margin-top:14px">${[['auto', 'Automatico'], ['light', 'Chiaro'], ['dark', 'Scuro']].map(([k, label]) => `<button class="chip press ${theme === k ? 'on' : ''}" data-theme-choice="${k}">${label}</button>`).join('')}</div>`;
-  return `<div class="info">
-    <button class="round press info-back" id="info-back" aria-label="Indietro">${svg('back')}</button>
-    <div class="orbit reveal" style="--i:0"><span class="glow"></span>
-      <svg class="rings" viewBox="0 0 150 150"><g class="r1" fill="none" stroke-width="1.5" stroke-linecap="round"><path d="M75 10 A65 65 0 0 1 136 52" style="stroke:var(--primary)"/><path d="M75 140 A65 65 0 0 1 22 112" style="stroke:var(--line-strong)"/></g>
-      <g class="r2" fill="none" stroke-width="1.5" stroke-linecap="round"><path d="M75 24 A51 51 0 0 1 124 62" style="stroke:color-mix(in srgb, var(--secondary) 60%, transparent)"/></g></svg>
-      <div class="box"><img src="assets/ff-mark.png" alt=""></div></div>
-    <h1 class="display-s reveal" style="--i:1;margin-top:18px">Dueffe Home</h1>
-    <p class="body-m muted reveal" style="--i:2">Versione web${state.version ? ` ${esc(state.version)}` : ''}</p>
-    <div class="card reveal" style="--i:3;margin-top:26px">${update}</div>
-    <div class="card reveal" style="--i:3;margin-top:16px">${themes}</div>
-    <div class="card reveal" style="--i:4;margin-top:16px"><div class="owner"><span class="ff-badge"><img src="assets/ff-mark.png" alt=""></span><div><div class="title-l">${esc(c.owner.name)}</div><div class="body-s muted">@${esc(c.owner.login)} su GitHub</div></div></div></div>
-    <div class="stack reveal" style="--i:5;margin-top:16px">
-      ${link('person', 'Profilo GitHub', 'Tutti i repository', esc(c.owner.url), 'target="_blank" rel="noopener"')}
-      ${link('code', 'Codice di Dueffe Home', 'Repository pubblica', `https://github.com/${REPO}`, 'target="_blank" rel="noopener"')}
-      ${link('android', 'App per Android', 'Ultima release su GitHub', `https://github.com/${REPO}/releases/latest`, 'target="_blank" rel="noopener"')}
-      ${link('refresh', 'Aggiorna il catalogo', `Ultimo aggiornamento ${relativeDate(c.generatedAt)}`, '#/info', 'id="refresh"')}
-    </div>
-    <div class="card reveal" style="--i:6;margin-top:16px">${hidden}</div>
-    <p class="body-s" style="color:var(--muted);opacity:.75;margin-top:24px">Il catalogo si rigenera ogni giorno da GitHub: nuovi progetti, release e gist compaiono da soli.</p></div>`;
-}
-function wireInfo() {
-  $('#info-back').addEventListener('click', () => (state.infoFrom ? history.back() : navigate('#/')));
-  $$('[data-theme-choice]').forEach((b) => b.addEventListener('click', () => {
-    store('theme', b.dataset.themeChoice === 'auto' ? null : b.dataset.themeChoice);
-    applyTheme();
-    render();
-  }));
-  $('#lock')?.addEventListener('click', () => { lock(); toast('Contenuti nascosti'); render(); });
-  $('#pin-form')?.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const input = $('#pin');
-    if (await unlock(input.value)) { toast('Contenuti nascosti sbloccati'); render(); } else {
-      input.value = '';
-      input.classList.remove('wrong'); void input.offsetWidth; input.classList.add('wrong');
-      toast('PIN non corretto');
-    }
-  });
-  $('#refresh')?.addEventListener('click', async (e) => {
-    e.preventDefault();
-    const c = await loadCatalog();
-    if (c) { setCatalog(c); toast('Catalogo aggiornato'); render(); } else toast("Sei offline: mostro l'ultimo catalogo salvato");
-  });
-}
-
-// ---------- Dettaglio ----------
 function cleanNotes(md) {
   return md.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/^#+\s*/gm, '').replace(/\*\*|__|`/g, '').replace(/\n{3,}/g, '\n\n').trim();
 }
 const LINK_ICON = { web: 'web', github: 'code', release: 'release', releases: 'release', issues: 'bug' };
-function detail(p) {
-  const c = state.catalog;
-  const origin = pendingShared?.dataset.icon?.split('/')[0] || 'detail';
-  const pick = pickAsset(p.release?.assets);
-  const dl = pick?.asset;
-  const primary = dl ? `<a class="btn press" href="${esc(dl.url)}" data-get="${esc(p.id)}">${svg('download')}${pick.label}</a>`
-    : p.webUrl ? `<a class="btn press" href="${esc(p.webUrl)}" target="_blank" rel="noopener">${svg('web')}Apri</a>`
-      : `<a class="btn press" href="${esc(p.repoUrl)}" target="_blank" rel="noopener">${svg('code')}Vedi su GitHub</a>`;
-  const secondary = dl && p.webUrl ? `<a class="btn ghost press" href="${esc(p.webUrl)}" target="_blank" rel="noopener">${svg('web')}Apri</a>`
-    : dl || p.webUrl ? `<a class="btn ghost press" href="${esc(p.repoUrl)}" target="_blank" rel="noopener">${svg('code')}GitHub</a>` : '';
-  const stats = [[p.release?.tag || '—', 'versione'], [p.stars, p.stars === 1 ? 'stella' : 'stelle'], [relativeDate(p.updatedAt) || '—', 'aggiornato']];
-  if (p.license) stats.push([p.license, 'licenza']);
-  const related = c.projects.filter((x) => x.category === p.category && x.id !== p.id).slice(0, 8);
-  return `<div class="detail" id="detail">
-    <div class="hero-bg">${p.screenshots[0] || p.icon ? `<img src="${esc(p.screenshots[0] || p.icon)}" alt="">` : ''}</div>
-    <div class="topbar" id="topbar"><button class="round press" id="back" aria-label="Indietro">${svg('back')}</button><span class="t title-l ellipsis">${esc(p.name)}</span><button class="round press" id="share" aria-label="Condividi">${svg('share')}</button></div>
-    <div class="hero">
-      <div class="top">${icon(p, 116, origin)}<div class="reveal" style="--i:1"><span class="pill" style="--c:var(--accent,var(--primary))">${esc((CAT_LABEL[p.category] || p.category).toUpperCase())}</span>
-        <h1 class="display-s" style="margin-top:8px">${esc(p.name)}</h1>${p.language ? `<p class="body-m muted">${esc(p.language)}</p>` : ''}</div></div>
-      <p class="body-l reveal" style="--i:2;margin-top:18px;color:color-mix(in srgb, var(--text) 86%, transparent)">${esc(p.description)}</p>
-      <div class="statsbar reveal" style="--i:3">${stats.map(([v, l]) => `<div><div class="title-m ellipsis">${esc(v)}</div><div class="label-s muted">${l}</div></div>`).join('')}</div>
-      <div class="reveal" style="--i:4;margin-top:18px"><span style="color:var(--secondary)">${platformRow(p.platforms, 18)}</span><div class="actions-row">${primary}${secondary}</div></div>
-    </div>
-    ${p.screenshots.length || p.video ? `<section class="section reveal" style="--i:5">${sectionHead('Anteprima', p.screenshots.length === 1 ? '1 immagine' : `${p.screenshots.length} immagini`)}
-      <div class="hscroll" style="gap:12px">${p.screenshots.map((s, k) => `<button class="shot press reveal" style="--i:${k}" data-shot="${k}"><img src="${esc(s)}" alt="Schermata ${k + 1}" loading="lazy" onload="this.classList.add('loaded');if(this.naturalWidth>this.naturalHeight)this.parentNode.classList.add('wide')"></button>`).join('')}
-      ${p.video ? `<a class="video-tile press" href="${esc(p.video)}" target="_blank" rel="noopener"><div><div class="play">${svg('play')}</div><span class="label-l">Guarda il video</span></div></a>` : ''}</div></section>` : ''}
-    ${p.about ? `<section class="section reveal" style="--i:6">${sectionHead('Informazioni')}<div class="pad"><p class="body-l about clamp4" id="about" style="color:color-mix(in srgb, var(--text) 85%, transparent)">${esc(p.about)}</p>
-      ${p.about.length > 220 ? `<button class="more" id="more" style="padding-left:0">Leggi tutto${svg('expand')}</button>` : ''}</div></section>` : ''}
-    ${p.features.length ? `<section class="section">${sectionHead('Cosa sa fare')}<div class="features">${p.features.map((f, k) => `<div class="reveal" style="--i:${k}"><i style="--i:${k}"></i><span class="body-m" style="color:color-mix(in srgb, var(--text) 88%, transparent)">${esc(f)}</span></div>`).join('')}</div></section>` : ''}
-    ${p.release ? `<section class="section">${sectionHead('Novità', `${p.release.name} · ${fullDate(p.release.date)}`)}<div class="card" style="margin:0 20px">
-      ${p.release.notes.trim() ? `<p class="body-m muted notes clamp" style="margin-bottom:14px;max-height:200px;overflow:hidden">${esc(cleanNotes(p.release.notes))}</p>` : ''}
-      ${p.release.assets.map((a) => `<a class="asset press" href="${esc(a.url)}" data-get="${esc(p.id)}">${svg('box')}<div><div class="title-s ellipsis">${esc(a.name)}</div><div class="body-s muted">${[size(a.size), a.downloads ? `${a.downloads} download` : ''].filter(Boolean).join(' · ')}</div></div>${svg('download')}</a>`).join('')}</div></section>` : ''}
-    <section class="section">${sectionHead('Link utili')}<div class="links">${p.links.map((l) => `<a class="link press" href="${esc(l.url)}" target="_blank" rel="noopener">${svg(LINK_ICON[l.type] || 'open')}<div><div class="title-s">${esc(l.label)}</div><div class="body-s muted ellipsis">${esc(l.url.replace('https://', ''))}</div></div>${svg('open')}</a>`).join('')}</div></section>
-    ${p.topics.length ? `<div class="topics">${p.topics.map((t) => `<span class="pill" style="--c:var(--muted)">#${esc(t)}</span>`).join('')}</div>` : ''}
-    ${related.length ? `<section class="section" style="margin-top:24px">${sectionHead('Potrebbe piacerti anche', CAT_LABEL[p.category])}<div class="hscroll">${related.map((r, k) => tile(r, 'related', k)).join('')}</div></section>` : ''}
-    <div style="height:40px"></div></div>`;
-}
-
-// Il catalogo si rigenera una volta al giorno: la release appena pubblicata si chiede direttamente a GitHub.
 async function refreshRelease(p) {
+  if (checked.has(p.id)) return;
+  checked.add(p.id);
   try {
     const r = await fetch(`https://api.github.com/repos/${p.repoUrl.replace('https://github.com/', '')}/releases/latest`, { cache: 'no-store' });
     if (!r.ok) return;
@@ -768,74 +324,6 @@ async function refreshRelease(p) {
     if (route.name === 'detail' && route.id === p.id) render(route, null, scrollY);
   } catch { /* offline o limite API: resta il catalogo */ }
 }
-
-function wireDetail(p) {
-  const root = $('#detail');
-  applyAccent(root, p.icon);
-  $$('[data-accent]', root).forEach((el) => applyAccent(el, el.dataset.accent));
-  $('#back').addEventListener('click', () => (history.length > 1 && state.cameFromApp ? history.back() : navigate('#/')));
-  $('#share').addEventListener('click', async () => {
-    // Sempre la scheda su GitHub Pages, anche se il sito è aperto da un altro indirizzo.
-    const url = `https://carellice.github.io/dueffe-home/#/p/${encodeURIComponent(p.id)}`;
-    if (navigator.share) navigator.share({ title: p.name, text: p.description, url }).catch(() => {});
-    else { await navigator.clipboard.writeText(url); toast('Link copiato negli appunti'); }
-  });
-  const more = $('#more');
-  more?.addEventListener('click', () => {
-    const a = $('#about');
-    const open = a.classList.toggle('clamp4') === false;
-    more.classList.toggle('open', open);
-    more.firstChild.textContent = open ? 'Mostra meno' : 'Leggi tutto';
-  });
-  refreshRelease(p);
-  // Ogni download finisce in "Le tue app", per accorgersi quando esce una versione nuova.
-  $$('[data-get]', root).forEach((a) => a.addEventListener('click', () => remember(p, p.release?.tag || 'web')));
-  $$('[data-shot]', root).forEach((b) => b.addEventListener('click', () => openViewer(p.screenshots, Number(b.dataset.shot))));
-  const bar = $('#topbar');
-  const onScroll = () => bar.classList.toggle('solid', scrollY > 420);
-  addEventListener('scroll', onScroll, { passive: true });
-  const bg = $('.hero-bg', root);
-  addEventListener('scroll', () => { if (bg) bg.style.transform = `translateY(${Math.min(scrollY, 600) * 0.5}px)`; }, { passive: true });
-}
-
-function openViewer(urls, start) {
-  const v = document.createElement('div');
-  v.className = 'viewer';
-  v.innerHTML = `<div class="track">${urls.map((u) => `<div class="slide"><img src="${esc(u)}" alt=""></div>`).join('')}</div>
-    <div class="bar"><button class="round press" data-close aria-label="Chiudi">${svg('close')}</button><span class="sp"></span><span class="count"></span></div>
-    <button class="round press nav-btn prev" aria-label="Precedente">${svg('left')}</button><button class="round press nav-btn next" aria-label="Successiva">${svg('right')}</button>
-    <div class="dots">${urls.map(() => '<i></i>').join('')}</div>`;
-  document.body.appendChild(v);
-  document.body.style.overflow = 'hidden';
-  const track = $('.track', v);
-  const go = (i) => track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' });
-  const sync = () => {
-    const i = Math.round(track.scrollLeft / track.clientWidth);
-    $('.count', v).textContent = `${i + 1} / ${urls.length}`;
-    $$('.dots i', v).forEach((d, k) => d.classList.toggle('on', k === i));
-    return i;
-  };
-  requestAnimationFrame(() => { track.scrollLeft = start * track.clientWidth; sync(); });
-  track.addEventListener('scroll', () => requestAnimationFrame(sync), { passive: true });
-  const close = () => { v.remove(); document.body.style.overflow = ''; removeEventListener('keydown', key); history.state?.viewer && history.back(); };
-  const key = (e) => { if (e.key === 'Escape') close(); if (e.key === 'ArrowRight') go(sync() + 1); if (e.key === 'ArrowLeft') go(sync() - 1); };
-  addEventListener('keydown', key);
-  $('[data-close]', v).addEventListener('click', close);
-  $('.prev', v).addEventListener('click', () => go(sync() - 1));
-  $('.next', v).addEventListener('click', () => go(sync() + 1));
-  $$('.slide img', v).forEach((img) => img.addEventListener('dblclick', () => img.classList.toggle('zoom')));
-  // Trascina verso il basso per chiudere.
-  let y0 = null;
-  track.addEventListener('touchstart', (e) => { y0 = e.touches.length === 1 ? e.touches[0].clientY : null; }, { passive: true });
-  track.addEventListener('touchmove', (e) => { if (y0 != null) { const dy = e.touches[0].clientY - y0; track.style.transform = `translateY(${dy}px)`; v.style.background = `rgba(0,0,0,${Math.max(0.3, 0.96 - Math.abs(dy) / 1400)})`; } }, { passive: true });
-  track.addEventListener('touchend', (e) => {
-    if (y0 == null) return;
-    const dy = e.changedTouches[0].clientY - y0;
-    if (Math.abs(dy) > 160) close(); else { track.style.transition = 'transform .4s cubic-bezier(.34,1.56,.64,1)'; track.style.transform = ''; v.style.background = ''; setTimeout(() => (track.style.transition = ''), 400); }
-    y0 = null;
-  });
-}
-
 // ---------- toast ----------
 let toastTimer;
 function toast(text) {
@@ -846,70 +334,311 @@ function toast(text) {
   toastTimer = setTimeout(() => t.classList.remove('on'), 2800);
 }
 
-// ---------- fondale animato ----------
-function aurora() {
-  const cv = $('#aurora');
-  const ctx = cv.getContext('2d');
-  const dpr = Math.min(devicePixelRatio || 1, 2);
-  const seed = (i) => { const v = Math.sin(i * 12.9898) * 43758.547; return v - Math.floor(v); };
-  const dust = Array.from({ length: 34 }, (_, i) => ({ x: seed(i * 3 + 1), y: seed(i * 7 + 2), s: 0.35 + seed(i * 11 + 3), r: 0.6 + seed(i * 5 + 4) * 1.8 }));
-  const resize = () => { cv.width = innerWidth * dpr; cv.height = innerHeight * dpr; };
-  addEventListener('resize', resize);
-  resize();
-  const blob = (x, y, r, color) => { const g = ctx.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, color); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(x - r, y - r, r * 2, r * 2); };
-  const frame = (t) => {
-    const a = ((t / 32000) % 1) * Math.PI * 2;
-    const w = cv.width, h = cv.height;
-    const s = (state.tab === 'home' && !state.route?.startsWith('#/p/') ? Math.min(scrollY, 900) : 900) * dpr;
-    const bw = Math.min(w, 700 * dpr);
-    const light = document.documentElement.dataset.theme === 'light';
-    ctx.fillStyle = light ? '#fffaf0' : '#050505';
-    ctx.fillRect(0, 0, w, h);
-    blob(w / 2 - bw / 2 + bw * (0.18 + 0.14 * Math.cos(a)), h * 0.06 + 50 * dpr * Math.sin(a * 2) - s * 0.2, bw * 0.95, 'rgba(255,184,0,0.22)');
-    blob(w / 2 - bw / 2 + bw * (0.95 + 0.08 * Math.sin(a)), h * (0.38 + 0.05 * Math.cos(a)) - s * 0.1, bw * 0.75, 'rgba(255,216,77,0.14)');
-    blob(w / 2 - bw / 2 + bw * (0.35 + 0.2 * Math.sin(a + 1.3)), h * (0.92 + 0.04 * Math.sin(a * 3)), bw * 1.05, 'rgba(138,90,0,0.12)');
-    const phase = a / (Math.PI * 2);
-    for (const d of dust) {
-      const y = (((d.y - phase * d.s) % 1) + 1) % 1;
-      const tw = 0.5 + 0.5 * Math.sin(a * 6 * d.s + d.x * 20);
-      // Sull'avorio il pulviscolo è d'oro scuro, sul nero avorio.
-      ctx.fillStyle = `rgba(${light ? '185,133,0' : '255,240,173'},${0.08 + 0.28 * tw * (1 - y * 0.6)})`;
-      ctx.beginPath();
-      ctx.arc(w * d.x + 14 * dpr * Math.sin(a * 2 + d.y * 9), h * y, d.r * dpr * 1.6, 0, Math.PI * 2);
-      ctx.fill();
-    }
-    if (!reduced) requestAnimationFrame(frame);
+const checked = new Set();
+const family = 'ecosistema-d';
+const link = p => `#/p/${encodeURIComponent(p.id)}`;
+const categoryLink = cat => `#/esplora?cat=${encodeURIComponent(cat)}`;
+const external = (url, label, cls = 'btn ghost') =>
+  `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener">${label}</a>`;
+const btn = (label, href, glyph = 'arrow') => `<a class="btn" href="${href}">${esc(label)}${svg(glyph)}</a>`;
+const heading = (title, sub = '') => `<div class="page-head"><h1>${esc(title)}</h1><p>${esc(sub)}</p></div>`;
+const section = (title, count, more = '') => `<div class="section-head"><h2>${esc(title)} ${count ? `<small>${count}</small>` : ''}</h2>${more}</div>`;
+const platforms = p => p.platforms.map(os => PLATFORM[os]?.[0] || os).join(' · ');
+const getFile = (p, file, label) => `<a data-get="${esc(p.id)}" class="btn" href="${esc(file.url)}">${svg('download')}${esc(label)}</a>`;
+
+function cards(projects) {
+  return `<div class="grid">${projects.map(p => `<a class="project" href="${link(p)}">
+    ${icon(p, 64, 'grid')}
+    <div><h3>${esc(p.name)}</h3><span class="meta">${esc(platforms(p))}${p.release ? ' · ' + esc(p.release.tag) : ''}</span></div>
+    ${svg('arrow', 'go')}<p>${esc(p.description)}</p>
+  </a>`).join('')}</div>`;
+}
+function home() {
+  const c = state.catalog;
+  const list = c.projects.filter(p => p.category === family).sort((a,b) => a.name.localeCompare(b.name, 'it'));
+  const other = c.projects.filter(p => p.category !== family);
+  const orbit = ['d-note','d-gallery','d-music','d-news','kanso','hommaterial'].map(id => list.find(p => p.id === id)).filter(Boolean);
+  return `<section class="hero">
+    <div class="intro"><span class="eyebrow"><i></i> DUEFFE · ${list.length} APP</span>
+      <h1>Ecosistema <em>D</em></h1>
+      <p>Ascolta un libro, prendi appunti o gestisci la casa. Scopri le app della famiglia D e scaricale da GitHub.</p>
+      <div class="actions">${btn('Esplora le app D', categoryLink(family))}
+      <a id="home-apk" class="textlink" href="${esc(state.latest?.apk || 'https://github.com/'+REPO+'/releases/latest')}">${svg('download')} Dueffe Home per Android</a></div>
+    </div>
+    <div class="art" aria-hidden="true"><div class="orbit"><b><img src="assets/ff-mark.png" alt=""></b>
+      ${orbit.map((p,i) => `<div style="--i:${i}">${icon(p, 66, 'orbit')}</div>`).join('')}</div></div>
+  </section>
+  ${section('Le app D', list.length, '<a href="#/esplora?cat=ecosistema-d" class="textlink">Filtra e ordina '+svg('sort')+'</a>')}
+  ${cards(list)}
+  ${section('Altri progetti',other.length,`<a href="#/esplora" class="textlink">Tutto il catalogo ${svg('arrow')}</a>`)}
+  <div class="categories">${c.categories.filter(k=>k.id!==family).map(k=>`<a class="category" href="${categoryLink(k.id)}">${svg(CAT_ICON[k.id] || 'widgets')} ${esc(k.title)} <small>${other.filter(p=>p.category===k.id).length}</small></a>`).join('')}</div>
+  ${cards(other.slice().sort((a,b)=>b.updatedAt.localeCompare(a.updatedAt)).slice(0,6))}`;
+}
+
+function explore() {
+  const options = (values, chosen) => values.map(([v,t]) => `<option value="${esc(v)}" ${v===chosen?'selected':''}>${esc(t)}</option>`).join('');
+  return `${heading('Catalogo', 'Cerca un’app, un gioco o uno strumento.')}
+    <div class="filters">
+      <label class="search">${svg('search')}<input id="query" type="search" placeholder="Cerca nel catalogo" aria-label="Cerca nel catalogo" value="${esc(state.query)}"></label>
+      <select id="category" aria-label="Categoria">${options([['','Tutte le categorie'],...state.catalog.categories.map(c=>[c.id,c.title])],state.category)}</select>
+      <select id="platform" aria-label="Piattaforma">${options([['','Tutte le piattaforme'],...Object.entries(PLATFORM).map(([v,t])=>[v,t[0]])],state.platform)}</select>
+      <select id="sort" aria-label="Ordina per">${options(SORTS.map((t,i)=>[i,t]),state.sort)}</select>
+    </div>
+    <div class="section-head"><span id="count" role="status"></span><button class="textlink" id="clear">Azzera filtri</button></div>
+    <div id="results"></div>`;
+}
+
+function filterResults(sync) {
+  state.query = $('#query').value;
+  state.category = $('#category').value;
+  state.platform = $('#platform').value;
+  state.sort = Number($('#sort').value);
+  const list = results();
+  $('#count').textContent = list.length === 1 ? '1 risultato' : `${list.length} risultati`;
+  $('#results').innerHTML = list.length ? cards(list) : '<div class="panel">Nessun risultato. Cambia la ricerca o azzera i filtri.</div>';
+  if (sync) {
+    const params = new URLSearchParams();
+    for (const [k,v] of Object.entries({cat:state.category, q:state.query, os:state.platform, sort:state.sort})) if (v) params.set(k,v);
+    state.route = '#/esplora' + (params.size ? '?' + params : '');
+    history.replaceState(history.state,'',state.route);
+  }
+}
+
+function apps() {
+  const saved = myAppList().sort((a,b)=> Number(hasUpdate(b))-Number(hasUpdate(a)));
+  return `${heading('Le tue app','Qui trovi i download avviati e le app web aperte da questo browser.')}
+    <div class="actions"><button id="refresh" class="btn ghost">${svg('refresh')} Controlla aggiornamenti</button>${btn('Cerca app','#/esplora')}</div>
+    ${saved.length ? `<div class="saved">${saved.map(p=>{
+      const pick = pickAsset(p.release?.assets);
+      return `<div class="panel row">
+        <a href="${link(p)}">${icon(p,52,'saved')}<div><h3>${esc(p.name)}</h3>
+        <span class="meta">${hasUpdate(p)?'Disponibile '+esc(p.release.tag):esc(state.myApps[p.id])}</span></div></a>
+        ${pick && hasUpdate(p)? getFile(p,pick.asset,'Aggiorna'):''}
+        <button data-remove="${esc(p.id)}" title="Rimuovi dalla lista" aria-label="Rimuovi ${esc(p.name)} dalla lista">${svg('close')}</button>
+      </div>`;
+    }).join('')}</div>`:'<p class="panel">Non hai ancora scaricato app da questo browser.</p>'}`;
+}
+
+function detail(p) {
+  const files = p.release?.assets || [];
+  const pick = pickAsset(files);
+  const others = state.catalog.projects.filter(q=>q.category===p.category && q.id!==p.id).slice(0,3);
+  const facts = [['Versione',p.release?.tag],['Piattaforme',platforms(p)],['Aggiornamento',fullDate(p.release?.date || p.updatedAt)],['Linguaggio',p.language],['Licenza',p.license],['Stelle GitHub',String(p.stars)]];
+  return `<div class="breadcrumbs"><button id="back" class="textlink">${svg('back')} Indietro</button>
+    <a href="${categoryLink(p.category)}">${esc(CAT_LABEL[p.category])}</a><button id="share" class="textlink">${svg('share')} Condividi</button></div>
+    <div class="detail">
+      <aside class="panel">${icon(p,100,'detail')}<h1>${esc(p.name)}</h1><p>${esc(p.description)}</p>
+        ${pick ? getFile(p,pick.asset,pick.label) : ''}
+        ${p.webUrl ? `<a class="btn ${pick?'ghost':''}" data-get="${esc(p.id)}" href="${esc(p.webUrl)}" target="_blank" rel="noopener">${svg('web')}Apri sul web</a>`:''}
+        ${external(p.repoUrl,svg('code')+' GitHub')}
+        <dl>${facts.filter(([,v])=>v).map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+      </aside>
+      <article>
+        ${p.screenshots.length ? `<h2>Schermate</h2><div class="shots">${p.screenshots.map((url,i)=>`<button data-shot="${i}" aria-label="Ingrandisci schermata ${i+1}"><img src="${esc(url)}" loading="lazy" alt=""></button>`).join('')}</div>`:''}
+        ${p.video ? external(p.video,svg('play')+'Guarda il video'):''}
+        ${p.about ? `<h2>Il progetto</h2><p class="pre">${esc(cleanNotes(p.about))}</p>`:''}
+        ${p.features.length ? `<h2>Funzioni</h2><ul>${p.features.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}
+        ${p.release ? `<h2>Novità · ${esc(p.release.tag)}</h2><p class="pre">${esc(cleanNotes(p.release.notes||''))}</p>
+          ${files.map(a=>`<a data-get="${esc(p.id)}" class="asset" href="${esc(a.url)}">${svg('download')}<span>${esc(a.name)}</span><small>${size(a.size)} · ${a.downloads} download</small></a>`).join('')}`:''}
+        <h2>Link utili</h2><div class="actions">${p.links.map(l=>external(l.url,svg(LINK_ICON[l.type]||'open')+esc(l.label))).join('')}</div>
+        <div class="pills">${p.topics.map(t=>`<a href="#/esplora?q=${encodeURIComponent(t)}">#${esc(t)}</a>`).join('')}</div>
+      </article>
+    </div>${others.length ? section('Nella stessa categoria')+cards(others):''}`;
+}
+
+
+function info() {
+  const c = state.catalog;
+  const apk = state.latest?.apk;
+  const theme = store('theme') || 'auto';
+  return `${heading('Dueffe Home', 'Versione web '+(state.version || ''))}
+    <div class="info">
+      <section class="panel"><h2>Aspetto</h2><p>Il tema automatico segue il dispositivo.</p>
+        <div class="actions">${[['auto','Automatico'],['light','Chiaro'],['dark','Scuro']].map(([key,title])=>`<button data-theme-choice="${key}" aria-pressed="${theme===key}" class="btn ${theme===key?'':'ghost'}">${title}</button>`).join('')}</div>
+      </section>
+      <section class="panel"><h2>App per Android</h2><p>Installa e aggiorna le app direttamente da Dueffe Home.</p>
+        ${btn(apk?'Scarica APK '+state.latest.version:'Apri le release',apk || `https://github.com/${REPO}/releases/latest`, 'download')}</section>
+      <section class="panel"><h2>Catalogo</h2><p>Aggiornato ${relativeDate(c.generatedAt)}</p>
+        <button id="refresh" class="btn ghost">${svg('refresh')} Aggiorna</button></section>
+      <section class="panel"><h2>Contenuti nascosti</h2>
+        ${state.unlocked ? '<button id="lock" class="btn ghost">Nascondi di nuovo</button>' :
+        `<form id="pin-form" class="actions"><input id="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="12" placeholder="PIN" aria-label="PIN" required>
+        <button class="btn" type="submit">${svg('unlock')}Sblocca</button></form>`}
+      </section>
+      <section class="panel"><h2>${esc(c.owner.name)}</h2><div class="actions">${external(c.owner.url,'Profilo GitHub')}${external('https://github.com/'+REPO,'Codice sorgente')}</div></section>
+      <section class="panel"><h2>Tastiera</h2><p><kbd>/</kbd> Cerca nel catalogo</p><p><kbd>←</kbd> <kbd>→</kbd> Sfoglia le schermate</p><p><kbd>Esc</kbd> Chiudi il visore o torna all’elenco</p></section>
+    </div>`;
+}
+
+const dialog = $('#viewer');
+let shots = [], index = 0;
+function slide(n) {
+  index = (n+shots.length)%shots.length;
+  const img = $('img',dialog);
+  img.classList.remove('zoom');
+  img.src = shots[index];
+  img.alt = 'Schermata '+(index+1);
+  $('output',dialog).textContent = `${index+1} / ${shots.length}`;
+}
+function viewShots(urls,start) {
+  shots = urls;
+  dialog.innerHTML = `<button aria-label="Chiudi" data-close>${svg('close')}</button>
+    <button aria-label="Precedente" data-prev>${svg('left')}</button>
+    <div class="stage"><img alt=""></div>
+    <button aria-label="Successiva" data-next>${svg('right')}</button><output></output>`;
+  slide(start);
+  dialog.showModal();
+  $('[data-close]').onclick = () => dialog.close();
+  $('[data-prev]').onclick = () => slide(index-1);
+  $('[data-next]').onclick = () => slide(index+1);
+  $('img',dialog).onclick = e => e.target.classList.toggle('zoom');
+  let startPoint;
+  dialog.ontouchstart = e => startPoint = e.touches.length===1 ? e.touches[0] : null;
+  dialog.ontouchend = e => {
+    if (!startPoint || $('.zoom', dialog)) return;
+    const dx=e.changedTouches[0].clientX-startPoint.clientX, dy=e.changedTouches[0].clientY-startPoint.clientY;
+    if (Math.abs(dx)>60 && Math.abs(dx)>Math.abs(dy)) slide(index-Math.sign(dx));
+    else if(dy>110) dialog.close();
   };
-  requestAnimationFrame(frame);
-  // Fermo (movimento ridotto), lo sfondo si ridisegna solo quando cambia il tema.
-  if (reduced) addEventListener('themechange', () => requestAnimationFrame(frame));
 }
 
-// ---------- avvio ----------
-function splash() {
-  const s = $('#splash');
-  const done = () => { s.classList.add('gone'); state.splashDone = true; };
-  if (reduced || sessionStorage.getItem('splash')) { done(); return; }
-  sessionStorage.setItem('splash', '1');
-  // Tempi dimezzati, come nell'app: l'apertura dura circa un secondo e mezzo.
-  setTimeout(() => s.classList.add('out'), 1075);
-  setTimeout(done, 1075 + 430);
+function updateThemeButton() {
+  const light = document.documentElement.dataset.theme === 'light';
+  $('#theme').title = light ? 'Attiva tema scuro' : 'Attiva tema chiaro';
+  $('#theme').setAttribute('aria-label',$('#theme').title);
+  $('#theme').innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${light?'<path d="M20.5 15.1A9 9 0 0 1 8.9 3.5a9 9 0 1 0 11.6 11.6Z"/>':'<circle cx="12" cy="12" r="5"/><path stroke="currentColor" stroke-width="2" d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/>'}</svg>`;
+}
+function setTheme(value) {
+  store('theme',value==='auto'?null:value);
+  applyTheme();
+  if (state.tab==='info') { render(); $(`[data-theme-choice="${value}"]`)?.focus({preventScroll:true}); }
+}
+function find() {
+  if (state.tab === 'explore') {
+    $('#query').select();
+    $('#query').focus();
+  } else {
+    state.focusSearch=true;
+    location.hash='#/esplora';
+  }
+}
+function back() {
+  if (history.state?.internal) history.back();
+  else location.hash='#/';
 }
 
-document.addEventListener('click', (e) => {
-  const a = e.target.closest('a[href^="#/p/"]');
-  if (a) { pendingShared = $('[data-icon]', a); state.cameFromApp = true; }
+function render(route = parseRoute(), prev = null, top = scrollY) {
+  const c = state.catalog;
+  const view = $('#view');
+  if (!c) {
+    view.innerHTML = '<div class="panel">Catalogo non disponibile. <button id="refresh">Riprova</button></div>';
+    return;
+  }
+  state.tab=route.name;
+  state.route=location.hash || '#/';
+  state.project=c.projects.find(p=>p.id===route.id);
+  const p=state.project;
+  if (route.name==='explore') {
+    const params=new URLSearchParams(location.hash.split('?')[1]||'');
+    state.category=params.get('cat');
+    state.query=params.get('q')||'';
+    state.sort=Number(params.get('sort'))||0;
+    state.platform=params.get('os');
+  }
+  const pages = {home, explore, apps, info, gist, detail:()=>p?detail(p):heading('Progetto non disponibile')+btn('Catalogo','#/esplora')};
+  view.innerHTML=pages[route.name]();
+  document.title=($('h1',view)?.textContent || 'Catalogo')+' · Dueffe Home';
+  for(const a of $$('#nav a, #about')) {
+    if((a.dataset.tab||'info')===route.name) a.setAttribute('aria-current','page');
+    else a.removeAttribute('aria-current');
+  }
+  if(route.name==='explore') {
+    filterResults(false);
+    $('#query').oninput=()=>filterResults(true);
+    for(const element of $$('.filters select')) element.onchange=()=>filterResults(true);
+    $('#clear').onclick=()=>{history.replaceState(history.state,'','#/esplora');render();$('#query').focus();};
+  }
+  if(route.name==='detail' && p) refreshRelease(p);
+  if(prev!==null) {
+    view.focus({preventScroll:true});
+    const old = state.returnFocus?.[state.route];
+    if(old) $$('a',view).find(a=>a.getAttribute('href')===old)?.focus({preventScroll:true});
+  }
+  if (state.focusSearch && $('#query')) { $('#query').focus({preventScroll:true}); state.focusSearch=false; }
+  window.scrollTo({top,behavior:'instant'});
+}
+
+function onRoute(event) {
+  if(dialog.open) dialog.close();
+  const previous = state.route;
+  if(previous) state.scroll[previous]=scrollY;
+  const route=location.hash||'#/';
+  if (event && !history.state && previous) history.replaceState({internal:true},'');
+  render(parseRoute(), previous||'', state.scroll[route]||0);
+}
+$('#view').addEventListener('click',async e=>{
+  const button=e.target.closest('button,a');
+  if(!button) return;
+  const d=button.dataset;
+  if(button.getAttribute('href')?.startsWith('#/p/')) {
+    state.returnFocus ||= {};
+    state.returnFocus[state.route]=button.getAttribute('href');
+  }
+  if(d.get) {
+    const p=state.catalog.projects.find(p=>p.id===d.get);
+    if(p) remember(p,button.href===p.webUrl?'web':p.release?.tag||'web');
+    if(state.tab==='apps') setTimeout(()=>render(),350);
+  }
+  if(d.remove) {
+    delete state.myApps[d.remove]; store('myApps',JSON.stringify(state.myApps));updateAppsDot();render();
+    toast('Rimossa dalla lista di questo browser');
+  }
+  if(d.themeChoice) setTheme(d.themeChoice);
+  if(d.shot!==undefined) viewShots(state.project.screenshots,Number(d.shot));
+  if(button.id==='back') back();
+  if(button.id==='lock') {lock();render();}
+  if(button.id==='share') {
+    try {
+      if(navigator.share) await navigator.share({title:state.project.name,url:location.href});
+      else {await navigator.clipboard.writeText(location.href);toast('Link copiato');}
+    } catch (error) {if(error.name!=='AbortError')toast('Copia il link dalla barra degli indirizzi');}
+  }
+  if(button.id==='refresh') {
+    button.disabled=true;
+    const c=await loadCatalog();
+    if(c){setCatalog(c);render();toast('Catalogo aggiornato');}
+    else {button.disabled=false;toast('Verifica la connessione');}
+  }
 });
-addEventListener('hashchange', onRoute);
-
-(async function start() {
-  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-  $('#view').addEventListener('click', onGistClick);
-  aurora();
-  splash();
-  const [catalog] = await Promise.all([loadCatalog(), loadVersion()]);
-  setCatalog(catalog);
-  if (!catalog) { $('#view').innerHTML = '<div class="empty"><div class="title-l">Catalogo non disponibile</div><p class="body-m muted">Controlla la connessione e ricarica.</p></div>'; return; }
-  onRoute();
-  loadLatest();
-})();
+$('#view').addEventListener('submit',async e=>{
+  if(e.target.id!=='pin-form')return;
+  e.preventDefault();
+  const input=$('#pin');
+  if(await unlock(input.value)){render();toast('Contenuti sbloccati');}
+  else {input.value='';input.focus();toast('PIN non corretto');}
+});
+$('#view').addEventListener('click',onGistClick);
+$('#find').innerHTML=svg('search')+'<kbd>/</kbd>';
+$('#find').onclick=find;
+$('#about').innerHTML=svg('info');
+$('#theme').onclick=()=>setTheme(document.documentElement.dataset.theme==='light'?'dark':'light');
+$('.skip').onclick=e=>{e.preventDefault();$('#view').focus();};
+addEventListener('themechange',updateThemeButton);
+updateThemeButton();
+addEventListener('keydown',e=>{
+  if(dialog.open) {
+    if(e.key==='ArrowRight') slide(index+1);
+    if(e.key==='ArrowLeft') slide(index-1);
+    return;
+  }
+  if(e.target.matches('input,select,textarea')) {
+    if(e.key==='Escape') e.target.blur();
+    return;
+  }
+  if(e.key==='/' || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase()==='k')) {e.preventDefault();find();}
+  if(e.key==='Escape' && state.tab==='detail') back();
+});
+history.scrollRestoration='manual';
+addEventListener('hashchange',onRoute);
+loadVersion();
+loadCatalog().then(c=>{setCatalog(c);onRoute();loadLatest();});

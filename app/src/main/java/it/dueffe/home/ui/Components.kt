@@ -146,6 +146,8 @@ fun Modifier.shimmer(): Modifier = composed {
 
 // ---------- Elementi di base ----------
 
+private val familyIcons = setOf("arcade-classici","chiarella","d-gallery","d-music","d-news","d-note","declutty","easy-crypt","hommaterial","IPTVISION","kanso","slideshower","Vuppienne")
+
 @Composable
 fun ProjectIcon(project: Project, size: Dp, modifier: Modifier = Modifier, corner: Dp = size * 0.27f) {
     val shape = RoundedCornerShape(corner)
@@ -155,7 +157,7 @@ fun ProjectIcon(project: Project, size: Dp, modifier: Modifier = Modifier, corne
     ) {
         if (project.icon != null) {
             SubcomposeAsyncImage(
-                model = project.icon,
+                model = if (project.category == "ecosistema-d" && project.id in familyIcons) "file:///android_asset/family/${project.id}.png" else project.icon,
                 contentDescription = null,
                 contentScale = ContentScale.Fit,
                 modifier = Modifier.fillMaxSize(),
@@ -180,7 +182,7 @@ private fun Monogram(project: Project, size: Dp) {
         Text(
             project.name.trim().take(1).uppercase(),
             fontFamily = DisplayFont, fontWeight = FontWeight.ExtraBold,
-            fontSize = (size.value * 0.46f).sp, color = DF.Text,
+            fontSize = (size.value * 0.46f).sp, color = Color(0xFFFFFAF0),
         )
     }
 }
@@ -211,7 +213,7 @@ fun DfChip(
     icon: ImageVector? = null,
     onClick: () -> Unit,
 ) {
-    val bg by animateColorAsState(if (selected) DF.Primary else DF.Surface, tween(260), label = "chipBg")
+    val bg by animateColorAsState(if (selected) DF.Fill else DF.Surface, tween(260), label = "chipBg")
     val fg by animateColorAsState(if (selected) DF.OnPrimary else DF.Text, tween(260), label = "chipFg")
     val border by animateColorAsState(if (selected) DF.Primary else DF.Line, tween(260), label = "chipBorder")
     Row(
@@ -240,13 +242,13 @@ fun GoldButton(
     onClick: () -> Unit,
 ) {
     val shape = RoundedCornerShape(if (dense) 14.dp else 18.dp)
-    val onAccent = if (luminance(accent) > 0.45f) DF.OnPrimary else DF.Text
+    val onAccent = if (DF.light) DF.OnPrimary else if (luminance(accent) > 0.45f) DF.OnPrimary else DF.Text
     Row(
         modifier
             .pressScale(0.95f, onClick)
             .clip(shape)
             .then(
-                if (filled) Modifier.background(Brush.linearGradient(listOf(accent, lerpColor(accent, DF.PrimaryStrong, 0.35f))))
+                if (filled) Modifier.background(Brush.linearGradient(if (DF.light) listOf(DF.Fill, DF.FillEnd) else listOf(accent, lerpColor(accent, DF.PrimaryStrong, 0.35f))))
                 else Modifier.background(DF.Surface).border(1.dp, DF.LineStrong, shape),
             )
             .then(if (dense) Modifier.padding(horizontal = 8.dp, vertical = 9.dp) else Modifier.padding(horizontal = 18.dp, vertical = 14.dp)),
@@ -343,6 +345,7 @@ fun VerticalGap(h: Dp) = Spacer(Modifier.height(h))
 
 @Composable
 fun rememberAccent(url: String?): Color {
+    if (DF.light) return DF.Primary
     val context = LocalContext.current
     var color by remember(url) { mutableStateOf(DF.Primary) }
     LaunchedEffect(url) {

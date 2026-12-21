@@ -129,9 +129,9 @@ fun DetailScreen(opened: Opened, catalog: Catalog, vm: AppViewModel, scopes: Sha
                             p.screenshots.firstOrNull() ?: p.icon, null, contentScale = ContentScale.Crop,
                             modifier = Modifier.fillMaxSize()
                                 .then(if (Build.VERSION.SDK_INT >= 31) Modifier.blur(60.dp) else Modifier)
-                                .graphicsLayer { alpha = if (Build.VERSION.SDK_INT >= 31) 0.55f else 0.12f },
+                                .graphicsLayer { alpha = if (DF.light) 0.055f else if (Build.VERSION.SDK_INT >= 31) 0.55f else 0.12f },
                         )
-                        Box(Modifier.fillMaxSize().background(Brush.radialGradient(listOf(accent.copy(alpha = 0.35f), Color.Transparent), radius = 900f)))
+                        Box(Modifier.fillMaxSize().background(Brush.radialGradient(listOf(accent.copy(alpha = if (DF.light) 0.06f else 0.35f), Color.Transparent), radius = 900f)))
                         Box(Modifier.fillMaxSize().background(Brush.verticalGradient(listOf(Color.Transparent, DF.Bg))))
                     }
                     Column(Modifier.statusBarsPadding().padding(top = 70.dp).padding(horizontal = 20.dp)) {
@@ -356,7 +356,7 @@ private fun VideoTile(onClick: () -> Unit) {
         val b = breathing(1600)
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
             Box(
-                Modifier.size(64.dp).graphicsLayer { scaleX = 1f + 0.08f * b; scaleY = 1f + 0.08f * b }.clip(CircleShape).background(DF.Primary),
+                Modifier.size(64.dp).graphicsLayer { scaleX = 1f + 0.08f * b; scaleY = 1f + 0.08f * b }.clip(CircleShape).background(DF.Fill),
                 contentAlignment = Alignment.Center,
             ) { Icon(Icons.Rounded.PlayArrow, null, tint = DF.OnPrimary, modifier = Modifier.size(36.dp)) }
             VerticalGap(10.dp)

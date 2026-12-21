@@ -76,6 +76,7 @@ fun ExploreScreen(
     var platform by rememberSaveable { mutableStateOf<String?>(null) }
     var sort by rememberSaveable { mutableStateOf(Sort.Recent) }
 
+    val columns = (LocalPaneWidth.current.value / 332).toInt().coerceIn(1, 3)
     val results = remember(catalog, query, platform, category, sort) {
         val q = query.trim().lowercase()
         catalog.projects
@@ -133,15 +134,13 @@ fun ExploreScreen(
                 VerticalGap(6.dp)
             }
         }
-        items(results, key = { it.id }) { p ->
-            ExploreRow(
-                p, scopes,
-                Modifier.animateItem(
-                    fadeInSpec = tween(320),
-                    placementSpec = spring(dampingRatio = 0.8f, stiffness = 380f),
-                    fadeOutSpec = tween(180),
-                ),
-            ) { onOpen(Opened(p, "explore")) }
+        items(results.chunked(columns), key = { row -> row.first().id }) { group ->
+            Row(Modifier.fillMaxWidth().animateItem()) {
+                group.forEach { p ->
+                    ExploreRow(p, scopes, Modifier.weight(1f)) { onOpen(Opened(p, "explore")) }
+                }
+                repeat(columns - group.size) { Spacer(Modifier.weight(1f)) }
+            }
         }
         if (results.isEmpty()) item(key = "empty") { EmptyState() }
     }

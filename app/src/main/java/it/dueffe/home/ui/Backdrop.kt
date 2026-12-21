@@ -65,6 +65,7 @@ fun AuroraBackground(modifier: Modifier = Modifier, scroll: () -> Float = { 0f }
     val dust = remember { List(34) { i -> Dust(seed(i * 3 + 1), seed(i * 7 + 2), 0.35f + seed(i * 11 + 3), 0.6f + seed(i * 5 + 4) * 1.8f) } }
     Canvas(modifier.fillMaxSize()) {
         drawRect(DF.Bg)
+        if (DF.light) return@Canvas
         val w = size.width
         val h = size.height
         val s = scroll()

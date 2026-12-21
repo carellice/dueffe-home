@@ -99,6 +99,7 @@ fun AppsScreen(
     val toggle: (InstalledApp) -> Unit = { a -> if (!selected.remove(a.packageName)) selected += a.packageName }
     BackHandler(selected.isNotEmpty()) { selected.clear() }
     val open: (InstalledApp) -> Unit = { a -> if (selected.isNotEmpty()) toggle(a) else onOpen(Opened(a.project, "apps")) }
+    val columns = (LocalPaneWidth.current.value / 122).toInt().coerceIn(3, 8)
     val pick = Pick(selected, toggle)
     Box(Modifier.fillMaxSize()) {
     LazyColumn(state = listState, modifier = Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = bottomPadding + if (selected.isEmpty()) 0.dp else 84.dp)) {
@@ -106,7 +107,7 @@ fun AppsScreen(
             Column(Modifier.statusBarsPadding().padding(top = 18.dp, bottom = 10.dp)) {
                 Column(Modifier.padding(horizontal = 20.dp)) {
                     Text("Le tue app", style = MaterialTheme.typography.displaySmall, color = DF.Text)
-                    Text("Le app del catalogo installate su questo telefono", style = MaterialTheme.typography.bodyMedium, color = DF.Muted)
+                    Text("Le app del catalogo installate su questo dispositivo", style = MaterialTheme.typography.bodyMedium, color = DF.Muted)
                     VerticalGap(16.dp)
                     GoldButton(
                         if (vm.refreshing) "Controllo in corso…" else "Controlla aggiornamenti", Icons.Rounded.Refresh,
@@ -139,13 +140,13 @@ fun AppsScreen(
                     VerticalGap(4.dp)
                 }
             }
-            appsSection("u", updates, vm, scopes, open, pick)
+            appsSection("u", updates, vm, scopes, open, pick, columns)
         }
         if (upToDate.isNotEmpty()) {
             item(key = "installed-head") {
                 SectionHeader("Installate", if (upToDate.size == 1) "1 app aggiornata" else "${upToDate.size} app aggiornate", Modifier.padding(top = 18.dp))
             }
-            appsSection("i", upToDate, vm, scopes, open, pick)
+            appsSection("i", upToDate, vm, scopes, open, pick, columns)
         }
     }
     AnimatedVisibility(
@@ -190,15 +191,15 @@ private fun sortedApps(apps: List<InstalledApp>, vm: AppViewModel): List<Install
     }
 }
 
-private fun LazyListScope.appsSection(prefix: String, apps: List<InstalledApp>, vm: AppViewModel, scopes: SharedScopes?, onOpen: (InstalledApp) -> Unit, pick: Pick) {
+private fun LazyListScope.appsSection(prefix: String, apps: List<InstalledApp>, vm: AppViewModel, scopes: SharedScopes?, onOpen: (InstalledApp) -> Unit, pick: Pick, columns: Int) {
     if (vm.appsGrid) {
-        itemsIndexed(apps.chunked(GRID_COLUMNS), key = { _, row -> "$prefix/g/${row.joinToString { it.project.id }}" }) { i, row ->
+        itemsIndexed(apps.chunked(columns), key = { _, row -> "$prefix/g/${row.joinToString { it.project.id }}" }) { i, row ->
             Row(
                 Modifier.fillMaxWidth().padding(horizontal = 14.dp).reveal(i),
                 horizontalArrangement = Arrangement.spacedBy(6.dp),
             ) {
                 row.forEach { a -> InstalledTile(a, vm, scopes, Modifier.weight(1f), a.packageName in pick.selected, { pick.toggle(a) }) { onOpen(a) } }
-                repeat(GRID_COLUMNS - row.size) { Spacer(Modifier.weight(1f)) }
+                repeat(columns - row.size) { Spacer(Modifier.weight(1f)) }
             }
         }
     } else {
@@ -208,7 +209,7 @@ private fun LazyListScope.appsSection(prefix: String, apps: List<InstalledApp>, 
     }
 }
 
-private const val GRID_COLUMNS = 3
+
 
 @Composable
 private fun SortBar(vm: AppViewModel) {
@@ -306,7 +307,7 @@ private fun SelectedMark(selected: Boolean, icon: @Composable () -> Unit) {
             enter = scaleIn() + fadeIn(), exit = scaleOut() + fadeOut(),
         ) {
             Box(
-                Modifier.size(24.dp).clip(CircleShape).background(DF.Primary).border(2.dp, DF.Bg, CircleShape),
+                Modifier.size(24.dp).clip(CircleShape).background(DF.Fill).border(2.dp, DF.Bg, CircleShape),
                 contentAlignment = Alignment.Center,
             ) {
                 Icon(Icons.Rounded.Check, "Selezionata", tint = DF.OnPrimary, modifier = Modifier.size(16.dp))
