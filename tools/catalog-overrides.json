@@ -378,6 +378,8 @@
       "description": "Launcher minimalista per il benessere digitale: tre schermate, ricerca universale e un respiro prima delle app che distraggono",
       "about": "D Launcher organizza la schermata Home in tre pagine. Al centro trovi le app essenziali e la ricerca, a destra la libreria per categorie e a sinistra agenda, tempo schermo e notifiche. Dopo aver installato l’APK seleziona D Launcher come app Home.",
       "features": [
+        "💶 Conta contanti nella calcolatrice, con tagli in euro personalizzabili",
+        "📲 Se manca l’app sincronizzata, la Home cerca quella locale per la stessa funzione",
         "🏠 Home senza distrazioni: riquadri tutti uguali e orologio facoltativo",
         "🔎 Ricerca universale: app, contatti, indirizzi su Maps e web",
         "🌬️ Attrito consapevole: un respiro prima delle app che distraggono",
@@ -462,6 +464,7 @@
       "features": [
         "🎵 Musica e audiolibri in due sezioni separate",
         "📖 Gli audiolibri ricordano capitolo e punto di ascolto",
+        "⏸️ Gli audiolibri si fermano quando Android segnala un’interruzione audio temporanea e ripartono alla fine",
         "⏩ Salti di 30 secondi, velocità fino a 2× e timer di spegnimento",
         "💿 Vinile che gira, barra a onda e animazioni ovunque",
         "🎧 Riproduzione in background con notifica e comandi delle cuffie",

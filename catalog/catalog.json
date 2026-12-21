@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-21T14:52:46.749Z",
+ "generatedAt": "2026-12-21T15:04:51.773Z",
  "owner": {
   "login": "carellice",
   "name": "Dueffe",
@@ -600,6 +600,162 @@
    "dueffe": false
   },
   {
+   "id": "kanso",
+   "name": "D Launcher",
+   "description": "Launcher minimalista per il benessere digitale: tre schermate, ricerca universale e un respiro prima delle app che distraggono",
+   "about": "D Launcher organizza la schermata Home in tre pagine. Al centro trovi le app essenziali e la ricerca, a destra la libreria per categorie e a sinistra agenda, tempo schermo e notifiche. Dopo aver installato l’APK seleziona D Launcher come app Home.",
+   "features": [
+    "💶 Conta contanti nella calcolatrice, con tagli in euro personalizzabili",
+    "📲 Se manca l’app sincronizzata, la Home cerca quella locale per la stessa funzione",
+    "🏠 Home senza distrazioni: riquadri tutti uguali e orologio facoltativo",
+    "🔎 Ricerca universale: app, contatti, indirizzi su Maps e web",
+    "🌬️ Attrito consapevole: un respiro prima delle app che distraggono",
+    "🗂️ Libreria con le app divise da sole per categoria",
+    "📅 Agenda, tempo schermo e sblocchi di oggi",
+    "✨ Riassunto delle notifiche con Cloudflare Workers AI",
+    "🔒 Impostazioni bloccabili con PIN o gesto"
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android",
+    "web"
+   ],
+   "language": "Kotlin",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-11-15T15:01:57Z",
+   "updatedAt": "2026-12-21T15:04:38Z",
+   "repoUrl": "https://github.com/carellice/kanso",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/kanso"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.63.0",
+     "url": "https://github.com/carellice/kanso/releases/tag/v1.63.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/kanso/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/kanso/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/kanso/main/docs/icon.png?v=b665f2eb",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/orologio.jpg",
+    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/agenda.jpg",
+    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/ricerca.jpg"
+   ],
+   "video": null,
+   "release": {
+    "tag": "v1.63.0",
+    "name": "D Launcher 1.63.0",
+    "date": "2026-12-21T15:04:42Z",
+    "url": "https://github.com/carellice/kanso/releases/tag/v1.63.0",
+    "notes": "Se le app sincronizzate di un riquadro mancano, D Launcher cerca una soluzione locale per la stessa funzione. Nella calcolatrice integrata tocca il portafoglio in alto a sinistra per contare i contanti. Puoi scegliere i tagli in euro e vedere subtotali e totale. La scelta dei tagli si sincronizza con il server di casa, le quantità rimangono sul dispositivo.",
+    "assets": [
+     {
+      "name": "D-Launcher-v1.63.0.apk",
+      "url": "https://github.com/carellice/kanso/releases/download/v1.63.0/D-Launcher-v1.63.0.apk",
+      "size": 4799749,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": false,
+   "hidden": false,
+   "androidPackage": "app.kanso",
+   "dueffe": false
+  },
+  {
+   "id": "d-music",
+   "name": "D Music",
+   "description": "Lettore di musica e audiolibri per Android, in due sezioni separate e pieno di animazioni",
+   "about": "D Music suona la musica e gli audiolibri che hai sul telefono, tenendoli in due mondi separati: da una parte album e brani, dall'altra i libri, che ricordano capitolo e punto in cui eri rimasto. Vinile che gira, barra a onda, colori che cambiano con la sezione.\n\nScarica DMusic-x.y.z.apk dall'ultima release e aprilo sul telefono (Android 8.0+). Gli aggiornamenti si installano direttamente dall'app.",
+   "features": [
+    "🎵 Musica e audiolibri in due sezioni separate",
+    "📖 Gli audiolibri ricordano capitolo e punto di ascolto",
+    "⏸️ Gli audiolibri si fermano quando Android segnala un’interruzione audio temporanea e ripartono alla fine",
+    "⏩ Salti di 30 secondi, velocità fino a 2× e timer di spegnimento",
+    "💿 Vinile che gira, barra a onda e animazioni ovunque",
+    "🎧 Riproduzione in background con notifica e comandi delle cuffie",
+    "🔄 Aggiornamenti direttamente dall'app"
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android"
+   ],
+   "language": "TypeScript",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-12-16T14:55:24Z",
+   "updatedAt": "2026-12-21T15:04:31Z",
+   "repoUrl": "https://github.com/carellice/d-music",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/d-music"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.7.0",
+     "url": "https://github.com/carellice/d-music/releases/tag/v1.7.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/d-music/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/d-music/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/d-music/main/docs/icon.png?v=c3462bc7",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/musica.png",
+    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/lettore.png",
+    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/audiolibri.png",
+    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/libro.png"
+   ],
+   "video": null,
+   "release": {
+    "tag": "v1.7.0",
+    "name": "D Music 1.7.0",
+    "date": "2026-12-21T15:04:35Z",
+    "url": "https://github.com/carellice/d-music/releases/tag/v1.7.0",
+    "notes": "Gli audiolibri si fermano quando una notifica o il navigatore richiedono temporaneamente il controllo audio di Android. Il capitolo riparte dal punto di pausa quando il controllo torna a D Music. I suoni senza richiesta di focus audio possono sovrapporsi. La musica mantiene il comportamento precedente.",
+    "assets": [
+     {
+      "name": "DMusic-1.7.0.apk",
+      "url": "https://github.com/carellice/d-music/releases/download/v1.7.0/DMusic-1.7.0.apk",
+      "size": 2184628,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": false,
+   "hidden": false,
+   "androidPackage": "app.dmusic",
+   "dueffe": false
+  },
+  {
    "id": "slideshower",
    "name": "D Slideshow",
    "description": "Presentazioni automatiche di foto e video su Android, Mac, Windows e web",
@@ -863,159 +1019,6 @@
    "featured": false,
    "hidden": false,
    "androidPackage": "dev.vuppienne",
-   "dueffe": false
-  },
-  {
-   "id": "d-music",
-   "name": "D Music",
-   "description": "Lettore di musica e audiolibri per Android, in due sezioni separate e pieno di animazioni",
-   "about": "D Music suona la musica e gli audiolibri che hai sul telefono, tenendoli in due mondi separati: da una parte album e brani, dall'altra i libri, che ricordano capitolo e punto in cui eri rimasto. Vinile che gira, barra a onda, colori che cambiano con la sezione.\n\nScarica DMusic-x.y.z.apk dall'ultima release e aprilo sul telefono (Android 8.0+). Gli aggiornamenti si installano direttamente dall'app.",
-   "features": [
-    "🎵 Musica e audiolibri in due sezioni separate",
-    "📖 Gli audiolibri ricordano capitolo e punto di ascolto",
-    "⏩ Salti di 30 secondi, velocità fino a 2× e timer di spegnimento",
-    "💿 Vinile che gira, barra a onda e animazioni ovunque",
-    "🎧 Riproduzione in background con notifica e comandi delle cuffie",
-    "🔄 Aggiornamenti direttamente dall'app"
-   ],
-   "category": "ecosistema-d",
-   "platforms": [
-    "android"
-   ],
-   "language": "TypeScript",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": "MIT",
-   "createdAt": "2026-12-16T14:55:24Z",
-   "updatedAt": "2026-12-21T09:44:14Z",
-   "repoUrl": "https://github.com/carellice/d-music",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/d-music"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.6.0",
-     "url": "https://github.com/carellice/d-music/releases/tag/v1.6.0"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/d-music/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/d-music/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/d-music/main/docs/icon.png?v=c3462bc7",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/musica.png",
-    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/lettore.png",
-    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/audiolibri.png",
-    "https://raw.githubusercontent.com/carellice/d-music/main/docs/screenshots/libro.png"
-   ],
-   "video": null,
-   "release": {
-    "tag": "v1.6.0",
-    "name": "D Music 1.6.0",
-    "date": "2026-12-21T09:44:18Z",
-    "url": "https://github.com/carellice/d-music/releases/tag/v1.6.0",
-    "notes": "Nuova icona della famiglia D e variante monocromatica per le icone a tema Android.",
-    "assets": [
-     {
-      "name": "DMusic-1.6.0.apk",
-      "url": "https://github.com/carellice/d-music/releases/download/v1.6.0/DMusic-1.6.0.apk",
-      "size": 2184628,
-      "downloads": 3
-     }
-    ]
-   },
-   "featured": false,
-   "hidden": false,
-   "androidPackage": "app.dmusic",
-   "dueffe": false
-  },
-  {
-   "id": "kanso",
-   "name": "D Launcher",
-   "description": "Launcher minimalista per il benessere digitale: tre schermate, ricerca universale e un respiro prima delle app che distraggono",
-   "about": "D Launcher organizza la schermata Home in tre pagine. Al centro trovi le app essenziali e la ricerca, a destra la libreria per categorie e a sinistra agenda, tempo schermo e notifiche. Dopo aver installato l’APK seleziona D Launcher come app Home.",
-   "features": [
-    "🏠 Home senza distrazioni: riquadri tutti uguali e orologio facoltativo",
-    "🔎 Ricerca universale: app, contatti, indirizzi su Maps e web",
-    "🌬️ Attrito consapevole: un respiro prima delle app che distraggono",
-    "🗂️ Libreria con le app divise da sole per categoria",
-    "📅 Agenda, tempo schermo e sblocchi di oggi",
-    "✨ Riassunto delle notifiche con Cloudflare Workers AI",
-    "🔒 Impostazioni bloccabili con PIN o gesto"
-   ],
-   "category": "ecosistema-d",
-   "platforms": [
-    "android",
-    "web"
-   ],
-   "language": "Kotlin",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": "MIT",
-   "createdAt": "2026-11-15T15:01:57Z",
-   "updatedAt": "2026-12-21T09:43:00Z",
-   "repoUrl": "https://github.com/carellice/kanso",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/kanso"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.62.0",
-     "url": "https://github.com/carellice/kanso/releases/tag/v1.62.0"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/kanso/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/kanso/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/kanso/main/docs/icon.png?v=b665f2eb",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/orologio.jpg",
-    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/agenda.jpg",
-    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/ricerca.jpg"
-   ],
-   "video": null,
-   "release": {
-    "tag": "v1.62.0",
-    "name": "D Launcher 1.62.0",
-    "date": "2026-12-21T09:43:06Z",
-    "url": "https://github.com/carellice/kanso/releases/tag/v1.62.0",
-    "notes": "Nuova icona della famiglia D e variante monocromatica per le icone a tema Android.",
-    "assets": [
-     {
-      "name": "D-Launcher-v1.62.0.apk",
-      "url": "https://github.com/carellice/kanso/releases/download/v1.62.0/D-Launcher-v1.62.0.apk",
-      "size": 4747269,
-      "downloads": 4
-     }
-    ]
-   },
-   "featured": false,
-   "hidden": false,
-   "androidPackage": "app.kanso",
    "dueffe": false
   },
   {
