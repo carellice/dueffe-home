@@ -496,16 +496,15 @@
         "android"
       ],
       "androidPackage": "app.dgallery",
-      "description": "Galleria di foto e video per telefono e tablet, con ricordi, album e tante animazioni, open source",
-      "about": "D Gallery è la galleria della famiglia D: foto e video del telefono divisi per giorno, con le miniature che si allargano o si stringono con due dita. I Ricordi ti riportano alle foto di oggi negli anni passati, gli album raccolgono le cartelle del telefono, i preferiti ciò che ami di più. Il visore cresce dalla miniatura, si sfoglia di lato e si chiude trascinando in giù. Tutto resta sul telefono.\n\nScarica DGallery-x.y.z.apk dall'ultima release e aprilo sul telefono o sul tablet (Android 8.0+). Gli aggiornamenti si installano direttamente dall'app.",
+      "description": "Foto e video in ordine di scatto, con una griglia regolabile e album a portata di mano.",
+      "about": "D Gallery si apre direttamente sulle foto e sui video più recenti. Filtra la griglia, cerca un mese o una cartella e tocca una miniatura per sfogliare gli scatti a schermo intero.\n\nSul telefono trovi Galleria, Album e Preferiti in basso. Sul tablet la barra laterale tiene in vista anche le cartelle principali. I file restano sul dispositivo.",
       "features": [
-        "🗓️ Foto e video per giorno, pizzico per cambiare le colonne",
-        "✨ Ricordi: le foto di oggi negli anni passati",
-        "📁 Album, album Video e Preferiti",
-        "🔍 Visore con zoom, swipe giù per chiudere, video con comandi",
-        "☑️ Selezione multipla: condividi, preferiti, elimina",
-        "📱 Ottimizzata per telefono e tablet",
-        "🔄 Aggiornamenti direttamente dall'app"
+        "Galleria per giorno con filtri Foto e Video",
+        "Ricerca per nome, album e mese",
+        "Ricordi mensili e album del dispositivo",
+        "Visore con zoom, striscia di anteprime e riproduzione video",
+        "Preferiti, selezione multipla, condivisione ed eliminazione",
+        "Tema chiaro e scuro, interfaccia per telefono e tablet"
       ],
       "icon": "docs/icon.png"
     },

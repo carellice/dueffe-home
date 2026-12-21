@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-21T14:35:23.103Z",
+ "generatedAt": "2026-12-21T14:52:46.749Z",
  "owner": {
   "login": "carellice",
   "name": "Dueffe",
@@ -40,6 +40,82 @@
   }
  ],
  "projects": [
+  {
+   "id": "d-gallery",
+   "name": "D Gallery",
+   "description": "Foto e video in ordine di scatto, con una griglia regolabile e album a portata di mano.",
+   "about": "D Gallery si apre direttamente sulle foto e sui video più recenti. Filtra la griglia, cerca un mese o una cartella e tocca una miniatura per sfogliare gli scatti a schermo intero.\n\nSul telefono trovi Galleria, Album e Preferiti in basso. Sul tablet la barra laterale tiene in vista anche le cartelle principali. I file restano sul dispositivo.",
+   "features": [
+    "Galleria per giorno con filtri Foto e Video",
+    "Ricerca per nome, album e mese",
+    "Ricordi mensili e album del dispositivo",
+    "Visore con zoom, striscia di anteprime e riproduzione video",
+    "Preferiti, selezione multipla, condivisione ed eliminazione",
+    "Tema chiaro e scuro, interfaccia per telefono e tablet"
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android"
+   ],
+   "language": "Kotlin",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-12-17T09:05:28Z",
+   "updatedAt": "2026-12-21T14:52:32Z",
+   "repoUrl": "https://github.com/carellice/d-gallery",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/d-gallery"
+    },
+    {
+     "type": "release",
+     "label": "Release v2.0.0",
+     "url": "https://github.com/carellice/d-gallery/releases/tag/v2.0.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/d-gallery/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/d-gallery/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/icon.png?v=ec7b8324",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/screenshots/foto.png",
+    "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/screenshots/album.png",
+    "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/screenshots/visore.png",
+    "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/screenshots/tablet.png"
+   ],
+   "video": null,
+   "release": {
+    "tag": "v2.0.0",
+    "name": "D Gallery 2.0.0",
+    "date": "2026-12-21T14:52:36Z",
+    "url": "https://github.com/carellice/d-gallery/releases/tag/v2.0.0",
+    "notes": "Nuova galleria per telefono e tablet. Griglia per giorno, ricerca per nome, mese e album, preferiti, selezione multipla e tema chiaro o scuro. Apri le foto con un tocco, ingrandisci con due dita o scorri le anteprime. Video con riproduzione integrata. I ricordi mensili si trovano in Album.",
+    "assets": [
+     {
+      "name": "DGallery-2.0.0.apk",
+      "url": "https://github.com/carellice/d-gallery/releases/download/v2.0.0/DGallery-2.0.0.apk",
+      "size": 1533915,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": true,
+   "hidden": false,
+   "androidPackage": "app.dgallery",
+   "dueffe": false
+  },
   {
    "id": "d-note",
    "name": "D Note",
@@ -105,7 +181,7 @@
       "name": "DNote-2.0.0.apk",
       "url": "https://github.com/carellice/d-note/releases/download/v2.0.0/DNote-2.0.0.apk",
       "size": 64394488,
-      "downloads": 0
+      "downloads": 1
      }
     ]
    },
@@ -178,7 +254,7 @@
       "name": "D-News-v1.3.apk",
       "url": "https://github.com/carellice/d-news/releases/download/v1.3/D-News-v1.3.apk",
       "size": 4454992,
-      "downloads": 2
+      "downloads": 3
      }
     ]
    },
@@ -251,7 +327,7 @@
       "name": "IPTVISION-1.56.0.apk",
       "url": "https://github.com/carellice/IPTVISION/releases/download/v1.56.0/IPTVISION-1.56.0.apk",
       "size": 9777182,
-      "downloads": 7
+      "downloads": 8
      },
      {
       "name": "IPTVISION-Setup-1.56.0.exe",
@@ -336,90 +412,13 @@
       "name": "Hommaterial-v1.122.apk",
       "url": "https://github.com/carellice/hommaterial/releases/download/v1.122/Hommaterial-v1.122.apk",
       "size": 3991373,
-      "downloads": 3
+      "downloads": 4
      }
     ]
    },
    "featured": true,
    "hidden": false,
    "androidPackage": "app.hommaterial",
-   "dueffe": false
-  },
-  {
-   "id": "d-gallery",
-   "name": "D Gallery",
-   "description": "Galleria di foto e video per telefono e tablet, con ricordi, album e tante animazioni, open source",
-   "about": "D Gallery è la galleria della famiglia D: foto e video del telefono divisi per giorno, con le miniature che si allargano o si stringono con due dita. I Ricordi ti riportano alle foto di oggi negli anni passati, gli album raccolgono le cartelle del telefono, i preferiti ciò che ami di più. Il visore cresce dalla miniatura, si sfoglia di lato e si chiude trascinando in giù. Tutto resta sul telefono.\n\nScarica DGallery-x.y.z.apk dall'ultima release e aprilo sul telefono o sul tablet (Android 8.0+). Gli aggiornamenti si installano direttamente dall'app.",
-   "features": [
-    "🗓️ Foto e video per giorno, pizzico per cambiare le colonne",
-    "✨ Ricordi: le foto di oggi negli anni passati",
-    "📁 Album, album Video e Preferiti",
-    "🔍 Visore con zoom, swipe giù per chiudere, video con comandi",
-    "☑️ Selezione multipla: condividi, preferiti, elimina",
-    "📱 Ottimizzata per telefono e tablet",
-    "🔄 Aggiornamenti direttamente dall'app"
-   ],
-   "category": "ecosistema-d",
-   "platforms": [
-    "android"
-   ],
-   "language": "Kotlin",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": "MIT",
-   "createdAt": "2026-12-17T09:05:28Z",
-   "updatedAt": "2026-12-21T09:39:57Z",
-   "repoUrl": "https://github.com/carellice/d-gallery",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/d-gallery"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.1.0",
-     "url": "https://github.com/carellice/d-gallery/releases/tag/v1.1.0"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/d-gallery/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/d-gallery/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/icon.png?v=ec7b8324",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/screenshots/foto.jpg",
-    "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/screenshots/album.jpg",
-    "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/screenshots/visore.jpg",
-    "https://raw.githubusercontent.com/carellice/d-gallery/main/docs/screenshots/tablet.jpg"
-   ],
-   "video": null,
-   "release": {
-    "tag": "v1.1.0",
-    "name": "D Gallery 1.1.0",
-    "date": "2026-12-21T09:40:02Z",
-    "url": "https://github.com/carellice/d-gallery/releases/tag/v1.1.0",
-    "notes": "Nuova icona della famiglia D e variante monocromatica per le icone a tema Android.",
-    "assets": [
-     {
-      "name": "DGallery-1.1.0.apk",
-      "url": "https://github.com/carellice/d-gallery/releases/download/v1.1.0/DGallery-1.1.0.apk",
-      "size": 1212415,
-      "downloads": 1
-     }
-    ]
-   },
-   "featured": true,
-   "hidden": false,
-   "androidPackage": "app.dgallery",
    "dueffe": false
   },
   {
@@ -496,7 +495,7 @@
       "name": "Chiarella-1.28.apk",
       "url": "https://github.com/carellice/chiarella/releases/download/v1.28/Chiarella-1.28.apk",
       "size": 44245508,
-      "downloads": 3
+      "downloads": 4
      },
      {
       "name": "Chiarella-Web-1.28.zip",
@@ -591,7 +590,7 @@
       "name": "Arcadio.apk",
       "url": "https://github.com/carellice/arcade-classici/releases/download/v1.16.0/Arcadio.apk",
       "size": 1987656,
-      "downloads": 4
+      "downloads": 5
      }
     ]
    },
@@ -779,7 +778,7 @@
       "name": "Declutty-v1.10.0.apk",
       "url": "https://github.com/carellice/declutty/releases/download/v1.10.0/Declutty-v1.10.0.apk",
       "size": 2538533,
-      "downloads": 2
+      "downloads": 3
      }
     ]
    },
@@ -857,7 +856,7 @@
       "name": "Vuppienne.apk",
       "url": "https://github.com/carellice/Vuppienne/releases/download/v0.16.0/Vuppienne.apk",
       "size": 39491609,
-      "downloads": 3
+      "downloads": 4
      }
     ]
    },
@@ -933,7 +932,7 @@
       "name": "DMusic-1.6.0.apk",
       "url": "https://github.com/carellice/d-music/releases/download/v1.6.0/DMusic-1.6.0.apk",
       "size": 2184628,
-      "downloads": 2
+      "downloads": 3
      }
     ]
    },
@@ -1010,7 +1009,7 @@
       "name": "D-Launcher-v1.62.0.apk",
       "url": "https://github.com/carellice/kanso/releases/download/v1.62.0/D-Launcher-v1.62.0.apk",
       "size": 4747269,
-      "downloads": 3
+      "downloads": 4
      }
     ]
    },
@@ -1080,7 +1079,7 @@
       "name": "EasyCrypt-Android-1.0.13.apk",
       "url": "https://github.com/carellice/easy-crypt/releases/download/v1.0.13/EasyCrypt-Android-1.0.13.apk",
       "size": 1999446,
-      "downloads": 1
+      "downloads": 2
      },
      {
       "name": "EasyCrypt-Mac-AppleSilicon-1.0.13.zip",
