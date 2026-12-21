@@ -477,16 +477,14 @@
         "android"
       ],
       "androidPackage": "app.dnote",
-      "description": "App per appunti a blocchi in stile Notion, per telefono e tablet, open source",
-      "about": "D Note è il tuo quaderno: pagine e sottopagine fatte di blocchi, come in Notion. Titoli, elenchi, to-do, elenchi a scomparsa, citazioni, codice con i colori, immagini e file, con il menu / e le scorciatoie Markdown. Su tablet c'è la colonna laterale con l'albero delle pagine. Tutto resta sul telefono.\n\nScarica DNote-x.y.z.apk dall'ultima release e aprilo sul telefono o sul tablet (Android 8.0+). Gli aggiornamenti si installano direttamente dall'app.",
+      "description": "Detta una nota in italiano anche offline o scrivi con un dito a telefono orizzontale.",
+      "about": "Tocca Detta e parla. D Note trascrive la voce sul dispositivo e mostra il testo con una grafia a mano. Puoi correggere le parole o aggiungere un altro pensiero.\n\nCon Scrivi, il telefono diventa un foglio orizzontale. Cambia colore, annulla un tratto o aggiungi un foglio. Gli appunti si salvano automaticamente. Le pagine della versione 1 restano consultabili in sola lettura.",
       "features": [
-        "🧱 15 tipi di blocco: titoli, elenchi, to-do, toggle, codice, immagini, file e sottopagine",
-        "⌨️ Menu / e scorciatoie Markdown, grassetto e corsivo dal vivo",
-        "📄 Pagine e sottopagine con icona e copertina, preferiti e cestino",
-        "🔍 Ricerca istantanea in titoli e testo",
-        "📱 Ottimizzata per telefono e tablet",
-        "✨ Animazioni ovunque, blocchi da trascinare",
-        "🔄 Aggiornamenti direttamente dall'app"
+        "Dettatura italiana offline con modello Vosk incluso",
+        "Testo modificabile in grafia Caveat",
+        "Scrittura a mano in orizzontale con tre colori, gomma e più fogli",
+        "Ricerca e filtri per tipo di nota",
+        "Condivisione di testi e disegni"
       ],
       "icon": "docs/icon.png"
     },

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-21T10:11:05.942Z",
+ "generatedAt": "2026-12-21T14:35:23.103Z",
  "owner": {
   "login": "carellice",
   "name": "Dueffe",
@@ -40,6 +40,153 @@
   }
  ],
  "projects": [
+  {
+   "id": "d-note",
+   "name": "D Note",
+   "description": "Detta una nota in italiano anche offline o scrivi con un dito a telefono orizzontale.",
+   "about": "Tocca Detta e parla. D Note trascrive la voce sul dispositivo e mostra il testo con una grafia a mano. Puoi correggere le parole o aggiungere un altro pensiero.\n\nCon Scrivi, il telefono diventa un foglio orizzontale. Cambia colore, annulla un tratto o aggiungi un foglio. Gli appunti si salvano automaticamente. Le pagine della versione 1 restano consultabili in sola lettura.",
+   "features": [
+    "Dettatura italiana offline con modello Vosk incluso",
+    "Testo modificabile in grafia Caveat",
+    "Scrittura a mano in orizzontale con tre colori, gomma e più fogli",
+    "Ricerca e filtri per tipo di nota",
+    "Condivisione di testi e disegni"
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android"
+   ],
+   "language": "Kotlin",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-12-16T22:47:08Z",
+   "updatedAt": "2026-12-21T14:34:53Z",
+   "repoUrl": "https://github.com/carellice/d-note",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/d-note"
+    },
+    {
+     "type": "release",
+     "label": "Release v2.0.0",
+     "url": "https://github.com/carellice/d-note/releases/tag/v2.0.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/d-note/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/d-note/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/d-note/main/docs/icon.png?v=00871283",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/d-note/main/docs/screenshots/home.png",
+    "https://raw.githubusercontent.com/carellice/d-note/main/docs/screenshots/voce.png",
+    "https://raw.githubusercontent.com/carellice/d-note/main/docs/screenshots/scrivi.png"
+   ],
+   "video": null,
+   "release": {
+    "tag": "v2.0.0",
+    "name": "D Note 2.0.0",
+    "date": "2026-12-21T14:35:11Z",
+    "url": "https://github.com/carellice/d-note/releases/tag/v2.0.0",
+    "notes": "Detta in italiano anche offline con il modello Vosk incluso. Puoi correggere il testo in grafia Caveat o scrivere con un dito in orizzontale, su più fogli. Salvataggio automatico, ricerca e condivisione. Per conservare le pagine di D Note 1.x installa questo APK senza disinstallare la versione precedente. Testi e allegati locali restano consultabili in sola lettura in Impostazioni → Pagine precedenti.",
+    "assets": [
+     {
+      "name": "DNote-2.0.0.apk",
+      "url": "https://github.com/carellice/d-note/releases/download/v2.0.0/DNote-2.0.0.apk",
+      "size": 64394488,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": true,
+   "hidden": false,
+   "androidPackage": "app.dnote",
+   "dueffe": false
+  },
+  {
+   "id": "d-news",
+   "name": "D News",
+   "description": "Il tuo quotidiano personale con foto, articoli e archivio sul dispositivo",
+   "about": "Scegli le fonti RSS o Atom, sfoglia le pagine e tocca un titolo per leggere il testo disponibile nella stessa app. Ogni giorno D News prepara una nuova edizione.",
+   "features": [
+    "Prima pagina illustrata e lettura a colonne",
+    "Articoli in app con le foto delle fonti",
+    "Archivio delle edizioni e doppia pagina su tablet"
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android"
+   ],
+   "language": "Java",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": null,
+   "createdAt": "2026-12-21T09:40:53Z",
+   "updatedAt": "2026-12-21T10:23:40Z",
+   "repoUrl": "https://github.com/carellice/d-news",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/d-news"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.3",
+     "url": "https://github.com/carellice/d-news/releases/tag/v1.3"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/d-news/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/d-news/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/d-news/main/docs/icon.png?v=bf109127",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/d-news/main/docs/copertina.png",
+    "https://raw.githubusercontent.com/carellice/d-news/main/docs/indice.png",
+    "https://raw.githubusercontent.com/carellice/d-news/main/docs/pagina.png",
+    "https://raw.githubusercontent.com/carellice/d-news/main/docs/archivio.png"
+   ],
+   "video": null,
+   "release": {
+    "tag": "v1.3",
+    "name": "D News 1.3",
+    "date": "2026-12-21T10:23:45Z",
+    "url": "https://github.com/carellice/d-news/releases/tag/v1.3",
+    "notes": "Cerca titoli e fonti nell’indice e filtra per sezione. Sfoglia l’archivio come una raccolta di giornali piegati. Ogni pagina cerca la foto della notizia principale quando la fonte la rende disponibile. Nuove animazioni per lo sfoglio, le copertine e la lettura degli articoli.",
+    "assets": [
+     {
+      "name": "D-News-v1.3.apk",
+      "url": "https://github.com/carellice/d-news/releases/download/v1.3/D-News-v1.3.apk",
+      "size": 4454992,
+      "downloads": 2
+     }
+    ]
+   },
+   "featured": true,
+   "hidden": false,
+   "androidPackage": "it.dnews.reader",
+   "dueffe": false
+  },
   {
    "id": "IPTVISION",
    "name": "D Vision",
@@ -104,7 +251,7 @@
       "name": "IPTVISION-1.56.0.apk",
       "url": "https://github.com/carellice/IPTVISION/releases/download/v1.56.0/IPTVISION-1.56.0.apk",
       "size": 9777182,
-      "downloads": 2
+      "downloads": 7
      },
      {
       "name": "IPTVISION-Setup-1.56.0.exe",
@@ -117,83 +264,6 @@
    "featured": true,
    "hidden": false,
    "androidPackage": "com.carellice.iptvision",
-   "dueffe": false
-  },
-  {
-   "id": "d-note",
-   "name": "D Note",
-   "description": "App per appunti a blocchi in stile Notion, per telefono e tablet, open source",
-   "about": "D Note è il tuo quaderno: pagine e sottopagine fatte di blocchi, come in Notion. Titoli, elenchi, to-do, elenchi a scomparsa, citazioni, codice con i colori, immagini e file, con il menu / e le scorciatoie Markdown. Su tablet c'è la colonna laterale con l'albero delle pagine. Tutto resta sul telefono.\n\nScarica DNote-x.y.z.apk dall'ultima release e aprilo sul telefono o sul tablet (Android 8.0+). Gli aggiornamenti si installano direttamente dall'app.",
-   "features": [
-    "🧱 15 tipi di blocco: titoli, elenchi, to-do, toggle, codice, immagini, file e sottopagine",
-    "⌨️ Menu / e scorciatoie Markdown, grassetto e corsivo dal vivo",
-    "📄 Pagine e sottopagine con icona e copertina, preferiti e cestino",
-    "🔍 Ricerca istantanea in titoli e testo",
-    "📱 Ottimizzata per telefono e tablet",
-    "✨ Animazioni ovunque, blocchi da trascinare",
-    "🔄 Aggiornamenti direttamente dall'app"
-   ],
-   "category": "ecosistema-d",
-   "platforms": [
-    "android"
-   ],
-   "language": "Kotlin",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": "MIT",
-   "createdAt": "2026-12-16T22:47:08Z",
-   "updatedAt": "2026-12-21T09:46:54Z",
-   "repoUrl": "https://github.com/carellice/d-note",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/d-note"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.1.0",
-     "url": "https://github.com/carellice/d-note/releases/tag/v1.1.0"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/d-note/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/d-note/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/d-note/main/docs/icon.png?v=00871283",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/d-note/main/docs/screenshots/home.jpg",
-    "https://raw.githubusercontent.com/carellice/d-note/main/docs/screenshots/pagina.jpg",
-    "https://raw.githubusercontent.com/carellice/d-note/main/docs/screenshots/blocchi.jpg",
-    "https://raw.githubusercontent.com/carellice/d-note/main/docs/screenshots/tablet.jpg"
-   ],
-   "video": null,
-   "release": {
-    "tag": "v1.1.0",
-    "name": "D Note 1.1.0",
-    "date": "2026-12-21T09:46:58Z",
-    "url": "https://github.com/carellice/d-note/releases/tag/v1.1.0",
-    "notes": "Nuova icona della famiglia D e variante monocromatica per le icone a tema Android.",
-    "assets": [
-     {
-      "name": "DNote-1.1.0.apk",
-      "url": "https://github.com/carellice/d-note/releases/download/v1.1.0/DNote-1.1.0.apk",
-      "size": 1301304,
-      "downloads": 1
-     }
-    ]
-   },
-   "featured": true,
-   "hidden": false,
-   "androidPackage": "app.dnote",
    "dueffe": false
   },
   {
@@ -266,84 +336,13 @@
       "name": "Hommaterial-v1.122.apk",
       "url": "https://github.com/carellice/hommaterial/releases/download/v1.122/Hommaterial-v1.122.apk",
       "size": 3991373,
-      "downloads": 2
+      "downloads": 3
      }
     ]
    },
    "featured": true,
    "hidden": false,
    "androidPackage": "app.hommaterial",
-   "dueffe": false
-  },
-  {
-   "id": "d-news",
-   "name": "D News",
-   "description": "Il tuo quotidiano personale con foto, articoli e archivio sul dispositivo",
-   "about": "Scegli le fonti RSS o Atom, sfoglia le pagine e tocca un titolo per leggere il testo disponibile nella stessa app. Ogni giorno D News prepara una nuova edizione.",
-   "features": [
-    "Prima pagina illustrata e lettura a colonne",
-    "Articoli in app con le foto delle fonti",
-    "Archivio delle edizioni e doppia pagina su tablet"
-   ],
-   "category": "ecosistema-d",
-   "platforms": [
-    "android"
-   ],
-   "language": "Java",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": null,
-   "createdAt": "2026-12-21T09:40:53Z",
-   "updatedAt": "2026-12-21T09:41:00Z",
-   "repoUrl": "https://github.com/carellice/d-news",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/d-news"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.2",
-     "url": "https://github.com/carellice/d-news/releases/tag/v1.2"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/d-news/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/d-news/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/d-news/main/docs/icon.png?v=bf109127",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/d-news/main/docs/copertina.png",
-    "https://raw.githubusercontent.com/carellice/d-news/main/docs/lettura.png"
-   ],
-   "video": null,
-   "release": {
-    "tag": "v1.2",
-    "name": "D News 1.2",
-    "date": "2026-12-21T09:41:04Z",
-    "url": "https://github.com/carellice/d-news/releases/tag/v1.2",
-    "notes": "Prima release pubblica. Scegli le fonti al primo avvio, sfoglia le pagine con le foto e leggi gli articoli in D News. Se la fonte limita il testo, rimane disponibile il contenuto del feed.",
-    "assets": [
-     {
-      "name": "D-News-v1.2.apk",
-      "url": "https://github.com/carellice/d-news/releases/download/v1.2/D-News-v1.2.apk",
-      "size": 4449044,
-      "downloads": 2
-     }
-    ]
-   },
-   "featured": true,
-   "hidden": false,
-   "androidPackage": "it.dnews.reader",
    "dueffe": false
   },
   {
@@ -497,7 +496,7 @@
       "name": "Chiarella-1.28.apk",
       "url": "https://github.com/carellice/chiarella/releases/download/v1.28/Chiarella-1.28.apk",
       "size": 44245508,
-      "downloads": 2
+      "downloads": 3
      },
      {
       "name": "Chiarella-Web-1.28.zip",
@@ -592,7 +591,7 @@
       "name": "Arcadio.apk",
       "url": "https://github.com/carellice/arcade-classici/releases/download/v1.16.0/Arcadio.apk",
       "size": 1987656,
-      "downloads": 2
+      "downloads": 4
      }
     ]
    },
@@ -679,25 +678,25 @@
       "name": "D-Slideshow-android.apk",
       "url": "https://github.com/carellice/slideshower/releases/download/v1.2.0/D-Slideshow-android.apk",
       "size": 3066999,
-      "downloads": 0
+      "downloads": 1
      },
      {
       "name": "D-Slideshow-mac-arm64.dmg",
       "url": "https://github.com/carellice/slideshower/releases/download/v1.2.0/D-Slideshow-mac-arm64.dmg",
       "size": 127847280,
-      "downloads": 0
+      "downloads": 1
      },
      {
       "name": "D-Slideshow-mac-x64.dmg",
       "url": "https://github.com/carellice/slideshower/releases/download/v1.2.0/D-Slideshow-mac-x64.dmg",
       "size": 131653612,
-      "downloads": 0
+      "downloads": 1
      },
      {
       "name": "D-Slideshow-windows.zip",
       "url": "https://github.com/carellice/slideshower/releases/download/v1.2.0/D-Slideshow-windows.zip",
       "size": 153173176,
-      "downloads": 0
+      "downloads": 1
      }
     ]
    },
@@ -780,7 +779,7 @@
       "name": "Declutty-v1.10.0.apk",
       "url": "https://github.com/carellice/declutty/releases/download/v1.10.0/Declutty-v1.10.0.apk",
       "size": 2538533,
-      "downloads": 0
+      "downloads": 2
      }
     ]
    },
@@ -858,7 +857,7 @@
       "name": "Vuppienne.apk",
       "url": "https://github.com/carellice/Vuppienne/releases/download/v0.16.0/Vuppienne.apk",
       "size": 39491609,
-      "downloads": 2
+      "downloads": 3
      }
     ]
    },
@@ -1011,7 +1010,7 @@
       "name": "D-Launcher-v1.62.0.apk",
       "url": "https://github.com/carellice/kanso/releases/download/v1.62.0/D-Launcher-v1.62.0.apk",
       "size": 4747269,
-      "downloads": 2
+      "downloads": 3
      }
     ]
    },
