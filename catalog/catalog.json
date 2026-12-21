@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-21T21:16:43.211Z",
+ "generatedAt": "2026-12-21T22:06:55.879Z",
  "owner": {
   "login": "carellice",
   "name": "Dueffe",
@@ -40,6 +40,164 @@
   }
  ],
  "projects": [
+  {
+   "id": "IPTVISION",
+   "name": "D Vision",
+   "description": "Lettore IPTV per Windows: TV in diretta, film e serie da Xtream Codes, modalità TV per controller e telecomando, aggiornamenti automatici.",
+   "about": "Lettore IPTV per Windows, Android e Android TV: leggero e veloce, pensato per guardare la TV dal PC, dal telefono o dal divano.\n\nTV in diretta, film e serie da un account Xtream Codes, con guida TV, ricerca vocale e una modalità TV da usare con controller o telecomando.",
+   "features": [
+    "Fluido: motore video libVLC con decodifica hardware. Mentre guarda, il programma usa circa l'1–2% della CPU.",
+    "Affidabile: se un flusso si blocca o si interrompe, D Vision lo riapre in automatico, aspettando un po' di più a ogni tentativo.",
+    "Semplice: inserisci server, utente e password, oppure incolla il link M3U, e la lista è pronta."
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android",
+    "windows"
+   ],
+   "language": "Kotlin",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-10-28T15:30:03Z",
+   "updatedAt": "2026-12-21T22:05:30Z",
+   "repoUrl": "https://github.com/carellice/IPTVISION",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/IPTVISION"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.56.0",
+     "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.56.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/IPTVISION/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/IPTVISION/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/IPTVISION/main/docs/icon.png?v=c2b7f2d7",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/IPTVISION/main/docs/screenshots/principale.png",
+    "https://raw.githubusercontent.com/carellice/IPTVISION/main/docs/screenshots/ricerca.png",
+    "https://raw.githubusercontent.com/carellice/IPTVISION/main/docs/screenshots/modalita-tv.png"
+   ],
+   "video": null,
+   "release": {
+    "tag": "v1.56.0",
+    "name": "D Vision 1.56.0",
+    "date": "2026-12-21T09:48:58Z",
+    "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.56.0",
+    "notes": "Nuova icona della famiglia D e variante monocromatica per le icone a tema Android.",
+    "assets": [
+     {
+      "name": "IPTVISION-1.56.0.apk",
+      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.56.0/IPTVISION-1.56.0.apk",
+      "size": 9777182,
+      "downloads": 8
+     },
+     {
+      "name": "IPTVISION-Setup-1.56.0.exe",
+      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.56.0/IPTVISION-Setup-1.56.0.exe",
+      "size": 72213698,
+      "downloads": 1
+     }
+    ]
+   },
+   "featured": true,
+   "hidden": false,
+   "androidPackage": "com.carellice.iptvision",
+   "dueffe": false
+  },
+  {
+   "id": "hommaterial",
+   "name": "D Home",
+   "description": "Comanda la tua smart home, sul tuo server e senza cedere i tuoi dati.",
+   "about": "Android · Server di casa (CasaOS) · Gratuita · Open source\n\nPer pubblicare una nuova versione da questo PC usa release.bat: guida al rilascio.",
+   "features": [
+    "Uso a proprio rischio",
+    "Versione web, sul server di casa",
+    "Limiti noti",
+    "Dati e privacy",
+    "Compilazione"
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android",
+    "web",
+    "windows"
+   ],
+   "language": "Kotlin",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-10-06T16:46:46Z",
+   "updatedAt": "2026-12-21T22:05:26Z",
+   "repoUrl": "https://github.com/carellice/hommaterial",
+   "webUrl": "https://carellice.github.io/hommaterial/",
+   "links": [
+    {
+     "type": "web",
+     "label": "Apri online",
+     "url": "https://carellice.github.io/hommaterial/"
+    },
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/hommaterial"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.122",
+     "url": "https://github.com/carellice/hommaterial/releases/tag/v1.122"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/hommaterial/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/hommaterial/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/icon.png?v=f4c3ea8c",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/video/anteprima.gif"
+   ],
+   "video": "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/video/hommaterial-promo.mp4",
+   "release": {
+    "tag": "v1.122",
+    "name": "D Home 1.122",
+    "date": "2026-12-21T09:41:10Z",
+    "url": "https://github.com/carellice/hommaterial/releases/tag/v1.122",
+    "notes": "Nuova icona della famiglia D e variante monocromatica per le icone a tema Android.",
+    "assets": [
+     {
+      "name": "Hommaterial-v1.122.apk",
+      "url": "https://github.com/carellice/hommaterial/releases/download/v1.122/Hommaterial-v1.122.apk",
+      "size": 3991373,
+      "downloads": 4
+     }
+    ]
+   },
+   "featured": true,
+   "hidden": false,
+   "androidPackage": "app.hommaterial",
+   "dueffe": false
+  },
   {
    "id": "d-gallery",
    "name": "D Gallery",
@@ -269,164 +427,6 @@
    "dueffe": false
   },
   {
-   "id": "IPTVISION",
-   "name": "D Vision",
-   "description": "Lettore IPTV per Windows: TV in diretta, film e serie da Xtream Codes, modalità TV per controller e telecomando, aggiornamenti automatici.",
-   "about": "Lettore IPTV per Windows, Android e Android TV: leggero e veloce, pensato per guardare la TV dal PC, dal telefono o dal divano.\n\nTV in diretta, film e serie da un account Xtream Codes, con guida TV, ricerca vocale e una modalità TV da usare con controller o telecomando.",
-   "features": [
-    "Fluido: motore video libVLC con decodifica hardware. Mentre guarda, il programma usa circa l'1–2% della CPU.",
-    "Affidabile: se un flusso si blocca o si interrompe, D Vision lo riapre in automatico, aspettando un po' di più a ogni tentativo.",
-    "Semplice: inserisci server, utente e password, oppure incolla il link M3U, e la lista è pronta."
-   ],
-   "category": "ecosistema-d",
-   "platforms": [
-    "android",
-    "windows"
-   ],
-   "language": "Kotlin",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": "MIT",
-   "createdAt": "2026-10-28T15:30:03Z",
-   "updatedAt": "2026-12-21T09:48:45Z",
-   "repoUrl": "https://github.com/carellice/IPTVISION",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/IPTVISION"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.56.0",
-     "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.56.0"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/IPTVISION/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/IPTVISION/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/IPTVISION/main/docs/icon.png?v=c2b7f2d7",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/IPTVISION/main/docs/screenshots/principale.png",
-    "https://raw.githubusercontent.com/carellice/IPTVISION/main/docs/screenshots/ricerca.png",
-    "https://raw.githubusercontent.com/carellice/IPTVISION/main/docs/screenshots/modalita-tv.png"
-   ],
-   "video": null,
-   "release": {
-    "tag": "v1.56.0",
-    "name": "D Vision 1.56.0",
-    "date": "2026-12-21T09:48:58Z",
-    "url": "https://github.com/carellice/IPTVISION/releases/tag/v1.56.0",
-    "notes": "Nuova icona della famiglia D e variante monocromatica per le icone a tema Android.",
-    "assets": [
-     {
-      "name": "IPTVISION-1.56.0.apk",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.56.0/IPTVISION-1.56.0.apk",
-      "size": 9777182,
-      "downloads": 8
-     },
-     {
-      "name": "IPTVISION-Setup-1.56.0.exe",
-      "url": "https://github.com/carellice/IPTVISION/releases/download/v1.56.0/IPTVISION-Setup-1.56.0.exe",
-      "size": 72213698,
-      "downloads": 1
-     }
-    ]
-   },
-   "featured": true,
-   "hidden": false,
-   "androidPackage": "com.carellice.iptvision",
-   "dueffe": false
-  },
-  {
-   "id": "hommaterial",
-   "name": "D Home",
-   "description": "Comanda la tua smart home, sul tuo server e senza cedere i tuoi dati.",
-   "about": "Android · Server di casa (CasaOS) · Gratuita · Open source\n\nPer pubblicare una nuova versione da questo PC usa release.bat: guida al rilascio.",
-   "features": [
-    "Uso a proprio rischio",
-    "Versione web, sul server di casa",
-    "Limiti noti",
-    "Dati e privacy",
-    "Compilazione"
-   ],
-   "category": "ecosistema-d",
-   "platforms": [
-    "android",
-    "web",
-    "windows"
-   ],
-   "language": "Kotlin",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": "MIT",
-   "createdAt": "2026-10-06T16:46:46Z",
-   "updatedAt": "2026-12-21T09:41:06Z",
-   "repoUrl": "https://github.com/carellice/hommaterial",
-   "webUrl": "https://carellice.github.io/hommaterial/",
-   "links": [
-    {
-     "type": "web",
-     "label": "Apri online",
-     "url": "https://carellice.github.io/hommaterial/"
-    },
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/hommaterial"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.122",
-     "url": "https://github.com/carellice/hommaterial/releases/tag/v1.122"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/hommaterial/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/hommaterial/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/icon.png?v=f4c3ea8c",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/video/anteprima.gif"
-   ],
-   "video": "https://raw.githubusercontent.com/carellice/hommaterial/main/docs/video/hommaterial-promo.mp4",
-   "release": {
-    "tag": "v1.122",
-    "name": "D Home 1.122",
-    "date": "2026-12-21T09:41:10Z",
-    "url": "https://github.com/carellice/hommaterial/releases/tag/v1.122",
-    "notes": "Nuova icona della famiglia D e variante monocromatica per le icone a tema Android.",
-    "assets": [
-     {
-      "name": "Hommaterial-v1.122.apk",
-      "url": "https://github.com/carellice/hommaterial/releases/download/v1.122/Hommaterial-v1.122.apk",
-      "size": 3991373,
-      "downloads": 4
-     }
-    ]
-   },
-   "featured": true,
-   "hidden": false,
-   "androidPackage": "app.hommaterial",
-   "dueffe": false
-  },
-  {
    "id": "chiarella",
    "name": "D Chiara",
    "description": "D Chiara — app open source di suoni rilassanti da mescolare, con timer, profili, Live Update e widget",
@@ -605,85 +605,6 @@
    "dueffe": false
   },
   {
-   "id": "kanso",
-   "name": "D Launcher",
-   "description": "Launcher minimalista per il benessere digitale: tre schermate, ricerca universale e un respiro prima delle app che distraggono",
-   "about": "D Launcher organizza la schermata Home in tre pagine. Al centro trovi le app essenziali e la ricerca, a destra la libreria per categorie e a sinistra agenda, tempo schermo e notifiche. Dopo aver installato l’APK seleziona D Launcher come app Home.",
-   "features": [
-    "💶 Conta contanti nella calcolatrice, con tagli in euro personalizzabili",
-    "📲 Se manca l’app sincronizzata, la Home cerca quella locale per la stessa funzione",
-    "🏠 Home senza distrazioni: riquadri tutti uguali e orologio facoltativo",
-    "🔎 Ricerca universale: app, contatti, indirizzi su Maps e web",
-    "🌬️ Attrito consapevole: un respiro prima delle app che distraggono",
-    "🗂️ Libreria con le app divise da sole per categoria",
-    "📅 Agenda, tempo schermo e sblocchi di oggi",
-    "✨ Riassunto delle notifiche con Cloudflare Workers AI",
-    "🔒 Impostazioni bloccabili con PIN o gesto"
-   ],
-   "category": "ecosistema-d",
-   "platforms": [
-    "android",
-    "web"
-   ],
-   "language": "Kotlin",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": "MIT",
-   "createdAt": "2026-11-15T15:01:57Z",
-   "updatedAt": "2026-12-21T15:04:38Z",
-   "repoUrl": "https://github.com/carellice/kanso",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/kanso"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.63.0",
-     "url": "https://github.com/carellice/kanso/releases/tag/v1.63.0"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/kanso/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/kanso/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/kanso/main/docs/icon.png?v=b665f2eb",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/orologio.jpg",
-    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/agenda.jpg",
-    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/ricerca.jpg"
-   ],
-   "video": null,
-   "release": {
-    "tag": "v1.63.0",
-    "name": "D Launcher 1.63.0",
-    "date": "2026-12-21T15:04:42Z",
-    "url": "https://github.com/carellice/kanso/releases/tag/v1.63.0",
-    "notes": "Se le app sincronizzate di un riquadro mancano, D Launcher cerca una soluzione locale per la stessa funzione. Nella calcolatrice integrata tocca il portafoglio in alto a sinistra per contare i contanti. Puoi scegliere i tagli in euro e vedere subtotali e totale. La scelta dei tagli si sincronizza con il server di casa, le quantità rimangono sul dispositivo.",
-    "assets": [
-     {
-      "name": "D-Launcher-v1.63.0.apk",
-      "url": "https://github.com/carellice/kanso/releases/download/v1.63.0/D-Launcher-v1.63.0.apk",
-      "size": 4799749,
-      "downloads": 2
-     }
-    ]
-   },
-   "featured": false,
-   "hidden": false,
-   "androidPackage": "app.kanso",
-   "dueffe": false
-  },
-  {
    "id": "d-music",
    "name": "D Music",
    "description": "Lettore di musica e audiolibri per Android, in due sezioni separate e pieno di animazioni",
@@ -707,7 +628,7 @@
    "forks": 0,
    "license": "MIT",
    "createdAt": "2026-12-16T14:55:24Z",
-   "updatedAt": "2026-12-21T15:04:31Z",
+   "updatedAt": "2026-12-21T22:05:28Z",
    "repoUrl": "https://github.com/carellice/d-music",
    "webUrl": null,
    "links": [
@@ -758,6 +679,85 @@
    "featured": false,
    "hidden": false,
    "androidPackage": "app.dmusic",
+   "dueffe": false
+  },
+  {
+   "id": "kanso",
+   "name": "D Launcher",
+   "description": "Launcher minimalista per il benessere digitale: tre schermate, ricerca universale e un respiro prima delle app che distraggono",
+   "about": "D Launcher organizza la schermata Home in tre pagine. Al centro trovi le app essenziali e la ricerca, a destra la libreria per categorie e a sinistra agenda, tempo schermo e notifiche. Dopo aver installato l’APK seleziona D Launcher come app Home.",
+   "features": [
+    "💶 Conta contanti nella calcolatrice, con tagli in euro personalizzabili",
+    "📲 Se manca l’app sincronizzata, la Home cerca quella locale per la stessa funzione",
+    "🏠 Home senza distrazioni: riquadri tutti uguali e orologio facoltativo",
+    "🔎 Ricerca universale: app, contatti, indirizzi su Maps e web",
+    "🌬️ Attrito consapevole: un respiro prima delle app che distraggono",
+    "🗂️ Libreria con le app divise da sole per categoria",
+    "📅 Agenda, tempo schermo e sblocchi di oggi",
+    "✨ Riassunto delle notifiche con Cloudflare Workers AI",
+    "🔒 Impostazioni bloccabili con PIN o gesto"
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android",
+    "web"
+   ],
+   "language": "Kotlin",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-11-15T15:01:57Z",
+   "updatedAt": "2026-12-21T22:05:24Z",
+   "repoUrl": "https://github.com/carellice/kanso",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/kanso"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.64.0",
+     "url": "https://github.com/carellice/kanso/releases/tag/v1.64.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/kanso/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/kanso/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/kanso/main/docs/icon.png?v=b665f2eb",
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/orologio.jpg",
+    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/agenda.jpg",
+    "https://raw.githubusercontent.com/carellice/kanso/main/docs/screenshots/ricerca.jpg"
+   ],
+   "video": null,
+   "release": {
+    "tag": "v1.64.0",
+    "name": "D Launcher 1.64.0",
+    "date": "2026-12-21T22:05:25Z",
+    "url": "https://github.com/carellice/kanso/releases/tag/v1.64.0",
+    "notes": "In Impostazioni puoi nascondere le app dalla Home e dalla ricerca e ripristinarle quando vuoi. La scelta si sincronizza con il pannello CasaOS 1.12.0, che include anche il conta contanti.",
+    "assets": [
+     {
+      "name": "D-Launcher-v1.64.0.apk",
+      "url": "https://github.com/carellice/kanso/releases/download/v1.64.0/D-Launcher-v1.64.0.apk",
+      "size": 4816133,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": false,
+   "hidden": false,
+   "androidPackage": "app.kanso",
    "dueffe": false
   },
   {
@@ -2481,7 +2481,7 @@
    "platforms": [
     "web"
    ],
-   "language": "Kotlin",
+   "language": "JavaScript",
    "topics": [],
    "stars": 0,
    "forks": 0,
