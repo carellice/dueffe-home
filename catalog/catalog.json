@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-22T14:16:42.241Z",
+ "generatedAt": "2026-12-22T14:43:01.194Z",
  "owner": {
   "login": "carellice",
   "name": "Dueffe",
@@ -43,29 +43,25 @@
   {
    "id": "d-unas",
    "name": "D UNas",
+   "description": "Apri il desktop UGOS del NAS UGREEN via LAN, Tailscale o UGREENlink.",
+   "about": "Scegli una delle tre connessioni e salva l’indirizzo sul dispositivo. Un tocco apre il desktop ufficiale UGOS in una scheda del browser, senza configurare WebDAV.",
+   "features": [
+    "LAN con indirizzo locale e porta personalizzabile",
+    "Tailscale con IP o nome MagicDNS",
+    "UGREENlink con ID o link completo",
+    "Indirizzi cifrati sul dispositivo e login gestito da UGOS"
+   ],
    "category": "ecosistema-d",
-   "featured": true,
    "platforms": [
     "android"
-   ],
-   "androidPackage": "app.dunas",
-   "icon": "https://raw.githubusercontent.com/carellice/d-unas/main/docs/icon.png?v=0fe43828",
-   "description": "Gestisci i file del tuo NAS UGREEN da smartphone e tablet Android con WebDAV su HTTPS.",
-   "about": "Esplora le cartelle, salva i preferiti e trasferisci file tra Android e il NAS. Per amministrare il sistema, apri il desktop UGOS e i tuoi servizi nel browser. D UNas è un client indipendente.",
-   "features": [
-    "Vista a elenco e griglia con ricerca nella cartella",
-    "Anteprime fotografiche, musica e video in streaming",
-    "Caricamento multiplo e salvataggio sul dispositivo",
-    "Pannelli affiancati su tablet e tema chiaro o scuro",
-    "Accesso al desktop UGOS e ai servizi web nel browser"
    ],
    "language": "Kotlin",
    "topics": [],
    "stars": 0,
    "forks": 0,
    "license": null,
-   "createdAt": null,
-   "updatedAt": "2026-12-22T14:08:37Z",
+   "createdAt": "2026-12-22T14:08:08Z",
+   "updatedAt": "2026-12-22T14:42:35Z",
    "repoUrl": "https://github.com/carellice/d-unas",
    "webUrl": null,
    "links": [
@@ -76,8 +72,8 @@
     },
     {
      "type": "release",
-     "label": "Release v1.0.0",
-     "url": "https://github.com/carellice/d-unas/releases/tag/v1.0.0"
+     "label": "Release v2.0.0",
+     "url": "https://github.com/carellice/d-unas/releases/tag/v2.0.0"
     },
     {
      "type": "releases",
@@ -90,24 +86,27 @@
      "url": "https://github.com/carellice/d-unas/issues"
     }
    ],
+   "icon": "https://raw.githubusercontent.com/carellice/d-unas/main/docs/icon.png?v=0fe43828",
    "screenshots": [],
    "video": null,
    "release": {
-    "tag": "v1.0.0",
-    "name": "D UNas 1.0.0",
-    "date": "2026-12-22T14:08:37Z",
-    "url": "https://github.com/carellice/d-unas/releases/tag/v1.0.0",
-    "notes": "Client indipendente per NAS UGREEN su smartphone e tablet Android 8 o successivi. Gestisci file, cartelle e preferiti, trasferisci documenti e riproduci contenuti multimediali. Attiva WebDAV su HTTPS in UGOS e usa un certificato attendibile. Il desktop UGOS e i servizi amministrativi si aprono nel browser. Prima versione verificata con un server di prova, da convalidare sul NAS reale.",
+    "tag": "v2.0.0",
+    "name": "D UNas 2.0.0",
+    "date": "2026-12-22T14:42:47Z",
+    "url": "https://github.com/carellice/d-unas/releases/tag/v2.0.0",
+    "notes": "Tre accessi al desktop ufficiale UGOS. In LAN inserisci il nome o l’IP del NAS. Per Tailscale attiva la VPN anche su Android e usa l’IP Tailscale o MagicDNS. Per UGREENlink basta l’ID o il link completo. Gli indirizzi sono salvati in forma cifrata. La pagina di accesso si apre in una scheda del browser. Questa versione sostituisce il gestore WebDAV e rimuove la password WebDAV salvata. Non modifica i file sul NAS.",
     "assets": [
      {
-      "name": "D-UNas-v1.0.0.apk",
-      "url": "https://github.com/carellice/d-unas/releases/download/v1.0.0/D-UNas-v1.0.0.apk",
-      "size": 2499291,
+      "name": "D-UNas-v2.0.0.apk",
+      "url": "https://github.com/carellice/d-unas/releases/download/v2.0.0/D-UNas-v2.0.0.apk",
+      "size": 1243499,
       "downloads": 0
      }
     ]
    },
+   "featured": true,
    "hidden": false,
+   "androidPackage": "app.dunas",
    "dueffe": false
   },
   {
@@ -169,7 +168,7 @@
       "name": "D-Party-Game-v1.0.0.apk",
       "url": "https://github.com/carellice/d-party-game/releases/download/v1.0.0/D-Party-Game-v1.0.0.apk",
       "size": 2398553,
-      "downloads": 0
+      "downloads": 1
      }
     ]
    },
@@ -242,7 +241,7 @@
       "name": "IPTVISION-1.56.0.apk",
       "url": "https://github.com/carellice/IPTVISION/releases/download/v1.56.0/IPTVISION-1.56.0.apk",
       "size": 9777182,
-      "downloads": 8
+      "downloads": 10
      },
      {
       "name": "IPTVISION-Setup-1.56.0.exe",

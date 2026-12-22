@@ -55,14 +55,13 @@
       "platforms": ["android"],
       "androidPackage": "app.dunas",
       "icon": "docs/icon.png",
-      "description": "Gestisci i file del tuo NAS UGREEN da smartphone e tablet Android con WebDAV su HTTPS.",
-      "about": "Esplora le cartelle, salva i preferiti e trasferisci file tra Android e il NAS. Per amministrare il sistema, apri il desktop UGOS e i tuoi servizi nel browser. D UNas è un client indipendente.",
+      "description": "Apri il desktop UGOS del NAS UGREEN via LAN, Tailscale o UGREENlink.",
+      "about": "Scegli una delle tre connessioni e salva l’indirizzo sul dispositivo. Un tocco apre il desktop ufficiale UGOS in una scheda del browser, senza configurare WebDAV.",
       "features": [
-        "Vista a elenco e griglia con ricerca nella cartella",
-        "Anteprime fotografiche, musica e video in streaming",
-        "Caricamento multiplo e salvataggio sul dispositivo",
-        "Pannelli affiancati su tablet e tema chiaro o scuro",
-        "Accesso al desktop UGOS e ai servizi web nel browser"
+        "LAN con indirizzo locale e porta personalizzabile",
+        "Tailscale con IP o nome MagicDNS",
+        "UGREENlink con ID o link completo",
+        "Indirizzi cifrati sul dispositivo e login gestito da UGOS"
       ]
     },
     "jonica": {
