@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-22T07:11:01.297Z",
+ "generatedAt": "2026-12-22T14:16:42.241Z",
  "owner": {
   "login": "carellice",
   "name": "Dueffe",
@@ -40,6 +40,76 @@
   }
  ],
  "projects": [
+  {
+   "id": "d-unas",
+   "name": "D UNas",
+   "category": "ecosistema-d",
+   "featured": true,
+   "platforms": [
+    "android"
+   ],
+   "androidPackage": "app.dunas",
+   "icon": "https://raw.githubusercontent.com/carellice/d-unas/main/docs/icon.png?v=0fe43828",
+   "description": "Gestisci i file del tuo NAS UGREEN da smartphone e tablet Android con WebDAV su HTTPS.",
+   "about": "Esplora le cartelle, salva i preferiti e trasferisci file tra Android e il NAS. Per amministrare il sistema, apri il desktop UGOS e i tuoi servizi nel browser. D UNas è un client indipendente.",
+   "features": [
+    "Vista a elenco e griglia con ricerca nella cartella",
+    "Anteprime fotografiche, musica e video in streaming",
+    "Caricamento multiplo e salvataggio sul dispositivo",
+    "Pannelli affiancati su tablet e tema chiaro o scuro",
+    "Accesso al desktop UGOS e ai servizi web nel browser"
+   ],
+   "language": "Kotlin",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": null,
+   "createdAt": null,
+   "updatedAt": "2026-12-22T14:08:37Z",
+   "repoUrl": "https://github.com/carellice/d-unas",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/d-unas"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.0.0",
+     "url": "https://github.com/carellice/d-unas/releases/tag/v1.0.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/d-unas/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/d-unas/issues"
+    }
+   ],
+   "screenshots": [],
+   "video": null,
+   "release": {
+    "tag": "v1.0.0",
+    "name": "D UNas 1.0.0",
+    "date": "2026-12-22T14:08:37Z",
+    "url": "https://github.com/carellice/d-unas/releases/tag/v1.0.0",
+    "notes": "Client indipendente per NAS UGREEN su smartphone e tablet Android 8 o successivi. Gestisci file, cartelle e preferiti, trasferisci documenti e riproduci contenuti multimediali. Attiva WebDAV su HTTPS in UGOS e usa un certificato attendibile. Il desktop UGOS e i servizi amministrativi si aprono nel browser. Prima versione verificata con un server di prova, da convalidare sul NAS reale.",
+    "assets": [
+     {
+      "name": "D-UNas-v1.0.0.apk",
+      "url": "https://github.com/carellice/d-unas/releases/download/v1.0.0/D-UNas-v1.0.0.apk",
+      "size": 2499291,
+      "downloads": 0
+     }
+    ]
+   },
+   "hidden": false,
+   "dueffe": false
+  },
   {
    "id": "d-party-game",
    "name": "D Party Game",
