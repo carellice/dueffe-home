@@ -107,16 +107,24 @@
       "icon": "docs/icon.png",
       "androidPackage": "app.hommaterial"
     },
-    "Topperia": {
-      "category": "giochi",
-      "featured": true
+    "d-party-game": {
+      "name": "D Party Game",
+      "category": "ecosistema-d",
+      "featured": true,
+      "androidPackage": "app.dpartygame",
+      "platforms": ["android"],
+      "icon": "docs/icon.png",
+      "description": "Un telefono, due giochi. Trova il bersaglio con un indizio o sfida gli amici sulle Top 10.",
+      "about": "Scegli Onda Lunga o Topperia, oppure lascia decidere al sorteggio. Per giocare bastano un dispositivo Android e un po’ di intuito.",
+      "features": [
+        "Onda Lunga con 221 carte, a squadre, in duello o in cooperativa",
+        "Topperia con 200 classifiche, in solitaria o uno contro uno",
+        "Partite offline e sorteggio animato"
+      ]
     },
     "funcouple": {
       "category": "giochi",
       "hidden": true
-    },
-    "ondalunga": {
-      "category": "giochi"
     },
     "arcade-classici": {
       "category": "ecosistema-d",
