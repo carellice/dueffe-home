@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-22T14:43:01.194Z",
+ "generatedAt": "2026-12-22T14:56:53.972Z",
  "owner": {
   "login": "carellice",
   "name": "Dueffe",
@@ -43,13 +43,14 @@
   {
    "id": "d-unas",
    "name": "D UNas",
-   "description": "Apri il desktop UGOS del NAS UGREEN via LAN, Tailscale o UGREENlink.",
-   "about": "Scegli una delle tre connessioni e salva l’indirizzo sul dispositivo. Un tocco apre il desktop ufficiale UGOS in una scheda del browser, senza configurare WebDAV.",
+   "description": "Gestisci il NAS UGREEN dal desktop UGOS integrato in D UNas, senza aprire il browser esterno.",
+   "about": "Scegli LAN, Tailscale o UGREENlink ed effettua il login in D UNas. Il Centro NAS permette di cambiare finestra e trovare le icone visibili sul desktop. I comandi amministrativi restano quelli di UGOS e dipendono dai permessi, dalle app installate e dal firmware.",
    "features": [
-    "LAN con indirizzo locale e porta personalizzabile",
-    "Tailscale con IP o nome MagicDNS",
-    "UGREENlink con ID o link completo",
-    "Indirizzi cifrati sul dispositivo e login gestito da UGOS"
+    "Sessione UGOS interna con Android System WebView",
+    "Scorciatoie per Docker, dischi, utenti, backup, monitoraggio, applicazioni, file e impostazioni",
+    "Finestre interne, zoom, vista desktop e schermo intero",
+    "Selettore di file Android e download diretti compatibili",
+    "Accesso via LAN, Tailscale e UGREENlink senza componenti aggiuntivi sul NAS"
    ],
    "category": "ecosistema-d",
    "platforms": [
@@ -61,7 +62,7 @@
    "forks": 0,
    "license": null,
    "createdAt": "2026-12-22T14:08:08Z",
-   "updatedAt": "2026-12-22T14:42:35Z",
+   "updatedAt": "2026-12-22T14:56:16Z",
    "repoUrl": "https://github.com/carellice/d-unas",
    "webUrl": null,
    "links": [
@@ -72,8 +73,8 @@
     },
     {
      "type": "release",
-     "label": "Release v2.0.0",
-     "url": "https://github.com/carellice/d-unas/releases/tag/v2.0.0"
+     "label": "Release v3.0.0",
+     "url": "https://github.com/carellice/d-unas/releases/tag/v3.0.0"
     },
     {
      "type": "releases",
@@ -87,19 +88,22 @@
     }
    ],
    "icon": "https://raw.githubusercontent.com/carellice/d-unas/main/docs/icon.png?v=0fe43828",
-   "screenshots": [],
+   "screenshots": [
+    "https://raw.githubusercontent.com/carellice/d-unas/main/docs/connessioni.png",
+    "https://raw.githubusercontent.com/carellice/d-unas/main/docs/centro.png"
+   ],
    "video": null,
    "release": {
-    "tag": "v2.0.0",
-    "name": "D UNas 2.0.0",
-    "date": "2026-12-22T14:42:47Z",
-    "url": "https://github.com/carellice/d-unas/releases/tag/v2.0.0",
-    "notes": "Tre accessi al desktop ufficiale UGOS. In LAN inserisci il nome o l’IP del NAS. Per Tailscale attiva la VPN anche su Android e usa l’IP Tailscale o MagicDNS. Per UGREENlink basta l’ID o il link completo. Gli indirizzi sono salvati in forma cifrata. La pagina di accesso si apre in una scheda del browser. Questa versione sostituisce il gestore WebDAV e rimuove la password WebDAV salvata. Non modifica i file sul NAS.",
+    "tag": "v3.0.0",
+    "name": "D UNas 3.0.0",
+    "date": "2026-12-22T14:56:31Z",
+    "url": "https://github.com/carellice/d-unas/releases/tag/v3.0.0",
+    "notes": "Il desktop UGOS ora si apre dentro D UNas tramite Android System WebView. Il Centro NAS gestisce finestre, zoom, schermo intero e scorciatoie per le icone visibili. Restano LAN, Tailscale e UGREENlink. Al primo accesso effettua nuovamente il login. Le funzioni disponibili dipendono da firmware, permessi e connessione. Navigazione verificata su emulatore con un servizio di prova. Compatibilità con il NAS reale da verificare.",
     "assets": [
      {
-      "name": "D-UNas-v2.0.0.apk",
-      "url": "https://github.com/carellice/d-unas/releases/download/v2.0.0/D-UNas-v2.0.0.apk",
-      "size": 1243499,
+      "name": "D-UNas-v3.0.0.apk",
+      "url": "https://github.com/carellice/d-unas/releases/download/v3.0.0/D-UNas-v3.0.0.apk",
+      "size": 1419735,
       "downloads": 0
      }
     ]
