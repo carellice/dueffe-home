@@ -1,6 +1,8 @@
 {
   "ownerName": "Dueffe",
   "exclude": [
+    "Topperia",
+    "ondalunga",
     "android-app-releases",
     "iron-pump-images",
     "dueffe-since",

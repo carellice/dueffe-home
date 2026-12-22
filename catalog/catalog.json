@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-21T22:06:55.879Z",
+ "generatedAt": "2026-12-22T07:10:39.746Z",
  "owner": {
   "login": "carellice",
   "name": "Dueffe",
@@ -40,6 +40,74 @@
   }
  ],
  "projects": [
+  {
+   "id": "d-party-game",
+   "name": "D Party Game",
+   "description": "Un telefono, due giochi. Trova il bersaglio con un indizio o sfida gli amici sulle Top 10.",
+   "about": "Scegli Onda Lunga o Topperia, oppure lascia decidere al sorteggio. Per giocare bastano un dispositivo Android e un po’ di intuito.",
+   "features": [
+    "Onda Lunga con 221 carte, a squadre, in duello o in cooperativa",
+    "Topperia con 200 classifiche, in solitaria o uno contro uno",
+    "Partite offline e sorteggio animato"
+   ],
+   "category": "ecosistema-d",
+   "platforms": [
+    "android"
+   ],
+   "language": "Java",
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "license": "MIT",
+   "createdAt": "2026-12-22T07:09:55Z",
+   "updatedAt": "2026-12-22T07:10:16Z",
+   "repoUrl": "https://github.com/carellice/d-party-game",
+   "webUrl": null,
+   "links": [
+    {
+     "type": "github",
+     "label": "Codice sorgente",
+     "url": "https://github.com/carellice/d-party-game"
+    },
+    {
+     "type": "release",
+     "label": "Release v1.0.0",
+     "url": "https://github.com/carellice/d-party-game/releases/tag/v1.0.0"
+    },
+    {
+     "type": "releases",
+     "label": "Tutte le release",
+     "url": "https://github.com/carellice/d-party-game/releases"
+    },
+    {
+     "type": "issues",
+     "label": "Segnala un problema",
+     "url": "https://github.com/carellice/d-party-game/issues"
+    }
+   ],
+   "icon": "https://raw.githubusercontent.com/carellice/d-party-game/main/docs/icon.png?v=8cf9e013",
+   "screenshots": [],
+   "video": null,
+   "release": {
+    "tag": "v1.0.0",
+    "name": "D Party Game 1.0.0",
+    "date": "2026-12-22T07:10:17Z",
+    "url": "https://github.com/carellice/d-party-game/releases/tag/v1.0.0",
+    "notes": "Onda Lunga e Topperia in una sola app per Android 8 o successivo. Scegli il gioco o affidati al sorteggio animato. Sono disponibili 221 carte e 200 classifiche offline. Si installa separatamente dalle app originali e non importa i salvataggi precedenti.",
+    "assets": [
+     {
+      "name": "D-Party-Game-v1.0.0.apk",
+      "url": "https://github.com/carellice/d-party-game/releases/download/v1.0.0/D-Party-Game-v1.0.0.apk",
+      "size": 2398553,
+      "downloads": 0
+     }
+    ]
+   },
+   "featured": true,
+   "hidden": false,
+   "androidPackage": "app.dpartygame",
+   "dueffe": false
+  },
   {
    "id": "IPTVISION",
    "name": "D Vision",
@@ -268,7 +336,7 @@
       "name": "DGallery-2.1.0.apk",
       "url": "https://github.com/carellice/d-gallery/releases/download/v2.1.0/DGallery-2.1.0.apk",
       "size": 1550299,
-      "downloads": 1
+      "downloads": 2
      }
     ]
    },
@@ -344,7 +412,7 @@
       "name": "DNote-2.1.0.apk",
       "url": "https://github.com/carellice/d-note/releases/download/v2.1.0/DNote-2.1.0.apk",
       "size": 64423772,
-      "downloads": 1
+      "downloads": 2
      }
     ]
    },
@@ -417,7 +485,7 @@
       "name": "D-News-v1.4.apk",
       "url": "https://github.com/carellice/d-news/releases/download/v1.4/D-News-v1.4.apk",
       "size": 4460708,
-      "downloads": 2
+      "downloads": 3
      }
     ]
    },
@@ -751,7 +819,7 @@
       "name": "D-Launcher-v1.64.0.apk",
       "url": "https://github.com/carellice/kanso/releases/download/v1.64.0/D-Launcher-v1.64.0.apk",
       "size": 4816133,
-      "downloads": 0
+      "downloads": 3
      }
     ]
    },
@@ -1726,79 +1794,6 @@
    "dueffe": false
   },
   {
-   "id": "Topperia",
-   "name": "Topperia",
-   "description": "Topperia: il trivia Android delle Top 10. Classifiche reali, sfide locali e nuove curiosità.",
-   "about": "Il mondo è una Top 10. Quanto in alto riesci ad arrivare?\n\nScarica Topperia per Android · Come si gioca · Pubblicare una versione · Privacy",
-   "features": [
-    "Sorprendimi: una scelta casuale animata che rispetta categoria e modalità, dà precedenza alle classifiche non completate ed evita ripetizioni durante il ciclo.",
-    "Un benvenuto in tre scene: spiega il gioco al primo avvio; puoi saltarlo e rivederlo dalle impostazioni.",
-    "Grafica notturna in 3D: cielo animato, schede con spessore che si inclinano verso il dito, pulsanti a rilievo che affondano quando li premi, icone sferiche e caselle che ruotano in prospettiva. Esplosioni di particelle e coriandoli per le tue scoperte. Il logo originale è stato creato con ImageGen.",
-    "Struttura chiara: tre sezioni, Gioca, Classifiche e Profilo. Ogni classifica apre una scheda con fonte, anno e i pulsanti per giocarla da soli o in due.",
-    "Movimenti curati: entrate scaglionate, passaggi tra pagine senza lampeggi, pannelli che scorrono e si chiudono anche trascinandoli, una barra di navigazione che compare e scompare. Le classifiche scorrono con inerzia e disegnano soltanto le schede visibili.",
-    "Profilo con livelli: ogni scoperta fa salire di livello, da Curioso a Leggenda, insieme a statistiche, classifiche esplorate e sei traguardi."
-   ],
-   "category": "giochi",
-   "platforms": [
-    "android"
-   ],
-   "language": "Java",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": null,
-   "createdAt": "2026-10-28T11:44:14Z",
-   "updatedAt": "2026-11-11T15:28:40Z",
-   "repoUrl": "https://github.com/carellice/Topperia",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/Topperia"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.1.11",
-     "url": "https://github.com/carellice/Topperia/releases/tag/v1.1.11"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/Topperia/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/Topperia/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/Topperia/main/branding/topperia-logo.png?v=34566582",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/Topperia/main/docs/images/home.png"
-   ],
-   "video": null,
-   "release": {
-    "tag": "v1.1.11",
-    "name": "Topperia 1.1.11",
-    "date": "2026-11-11T15:28:51Z",
-    "url": "https://github.com/carellice/Topperia/releases/tag/v1.1.11",
-    "notes": "## Topperia 1.1.11\n\nTrivia nativo Android: 30 classifiche, 300 risposte e sfide locali.\n\n### Installa o aggiorna\n\nScarica **Topperia-1.1.11.apk** e aprilo sul dispositivo (Android 8+). La firma mantiene compatibili gli aggiornamenti e i salvataggi esistenti.\n\nIl controllo aggiornamenti integrato legge le release stabili di questa repository. Android richiede la conferma prima di installare l'APK.\n\n### Integrita\n\nSHA-256: `e72b0d4f579ef9451b1a7a771ec6607eb94851b188ec4c34d2a33bf4ab64901a`\n\nIn questa release sono inclusi anche update.json e il checksum dell'APK.\n",
-    "assets": [
-     {
-      "name": "Topperia-1.1.11.apk",
-      "url": "https://github.com/carellice/Topperia/releases/download/v1.1.11/Topperia-1.1.11.apk",
-      "size": 721044,
-      "downloads": 4
-     }
-    ]
-   },
-   "featured": true,
-   "hidden": false,
-   "androidPackage": "it.topperia.game",
-   "dueffe": false
-  },
-  {
    "id": "spariaps-game",
    "name": "SPARIAPS",
    "description": "Sparatutto arena in prima persona · Ondate · Zombie · Boss Salta, spara, sopravvivi. Un FPS frenetico che gira direttamente nel browser, senza installare nulla.",
@@ -1949,78 +1944,6 @@
    "featured": false,
    "hidden": true,
    "androidPackage": "com.funcouple.app",
-   "dueffe": false
-  },
-  {
-   "id": "ondalunga",
-   "name": "Onda Lunga",
-   "description": "Party game per Android: siete sulla stessa lunghezza d'onda? Kotlin + Jetpack Compose.",
-   "about": "Un party game per Android da giocare in compagnia con un solo telefono: siete sulla stessa lunghezza d'onda?\n\nA ogni turno un giocatore, il Sensitivo, fa girare la ruota a schermo chiuso, poi sbircia dove si è fermato il bersaglio su uno spettro tra due estremi (per esempio Freddo – Caldo). Dà un solo indizio, richiude lo schermo, e la sua squadra deve trascinare la lancetta dove pensa che sia il bersaglio.",
-   "features": [
-    "A squadre: 4, 3 o 2 punti in base alla fascia colpita, scommessa sinistra/destra degli avversari, turno extra in rimonta.",
-    "1 contro 1: a turno uno fa il Sensitivo e dà l'indizio all'avversario, che muove la lancetta e prende i punti.",
-    "Cooperativa: tutti insieme, un numero fisso di carte per fare più punti possibile.",
-    "Ruota da far girare con il dito, lancetta da trascinare, schermo che scorre.",
-    "221 carte in italiano.",
-    "Suoni, vibrazione e regole regolabili dalle impostazioni."
-   ],
-   "category": "giochi",
-   "platforms": [
-    "android",
-    "macos"
-   ],
-   "language": "Kotlin",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": "MIT",
-   "createdAt": "2026-10-08T14:24:28Z",
-   "updatedAt": "2026-10-08T23:54:43Z",
-   "repoUrl": "https://github.com/carellice/ondalunga",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/ondalunga"
-    },
-    {
-     "type": "release",
-     "label": "Release v1.0.5",
-     "url": "https://github.com/carellice/ondalunga/releases/tag/v1.0.5"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/ondalunga/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/ondalunga/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/ondalunga/main/docs/icon.svg?v=3d2b220b",
-   "screenshots": [],
-   "video": null,
-   "release": {
-    "tag": "v1.0.5",
-    "name": "Onda Lunga 1.0.5",
-    "date": "2026-10-08T23:54:41Z",
-    "url": "https://github.com/carellice/ondalunga/releases/tag/v1.0.5",
-    "notes": "Scarica **OndaLunga-1.0.5.apk** sul telefono Android e aprilo per installare il gioco (serve Android 8.0 o successivo).",
-    "assets": [
-     {
-      "name": "OndaLunga-1.0.5.apk",
-      "url": "https://github.com/carellice/ondalunga/releases/download/v1.0.5/OndaLunga-1.0.5.apk",
-      "size": 1665837,
-      "downloads": 1
-     }
-    ]
-   },
-   "featured": false,
-   "hidden": false,
-   "androidPackage": "com.flaviocecca.ondalunga",
    "dueffe": false
   },
   {
