@@ -54,7 +54,7 @@ function store(key, value) {
   } catch { return null; }
   return value;
 }
-const bundledIcons = new Set(['arcade-classici', 'chiarella', 'd-gallery', 'd-music', 'd-news', 'd-note', 'd-party-game', 'd-unas', 'declutty', 'easy-crypt', 'hommaterial', 'IPTVISION', 'kanso', 'slideshower', 'Vuppienne']);
+const bundledIcons = new Set(['arcade-classici', 'chiarella', 'd-gallery', 'd-music', 'd-news', 'd-note', 'd-party-game', 'declutty', 'easy-crypt', 'hommaterial', 'IPTVISION', 'kanso', 'slideshower', 'Vuppienne']);
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // Tema: automatico (come il sistema), chiaro o scuro. Su <html> va sempre quello effettivo, per il CSS.

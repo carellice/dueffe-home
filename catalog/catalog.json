@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-22T14:57:19.664Z",
+ "generatedAt": "2026-12-22T15:08:48.468Z",
  "owner": {
   "login": "carellice",
   "name": "Dueffe",
@@ -40,79 +40,6 @@
   }
  ],
  "projects": [
-  {
-   "id": "d-unas",
-   "name": "D UNas",
-   "description": "Gestisci il NAS UGREEN dal desktop UGOS integrato in D UNas, senza aprire il browser esterno.",
-   "about": "Scegli LAN, Tailscale o UGREENlink ed effettua il login in D UNas. Il Centro NAS permette di cambiare finestra e trovare le icone visibili sul desktop. I comandi amministrativi restano quelli di UGOS e dipendono dai permessi, dalle app installate e dal firmware.",
-   "features": [
-    "Sessione UGOS interna con Android System WebView",
-    "Scorciatoie per Docker, dischi, utenti, backup, monitoraggio, applicazioni, file e impostazioni",
-    "Finestre interne, zoom, vista desktop e schermo intero",
-    "Selettore di file Android e download diretti compatibili",
-    "Accesso via LAN, Tailscale e UGREENlink senza componenti aggiuntivi sul NAS"
-   ],
-   "category": "ecosistema-d",
-   "platforms": [
-    "android"
-   ],
-   "language": "Kotlin",
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "license": null,
-   "createdAt": "2026-12-22T14:08:08Z",
-   "updatedAt": "2026-12-22T14:56:16Z",
-   "repoUrl": "https://github.com/carellice/d-unas",
-   "webUrl": null,
-   "links": [
-    {
-     "type": "github",
-     "label": "Codice sorgente",
-     "url": "https://github.com/carellice/d-unas"
-    },
-    {
-     "type": "release",
-     "label": "Release v3.0.0",
-     "url": "https://github.com/carellice/d-unas/releases/tag/v3.0.0"
-    },
-    {
-     "type": "releases",
-     "label": "Tutte le release",
-     "url": "https://github.com/carellice/d-unas/releases"
-    },
-    {
-     "type": "issues",
-     "label": "Segnala un problema",
-     "url": "https://github.com/carellice/d-unas/issues"
-    }
-   ],
-   "icon": "https://raw.githubusercontent.com/carellice/d-unas/main/docs/icon.png?v=0fe43828",
-   "screenshots": [
-    "https://raw.githubusercontent.com/carellice/d-unas/main/docs/connessioni.png",
-    "https://raw.githubusercontent.com/carellice/d-unas/main/docs/centro.png"
-   ],
-   "video": null,
-   "release": {
-    "tag": "v3.0.0",
-    "name": "D UNas 3.0.0",
-    "date": "2026-12-22T14:56:31Z",
-    "url": "https://github.com/carellice/d-unas/releases/tag/v3.0.0",
-    "notes": "Il desktop UGOS ora si apre dentro D UNas tramite Android System WebView. Il Centro NAS gestisce finestre, zoom, schermo intero e scorciatoie per le icone visibili. Restano LAN, Tailscale e UGREENlink. Al primo accesso effettua nuovamente il login. Le funzioni disponibili dipendono da firmware, permessi e connessione. Navigazione verificata su emulatore con un servizio di prova. Compatibilità con il NAS reale da verificare.",
-    "assets": [
-     {
-      "name": "D-UNas-v3.0.0.apk",
-      "url": "https://github.com/carellice/d-unas/releases/download/v3.0.0/D-UNas-v3.0.0.apk",
-      "size": 1419735,
-      "downloads": 0
-     }
-    ]
-   },
-   "featured": true,
-   "hidden": false,
-   "androidPackage": "app.dunas",
-   "dueffe": false
-  },
   {
    "id": "d-party-game",
    "name": "D Party Game",

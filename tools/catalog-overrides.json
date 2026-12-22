@@ -48,23 +48,6 @@
     }
   ],
   "projects": {
-    "d-unas": {
-      "name": "D UNas",
-      "category": "ecosistema-d",
-      "featured": true,
-      "platforms": ["android"],
-      "androidPackage": "app.dunas",
-      "icon": "docs/icon.png",
-      "description": "Gestisci il NAS UGREEN dal desktop UGOS integrato in D UNas, senza aprire il browser esterno.",
-      "about": "Scegli LAN, Tailscale o UGREENlink ed effettua il login in D UNas. Il Centro NAS permette di cambiare finestra e trovare le icone visibili sul desktop. I comandi amministrativi restano quelli di UGOS e dipendono dai permessi, dalle app installate e dal firmware.",
-      "features": [
-        "Sessione UGOS interna con Android System WebView",
-        "Scorciatoie per Docker, dischi, utenti, backup, monitoraggio, applicazioni, file e impostazioni",
-        "Finestre interne, zoom, vista desktop e schermo intero",
-        "Selettore di file Android e download diretti compatibili",
-        "Accesso via LAN, Tailscale e UGREENlink senza componenti aggiuntivi sul NAS"
-      ]
-    },
     "jonica": {
       "showReleases": false,
       "name": "Jonica",

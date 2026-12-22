@@ -146,7 +146,7 @@ fun Modifier.shimmer(): Modifier = composed {
 
 // ---------- Elementi di base ----------
 
-private val familyIcons = setOf("arcade-classici","chiarella","d-gallery","d-music","d-news","d-note","d-party-game","d-unas","declutty","easy-crypt","hommaterial","IPTVISION","kanso","slideshower","Vuppienne")
+private val familyIcons = setOf("arcade-classici","chiarella","d-gallery","d-music","d-news","d-note","d-party-game","declutty","easy-crypt","hommaterial","IPTVISION","kanso","slideshower","Vuppienne")
 
 @Composable
 fun ProjectIcon(project: Project, size: Dp, modifier: Modifier = Modifier, corner: Dp = size * 0.27f) {
